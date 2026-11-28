@@ -38,3 +38,6 @@ Saved V4 lab submissions remain available as read-only archived exercises in the
 All eight modules now include a contextual professional case, explained causal sequence, table introduction, step-by-step worked case and bounded resilience translation. Lab introductions connect to the corresponding lesson scenario. All examples are fictional.
 
 All eight modules expose independent theory, mission and exercise entries. Free practice uses separate local state; it cannot grant official completion or alter the sequential assessed route. Browser test exercises modules 2–8 independently before the full official sequence.
+
+## V6 usability audit
+One shared progress record for all eight modules in any order; separate practice banners and progress removed. Migrates saved V5 and free-practice records; retains earlier V4 exercise archives. Each mission has case data, specific goal, explicit game mechanics, phase progress, and decision-specific feedback. Every lab has a task-specific guide. Spanish departmental terminology localised. Charts have vertical headroom. Learning and technical review remain separate from simulated points.

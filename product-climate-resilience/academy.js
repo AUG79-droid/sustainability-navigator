@@ -99,7 +99,8 @@
           "feedback": {
             "es": "35 − 12 = 23 días; no es exposición efectiva del equipo.",
             "en": "35 − 12 = 23 days; not actual equipment exposure."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -161,6 +162,10 @@
       "review": {
         "es": "Amenaza: más días con calor exterior. Exposición: coincidencia con presencia, estado y condiciones del equipo. Vulnerabilidad: posible sensibilidad térmica, por comprobar. Consecuencia: posible degradación funcional, no demostrada. Son necesarios datos de uso y evidencia térmica representativa; Ingeniería debe revisar su relevancia.",
         "en": "Hazard: more hot outdoor days. Exposure: overlap with equipment presence, state and conditions. Vulnerability: potential thermal sensitivity, to be checked. Consequence: potential functional degradation, not demonstrated. Usage data and representative thermal evidence are needed; Engineering must review relevance."
+      },
+      "instructions": {
+        "es": "La tabla contiene los días cálidos históricos y tres futuros posibles. Resta la referencia del escenario alto; después distingue el indicador climático de la exposición efectiva del equipo. Termina explicando qué datos pedirías y a quién.",
+        "en": "The table contains historical hot days and three possible futures. Subtract baseline from the high scenario, then distinguish climate indicator from actual equipment exposure. Finish by explaining which data to request and from whom."
       }
     }
   },
@@ -227,8 +232,8 @@
       "rows": [
         [
           {
-            "es": "Máximo estimado (°C)",
-            "en": "Estimated maximum (°C)"
+            "es": "Estimación central de temperatura interna (°C)",
+            "en": "Central internal temperature estimate (°C)"
           },
           "76",
           "79",
@@ -265,27 +270,29 @@
       "tasks": [
         {
           "prompt": {
-            "es": "Calcula el margen mínimo de A (estimación 79 °C).",
-            "en": "Calculate A's minimum margin (79°C estimate)."
+            "es": "Calcula el margen térmico mínimo de A, en °C.",
+            "en": "Calculate the minimum thermal margin of A, in °C."
           },
           "kind": "number",
           "answer": -2,
           "feedback": {
             "es": "80 − (79 + 3) = −2 °C; el intervalo no garantiza margen.",
             "en": "80 − (79 + 3) = −2°C; the interval does not guarantee margin."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
-            "es": "Calcula el margen mínimo de B (estimación 74 °C).",
-            "en": "Calculate B's minimum margin (74°C estimate)."
+            "es": "Calcula el margen térmico mínimo de B, en °C.",
+            "en": "Calculate the minimum thermal margin of B, in °C."
           },
           "kind": "number",
           "answer": 3,
           "feedback": {
             "es": "80 − (74 + 3) = 3 °C; margen positivo estimado, no cualificación.",
             "en": "80 − (74 + 3) = 3°C; estimated positive margin, not qualification."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -321,6 +328,10 @@
       "review": {
         "es": "Debe incluir ambos márgenes, la incertidumbre, la dependencia de B y la necesidad de evidencia representativa, sin declarar aptitud.",
         "en": "Include both margins, uncertainty, B's dependency and the need for representative evidence, without claiming suitability."
+      },
+      "instructions": {
+        "es": "Compara A y B con el criterio interno de 80 °C. Para obtener el margen mínimo, suma la incertidumbre a la estimación central y resta ese máximo al criterio. Considera durabilidad y dependencia energética antes de recomendar.",
+        "en": "Compare A and B with the 80°C internal criterion. For minimum margin, add uncertainty to the central estimate and subtract that maximum from the criterion. Consider durability and power dependency before recommending."
       }
     }
   },
@@ -381,7 +392,7 @@
         "en": "Lab 03 · Density sensitivity"
       },
       "brief": {
-        "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Procurement recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Compara tres estados idealizados de aire seco: A mantiene la presión de referencia y B también la modifica. No se calcula ninguna prestación aeronáutica.",
+        "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Compras recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Compara tres estados idealizados de aire seco: A mantiene la presión de referencia y B también la modifica. No se calcula ninguna prestación aeronáutica.",
         "en": "A programme studies whether air in a future environment could be less dense. Procurement receives documents from two suppliers prepared under different atmospheric conditions. The aim is to understand the physical change and why reports require assumption checks before comparison. Now apply the lesson to the following fictional lab data. Compare three idealised dry-air states: A retains baseline pressure and B also changes it. No aircraft performance is calculated."
       },
       "rows": [
@@ -396,8 +407,8 @@
         ],
         [
           {
-            "es": "Presión relativa",
-            "en": "Relative pressure"
+            "es": "Presión relativa respecto a referencia (sin unidad)",
+            "en": "Pressure relative to baseline (dimensionless)"
           },
           "1,00",
           "1,00",
@@ -424,7 +435,8 @@
           "feedback": {
             "es": "100 × (1 − 293/313) ≈ 6,4 %. Es una propiedad física.",
             "en": "100 × (1 − 293/313) ≈ 6.4%. It is a physical property."
-          }
+          },
+          "decimals": 1
         },
         {
           "prompt": {
@@ -436,7 +448,8 @@
           "feedback": {
             "es": "100 × (1 − 0,95 × 293/313) ≈ 11,1 %.",
             "en": "100 × (1 − 0.95 × 293/313) ≈ 11.1%."
-          }
+          },
+          "decimals": 1
         },
         {
           "prompt": {
@@ -472,6 +485,10 @@
       "review": {
         "es": "Relaciona densidad con fenómenos dependientes del aire y distingue variable ambiental, modelo específico, requisito y resultado de negocio.",
         "en": "Link density to air-dependent phenomena and distinguish environmental variable, specific model, requirement and business outcome."
+      },
+      "instructions": {
+        "es": "Calcula la reducción porcentual de densidad de A y B frente a la referencia: 100 × (1 − (presión futura / presión de referencia) × (temperatura de referencia / temperatura futura)). Usa kelvin y las presiones relativas de la tabla. Redondea a un decimal. No calcules prestaciones.",
+        "en": "Calculate A and B density reduction versus baseline: 100 × (1 − (future pressure / baseline pressure) × (baseline temperature / future temperature)). Use kelvin and the relative pressures in the table. Round to one decimal. Do not calculate performance."
       }
     }
   },
@@ -501,7 +518,7 @@
         "paragraphs": {
           "es": [
             "La erosión implica pérdida de material por impacto repetido; la abrasión implica desgaste por contacto o movimiento relativo con partículas. La deposición consiste en acumulación superficial, mientras que la obstrucción restringe un paso de flujo o un elemento filtrante. Pueden ocurrir simultáneamente y producir resultados distintos. Un cambio óptico causado por deposición puede ser reversible mediante una intervención autorizada; la pérdida de espesor por erosión no se recupera simplemente retirando el polvo.",
-            "Un estudio de producto debe relacionar cada mecanismo con un indicador y una función. El estado superficial, la pérdida de espesor, la transmisión óptica, la contaminación o la pérdida de carga son ejemplos de indicadores diferentes. La reducción de desgaste medida en un cupón no demuestra automáticamente protección de todo un conjunto. Las interfaces, geometría, estados de uso y posibles interacciones con humedad o calor pueden modificar el resultado. El objetivo es entender qué evidencia falta y no generar una tasa real de desgaste."
+            "Un estudio de producto debe relacionar cada mecanismo con un indicador y una función. El estado superficial, la pérdida de espesor, la transmisión óptica, la contaminación o la pérdida de carga son ejemplos de indicadores diferentes. La reducción de desgaste medida en un probeta no demuestra automáticamente protección de todo un conjunto. Las interfaces, geometría, estados de uso y posibles interacciones con humedad o calor pueden modificar el resultado. El objetivo es entender qué evidencia falta y no generar una tasa real de desgaste."
           ],
           "en": [
             "Erosion involves material loss through repeated impact; abrasion involves wear through contact or relative motion with particles. Deposition is surface accumulation, while blockage restricts a flow path or filter. They may coexist and yield different outcomes. An optical change from deposition may be reversible through authorised intervention; thickness loss from erosion is not restored simply by removing dust.",
@@ -517,7 +534,7 @@
         "paragraphs": {
           "es": [
             "Una alternativa puede mejorar un indicador y empeorar otro. Una protección superficial puede dificultar inspección, reparación o retirada de material; un elemento filtrante puede introducir una dependencia de mantenimiento y una restricción de flujo. Se debe comparar la misma función, comprobar compatibilidad y valorar la durabilidad de la alternativa. Si el mecanismo cambia con el tiempo, una prueba corta no permite extrapolar linealmente la vida útil.",
-            "En una revisión, la comparación de cupones bajo las mismas condiciones sirve para cuantificar una diferencia experimental acotada. Para trasladarla a un producto se requieren evidencias de representatividad, comportamiento de interfaces, mantenimiento y condiciones acumuladas. La estrategia debe conservar explícitamente los resultados desfavorables, los datos ausentes y los riesgos residuales; no convertir una reducción de pérdida de espesor en una garantía de vida o disponibilidad."
+            "En una revisión, la comparación de probetas bajo las mismas condiciones sirve para cuantificar una diferencia experimental acotada. Para trasladarla a un producto se requieren evidencias de representatividad, comportamiento de interfaces, mantenimiento y condiciones acumuladas. La estrategia debe conservar explícitamente los resultados desfavorables, los datos ausentes y los riesgos residuales; no convertir una reducción de pérdida de espesor en una garantía de vida o disponibilidad."
           ],
           "en": [
             "An option may improve one indicator and worsen another. Surface protection may complicate inspection, repair or material removal; a filter may introduce maintenance dependency and restrict flow. Compare equivalent functions, check compatibility and assess option durability. If mechanisms change over time, a short test does not permit linear lifetime extrapolation.",
@@ -532,7 +549,7 @@
         "en": "Lab 04 · Test comparability"
       },
       "brief": {
-        "es": "Compras debe comparar dos propuestas de materiales para una superficie genérica expuesta a partículas. Una tercera parece mejor, pero se ensayó en condiciones distintas. El objetivo es aprender a solicitar evidencia comparable y considerar la reparación, no seleccionar un material real. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Cupones ficticios, no componentes reales. A y B usan el mismo ensayo; C utiliza un perfil de partículas distinto.",
+        "es": "Compras debe comparar dos propuestas de materiales para una superficie genérica expuesta a partículas. Una tercera parece mejor, pero se ensayó en condiciones distintas. El objetivo es aprender a solicitar evidencia comparable y considerar la reparación, no seleccionar un material real. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Probetas ficticios, no componentes reales. A y B usan el mismo ensayo; C utiliza un perfil de partículas distinto.",
         "en": "Procurement compares two material proposals for a generic particle-exposed surface. A third looks better but was tested under different conditions. The goal is requesting comparable evidence and considering repair, not selecting actual material. Now apply the lesson to the following fictional lab data. Fictional coupons, not actual components. A and B share the same test; C uses a different particle profile."
       },
       "rows": [
@@ -575,7 +592,8 @@
           "feedback": {
             "es": "(0,30 − 0,18)/0,30 × 100 = 40 %.",
             "en": "(0.30 − 0.18)/0.30 × 100 = 40%."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -620,7 +638,7 @@
               "en": "Frequency of hot days"
             },
             {
-              "es": "Precio del cupón únicamente",
+              "es": "Precio del probeta únicamente",
               "en": "Coupon price alone"
             },
             {
@@ -637,6 +655,10 @@
       "review": {
         "es": "La comparación válida es A/B y se limita al ensayo; C requiere condiciones equivalentes. La reparación y exposición acumulada permanecen abiertas.",
         "en": "A/B is the valid comparison and is bounded to the test; C needs equivalent conditions. Repair and cumulative exposure remain open."
+      },
+      "instructions": {
+        "es": "Compara A y B, ensayadas con el perfil P1. Calcula la reducción de pérdida de B frente a A: diferencia dividida por la pérdida de A, multiplicada por 100. Decide si C es comparable y qué falta investigar sobre reparación.",
+        "en": "Compare A and B, tested under P1. Calculate B's loss reduction versus A: difference divided by A loss, multiplied by 100. Decide whether C is comparable and what repair evidence is missing."
       }
     }
   },
@@ -697,7 +719,7 @@
         "en": "Lab 05 · Combined evidence"
       },
       "brief": {
-        "es": "Quality revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Registro ficticio de condiciones. Identifica evidencia suficiente y prioriza sin convertir cobertura documental en seguridad.",
+        "es": "Calidad revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Registro ficticio de condiciones. Identifica evidencia suficiente y prioriza sin convertir cobertura documental en seguridad.",
         "en": "Quality reviews a fictional dossier for electronic equipment with environmental protection. It contains twelve conditions requiring investigation. Some are individual and others combined. The goal is prioritising outstanding evidence, not certifying safety. Now apply the lesson to the following fictional lab data. Fictional conditions register. Identify sufficient evidence and prioritise without converting coverage into safety."
       },
       "rows": [
@@ -741,27 +763,29 @@
       "tasks": [
         {
           "prompt": {
-            "es": "¿Qué porcentaje tiene evidencia completa? (Un decimal)",
-            "en": "What percentage has complete evidence? (One decimal)"
+            "es": "¿Qué porcentaje de las 12 condiciones tiene evidencia completa?",
+            "en": "What percentage of the 12 conditions has complete evidence?"
           },
           "kind": "number",
           "answer": 66.7,
           "feedback": {
             "es": "8/12 × 100 ≈ 66,7 %. No es un índice de seguridad.",
             "en": "8/12 × 100 ≈ 66.7%. Not a safety index."
-          }
+          },
+          "decimals": 1
         },
         {
           "prompt": {
-            "es": "Si se completan 3 de las 4 brechas, ¿cuál sería la cobertura documental? (Un decimal, en %)",
-            "en": "If 3 of the 4 gaps are closed, what would documentary coverage be? (One decimal, in %)"
+            "es": "Si se completan 3 de las 4 carencias, ¿qué porcentaje de las 12 condiciones tendrá evidencia completa?",
+            "en": "If 3 of the 4 gaps are completed, what percentage of the 12 conditions will have complete evidence?"
           },
           "kind": "number",
           "answer": 91.7,
           "feedback": {
             "es": "11/12 × 100 ≈ 91,7 %. La carencia restante debe conservar su criticidad.",
             "en": "11/12 × 100 ≈ 91.7%. The remaining gap retains its criticality."
-          }
+          },
+          "decimals": 1
         },
         {
           "prompt": {
@@ -797,6 +821,10 @@
       "review": {
         "es": "Debe conservarse la carencia crítica, explicar por qué los ensayos individuales no prueban la combinación y asignar revisión autorizada.",
         "en": "Retain the critical gap, explain why individual tests do not prove combined behaviour and assign authorised review."
+      },
+      "instructions": {
+        "es": "Suma las condiciones completas, parciales y sin evidencia para obtener el total. Calcula qué porcentaje está completo ahora y al completar tres de las cuatro carencias. Decide qué hacer si queda una condición crítica abierta.",
+        "en": "Sum complete, partial and missing conditions to obtain the total. Calculate the complete percentage now and after resolving three of four gaps. Decide what to do if a critical condition remains open."
       }
     }
   },
@@ -863,12 +891,12 @@
       "rows": [
         [
           {
-            "es": "R-01 · demanda interna (°C)",
-            "en": "R-01 · internal demand (°C)"
+            "es": "R-01 · temperatura interna (°C)",
+            "en": "R-01 · internal temperature (°C)"
           },
-          "80 límite/limit",
-          "78 mín/min",
-          "83 máx/max"
+          "80",
+          "78",
+          "83"
         ],
         [
           {
@@ -900,7 +928,8 @@
           "feedback": {
             "es": "80 − 83 = −3 °C.",
             "en": "80 − 83 = −3°C."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -912,7 +941,8 @@
           "feedback": {
             "es": "80 − 78 = +2 °C; intervalo cruza cero.",
             "en": "80 − 78 = +2°C; interval crosses zero."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -974,6 +1004,10 @@
       "review": {
         "es": "R-01 tiene intervalo −3/+2 y no permite cierre. R-03 debe escalarse. Ambos necesitan evidencia específica y revisión autorizada.",
         "en": "R-01 spans −3/+2 and cannot be closed. R-03 must be escalated. Both need specific evidence and authorised review."
+      },
+      "instructions": {
+        "es": "Para R-01 compara el criterio de 80 °C con los dos extremos de la temperatura interna estimada. Calcula margen mínimo y máximo (criterio menos temperatura). Clasifica R-01 y prioriza la carencia crítica R-03. No son tres alternativas.",
+        "en": "For R-01 compare the 80°C criterion with both ends of the estimated internal temperature. Calculate minimum and maximum margin (criterion minus temperature). Classify R-01 and prioritise critical gap R-03. These are not three options."
       }
     }
   },
@@ -1019,7 +1053,7 @@
         "paragraphs": {
           "es": [
             "Una propuesta de cambio conecta la brecha con requisitos, interfaces, configuración, evidencias y documentos afectados. Después se somete al proceso de revisión y aprobación aplicable, incluyendo valoración de impactos en seguridad, programa, soporte, coste y validación. La trazabilidad debe permitir saber qué revisión de documento aplica a qué configuración. El responsable de aprendizaje no debe asignar unilateralmente límites ni atribuir aprobación a un ensayo parcial.",
-            "Los documentos EMAR de la Agencia Europea de Defensa ilustran un marco armonizado de aeronavegabilidad militar; su aplicación y adopción nacional necesitan comprobarse para cada caso. La documentación civil tampoco se presupone aplicable a un producto militar. Ingeniería, Calidad, Programa, In-Service y autoridades competentes pueden intervenir según sus responsabilidades reales. En este curso se aprende a plantear una revisión y a reconocer sus límites, no a sustituir el proceso autorizado."
+            "Los documentos EMAR de la Agencia Europea de Defensa ilustran un marco armonizado de aeronavegabilidad militar; su aplicación y adopción nacional necesitan comprobarse para cada caso. La documentación civil tampoco se presupone aplicable a un producto militar. Ingeniería, Calidad, Programa, Soporte en servicio y autoridades competentes pueden intervenir según sus responsabilidades reales. En este curso se aprende a plantear una revisión y a reconocer sus límites, no a sustituir el proceso autorizado."
           ],
           "en": [
             "A change proposal links the gap to affected requirements, interfaces, configuration, evidence and documents. It then enters applicable review and approval, including impacts on safety, programme, support, cost and validation. Traceability must show which document revision applies to which configuration. A learner must not unilaterally assign limits or attribute approval to a partial test.",
@@ -1034,7 +1068,7 @@
         "en": "Lab 07 · Review request"
       },
       "brief": {
-        "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Procurement y Quality necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Manual ficticio M-01 revisión A, perfil histórico E-01; se estudia E-02. El único ensayo disponible corresponde a K1, no a K2.",
+        "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Compras y Calidad necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Manual ficticio M-01 revisión A, perfil histórico E-01; se estudia E-02. El único ensayo disponible corresponde a K1, no a K2.",
         "en": "Engineering receives a proposal to review environmental assumptions in a fictional design manual. The only report available concerns an earlier configuration. Procurement and Quality need to understand why a valid test cannot transfer without scope review. Now apply the lesson to the following fictional lab data. Fictional manual M-01 revision A, historical profile E-01; E-02 is under study. The only available test covers K1, not K2."
       },
       "rows": [
@@ -1153,6 +1187,10 @@
       "review": {
         "es": "La propuesta debe conservar versiones y configuración, explicar la brecha, identificar evidencia y autoridad, y evitar declarar aprobaciones.",
         "en": "The proposal must retain revisions and configuration, explain gap, identify evidence and authority, and avoid claiming approvals."
+      },
+      "instructions": {
+        "es": "E-01 y E-02 son perfiles ambientales ficticios; K1 y K2 son configuraciones del equipo. Identifica qué combinaciones tienen evidencia y decide cómo tramitar una propuesta de revisión del manual, sin aprobarla.",
+        "en": "E-01 and E-02 are fictional environmental profiles; K1 and K2 are equipment configurations. Identify combinations with evidence and decide how to process a manual review proposal, without approving it."
       }
     }
   },
@@ -1198,7 +1236,7 @@
         "paragraphs": {
           "es": [
             "Una estrategia de adaptación debe establecer puntos de revisión coherentes con el ciclo de vida, datos necesarios, responsables y criterios que desencadenan nuevas decisiones. Los indicadores pueden distinguir exposición, estado de evidencia, número de brechas críticas abiertas, tendencias de degradación y resultados observados de soporte. Deben definir unidad, alcance, fuente, frecuencia y responsable. Un indicador educativo no mide resiliencia real.",
-            "Cada función profesional puede aportar información diferente: Ingeniería analiza requisitos y alternativas; In-Service aporta observaciones y mantenibilidad; Compras estudia dependencias y cualificación de proveedores; Programa considera decisiones y recursos; Calidad y especialistas autorizados revisan evidencias. El valor estratégico consiste en conectar esa contribución con una necesidad del producto, declarar los límites y proponer la siguiente decisión. No en prometer décadas adicionales de servicio a partir de una simulación."
+            "Cada función profesional puede aportar información diferente: Ingeniería analiza requisitos y alternativas; Soporte en servicio aporta observaciones y mantenibilidad; Compras estudia dependencias y cualificación de proveedores; Programa considera decisiones y recursos; Calidad y especialistas autorizados revisan evidencias. El valor estratégico consiste en conectar esa contribución con una necesidad del producto, declarar los límites y proponer la siguiente decisión. No en prometer décadas adicionales de servicio a partir de una simulación."
           ],
           "en": [
             "An adaptation strategy should set review points consistent with life cycle, needed data, owners and triggers for new decisions. Indicators can distinguish exposure, evidence status, open critical gaps, degradation trends and observed support outcomes. They need units, scope, source, frequency and owner. A learning indicator does not measure real resilience.",
@@ -1213,7 +1251,7 @@
         "en": "Lab 08 · Staged strategy"
       },
       "brief": {
-        "es": "Programa y Finance comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Costes ficticios sin descuento en unidades genéricas. A mantiene una brecha ambiental; B tiene una interfaz sin verificar. No hay equivalencia demostrada.",
+        "es": "Programa y Finanzas comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Costes ficticios sin descuento en unidades genéricas. A mantiene una brecha ambiental; B tiene una interfaz sin verificar. No hay equivalencia demostrada.",
         "en": "Programme and Finance compare two fictional adaptation strategies for generic equipment over ten years. One requires lower initial investment; the other lower annual support cost. Both have open technical questions. The aim is understanding cost alongside function and dependencies. Now apply the lesson to the following fictional lab data. Fictional undiscounted costs in generic units. A retains an environmental gap; B has an unverified interface. Equivalence is not demonstrated."
       },
       "rows": [
@@ -1265,7 +1303,8 @@
           "feedback": {
             "es": "100 + 10 × 12 = 220 unidades.",
             "en": "100 + 10 × 12 = 220 units."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -1277,7 +1316,8 @@
           "feedback": {
             "es": "160 + 10 × 5 = 210 unidades.",
             "en": "160 + 10 × 5 = 210 units."
-          }
+          },
+          "decimals": 0
         },
         {
           "prompt": {
@@ -1307,12 +1347,16 @@
         }
       ],
       "reason": {
-        "es": "Propón una hoja de ruta con dos puntos de revisión, indicadores, responsables, trade-off y riesgo residual. No afirmes extensión de vida demostrada.",
+        "es": "Propón una hoja de ruta con dos puntos de revisión, indicadores, responsables, compromiso entre alternativas y riesgo residual. No afirmes extensión de vida demostrada.",
         "en": "Propose a roadmap with two review points, metrics, owners, a trade-off and residual risk. Do not claim demonstrated life extension."
       },
       "review": {
         "es": "Debe distinguir costes simples de decisión autorizada, incluir ambos riesgos abiertos y definir qué evidencia podría cambiar la recomendación.",
         "en": "Distinguish simple costs from authorised decision, include both open risks and specify evidence that might change the recommendation."
+      },
+      "instructions": {
+        "es": "Calcula inversión inicial más diez veces el coste anual de soporte de cada opción. Usa unidades de coste ficticias, no euros. Compara costes, evidencia pendiente y dependencias; propón una estrategia con dos hitos de revisión.",
+        "en": "Calculate initial investment plus ten times annual support cost for each option. Use fictional cost units, not euros. Compare cost, pending evidence and dependencies; propose a strategy with two review milestones."
       }
     }
   }

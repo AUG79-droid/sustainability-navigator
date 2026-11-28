@@ -644,7 +644,7 @@
         "en": "Erosion and abrasion|Erosion involves material loss from particle impact; abrasion may result from rubbing or movement of particles between surfaces. Deposition accumulates material and blockage restricts flow paths. They can coexist and need distinct indicators: thickness loss, surface condition, contamination or pressure drop."
       },
       {
-        "es": "Efectos en el producto|Las superficies expuestas, elementos ópticos, sensores, uniones y equipos con intercambio de aire pueden presentar vulnerabilidades distintas. La pérdida de material puede modificar geometría; la deposición puede afectar transmisión óptica o transferencia térmica. Identifica la función afectada y no extrapoles el resultado de un cupón a un conjunto completo.",
+        "es": "Efectos en el producto|Las superficies expuestas, elementos ópticos, sensores, uniones y equipos con intercambio de aire pueden presentar vulnerabilidades distintas. La pérdida de material puede modificar geometría; la deposición puede afectar transmisión óptica o transferencia térmica. Identifica la función afectada y no extrapoles el resultado de un probeta a un conjunto completo.",
         "en": "Product effects|Exposed surfaces, optical elements, sensors, joints and air-exchanging equipment may have different vulnerabilities. Material loss may alter geometry; deposition may affect optical transmission or heat transfer. Identify the affected function and do not extrapolate a coupon result to an entire assembly."
       },
       {
@@ -656,7 +656,7 @@
         "en": "Maintainability and validation [7]|Compare options on equivalent parts and functions, with wear, inspectability, compatibility and support criteria. Reduced damage under test conditions does not equal a new maintenance interval or demonstrated service life. Evidence should include conditions, uncertainty, configuration and authorised review."
       },
       {
-        "es": "Ejemplo resuelto|En ensayos ficticios de cupones equivalentes, referencia pierde 0,30 mm de espesor en 100 h de ensayo y protección B pierde 0,18 mm. La pérdida es un 40 % menor bajo esas condiciones. No se puede extrapolar linealmente a años de servicio: faltan ciclos, adherencia, interacción con otros mecanismos y evidencia representativa.",
+        "es": "Ejemplo resuelto|En ensayos ficticios de probetas equivalentes, referencia pierde 0,30 mm de espesor en 100 h de ensayo y protección B pierde 0,18 mm. La pérdida es un 40 % menor bajo esas condiciones. No se puede extrapolar linealmente a años de servicio: faltan ciclos, adherencia, interacción con otros mecanismos y evidencia representativa.",
         "en": "Worked example|In fictional tests of equivalent coupons, the baseline loses 0.30 mm of thickness in 100 test hours and protection B loses 0.18 mm. Loss is 40% lower under those conditions. Linear extrapolation to years of service is unjustified: cycles, adhesion, interaction with other mechanisms and representative evidence are missing."
       },
       {
@@ -669,7 +669,7 @@
       }
     ],
     "case": {
-      "es": "Caso ficticio: dos cupones de material equivalente se ensayan en idénticas condiciones durante 100 h. A pierde 0,30 mm; B, 0,18 mm. B necesita comprobar adherencia y reparabilidad. Otro ensayo no comparable usa partículas de tamaño diferente.",
+      "es": "Caso ficticio: dos probetas de material equivalente se ensayan en idénticas condiciones durante 100 h. A pierde 0,30 mm; B, 0,18 mm. B necesita comprobar adherencia y reparabilidad. Otro ensayo no comparable usa partículas de tamaño diferente.",
       "en": "Fictional case: two equivalent material coupons are tested under identical conditions for 100 h. A loses 0.30 mm; B, 0.18 mm. B requires adhesion and repairability checks. Another non-comparable test uses different particle sizes."
     },
     "questions": [
@@ -823,7 +823,7 @@
           "Registrar exposición, mecanismo, requisito, evidencia y responsable",
           "Cambiar intervalos de mantenimiento a partir de 100 h de ensayo",
           "Publicar el 40 % como mejora de disponibilidad",
-          "No se extrapolan intervalos ni disponibilidad de un ensayo de cupón."
+          "No se extrapolan intervalos ni disponibilidad de un ensayo de probeta."
         ],
         "en": [
           "How can data support design review?",
@@ -1271,7 +1271,7 @@
         "en": "Airworthiness [10]|Safety and conformity are managed under the applicable product framework and competent authority. EDA EMAR documents illustrate a harmonised military framework whose national adoption and applicability must be checked; civil rules are not assumed applicable. A learning experience does not establish compliance, qualification or authorisation."
       },
       {
-        "es": "Responsabilidades y decisión|Ingeniería define y analiza requisitos; especialistas de calidad y validación evalúan evidencia; Programa gestiona alcance y recursos; In-Service aporta experiencia de servicio; las autoridades y responsables autorizados deciden según sus competencias. Las funciones exactas dependen de la organización y del programa. El informe educativo debe identificar el responsable por confirmar.",
+        "es": "Responsabilidades y decisión|Ingeniería define y analiza requisitos; especialistas de calidad y validación evalúan evidencia; Programa gestiona alcance y recursos; Soporte en servicio aporta experiencia de servicio; las autoridades y responsables autorizados deciden según sus competencias. Las funciones exactas dependen de la organización y del programa. El informe educativo debe identificar el responsable por confirmar.",
         "en": "Responsibilities and decisions|Engineering defines and analyses requirements; quality and validation specialists assess evidence; Programme manages scope and resources; In-Service contributes service experience; authorised authorities and owners decide within their remit. Exact roles depend on organisation and programme. A learning report should identify the owner to be confirmed."
       }
     ],
@@ -1415,7 +1415,7 @@
         "en": "Retrofit versus new design|Modification of existing products requires compatibility, variants, interfaces, condition, evidence and incorporation logistics to be studied. A new design can integrate requirements from the outset but also introduces dependencies and validation costs. Neither option is assumed superior without comparing equivalent functions and constraints."
       },
       {
-        "es": "Coste del ciclo de vida|Diferencia inversión, cualificación, incorporación, soporte, consumo, mantenimiento y retirada. Ejemplo ficticio y sin descuento: A cuesta 100 unidades iniciales y 12/año de soporte; B, 160 iniciales y 5/año. A diez años: 220 y 210. Es una comparación ilustrativa, no un business case: no incluye incertidumbre, descuento, riesgo residual ni equivalencia técnica demostrada.",
+        "es": "Coste del ciclo de vida|Diferencia inversión, cualificación, incorporación, soporte, consumo, mantenimiento y retirada. Ejemplo ficticio y sin descuento: A cuesta 100 unidades iniciales y 12/año de soporte; B, 160 iniciales y 5/año. A diez años: 220 y 210. Es una comparación ilustrativa, no un justificación económica: no incluye incertidumbre, descuento, riesgo residual ni equivalencia técnica demostrada.",
         "en": "Life-cycle cost|Separate investment, qualification, incorporation, support, consumption, maintenance and retirement. Fictional undiscounted example: A costs 100 units initially and 12/year for support; B, 160 initially and 5/year. At ten years: 220 and 210. This is illustrative, not a business case: it excludes uncertainty, discounting, residual risk and demonstrated technical equivalence."
       },
       {
@@ -1427,7 +1427,7 @@
         "en": "Avoid maladaptation|A measure may shift risk: increasing mass or energy use, creating a single dependency, hindering repair or introducing difficult-to-manage materials. Assess effects on safety, sustainability, cost and support; preserve uncertainty and residual risks. Environmental benefit alone cannot offset a critical product gap."
       },
       {
-        "es": "Hoja de ruta y colaboración|Establece puntos de revisión 2030, 2050 y 2070 si son pertinentes al horizonte ficticio: datos necesarios, responsable, decisión y desencadenante. Ingeniería, Programa, In-Service, Compras y Calidad pueden contribuir de maneras distintas. Comunica al cliente solo beneficios condicionados a evidencias, no promesas de prestaciones o longevidad.",
+        "es": "Hoja de ruta y colaboración|Establece puntos de revisión 2030, 2050 y 2070 si son pertinentes al horizonte ficticio: datos necesarios, responsable, decisión y desencadenante. Ingeniería, Programa, Soporte en servicio, Compras y Calidad pueden contribuir de maneras distintas. Comunica al cliente solo beneficios condicionados a evidencias, no promesas de prestaciones o longevidad.",
         "en": "Roadmap and collaboration|Set 2030, 2050 and 2070 review points if relevant to the fictional horizon: needed data, owner, decision and trigger. Engineering, Programme, In-Service, Procurement and Quality can contribute differently. Communicate only evidence-conditioned benefits to customers, not performance or longevity promises."
       }
     ],

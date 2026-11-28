@@ -239,7 +239,7 @@
           "en": "To move from the climate indicator to actual exposure, imagine that on only 10 of those 35 future days the equipment is present and operating at the location. There are 10 days of potential overlap, not 35; equipment temperature still needs investigation. The 10 days are also fictional."
         },
         {
-          "es": "Aplicación profesional: Procurement solicita al proveedor documentación sobre las condiciones de almacenamiento y funcionamiento, alcance de ensayos y configuración. Sustainability aporta el indicador climático; In-Service aporta información de uso; Ingeniería compara la evidencia y determina si existe una brecha. No se selecciona un proveedor ni se cambia un requisito solo por los 23 días.",
+          "es": "Aplicación profesional: Compras solicita al proveedor documentación sobre las condiciones de almacenamiento y funcionamiento, alcance de ensayos y configuración. Sostenibilidad aporta el indicador climático; Soporte en servicio aporta información de uso; Ingeniería compara la evidencia y determina si existe una brecha. No se selecciona un proveedor ni se cambia un requisito solo por los 23 días.",
           "en": "Professional application: Procurement requests supplier documentation on storage and operating conditions, test scope and configuration. Sustainability provides the climate indicator; In-Service contributes usage information; Engineering compares evidence and determines whether a gap exists. No supplier selection or requirement change follows from the 23 days alone."
         }
       ],
@@ -251,7 +251,7 @@
     "roles": [
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -261,7 +261,7 @@
       },
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -271,7 +271,7 @@
       },
       {
         "role": {
-          "es": "Sustainability",
+          "es": "Sostenibilidad",
           "en": "Sustainability"
         },
         "text": {
@@ -281,7 +281,7 @@
       },
       {
         "role": {
-          "es": "Programme",
+          "es": "Programas",
           "en": "Programme"
         },
         "text": {
@@ -565,7 +565,7 @@
     "roles": [
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -575,7 +575,7 @@
       },
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -585,7 +585,7 @@
       },
       {
         "role": {
-          "es": "Quality / In-Service",
+          "es": "Calidad / Soporte en servicio",
           "en": "Quality / In-Service"
         },
         "text": {
@@ -595,7 +595,7 @@
       },
       {
         "role": {
-          "es": "Programme",
+          "es": "Programas",
           "en": "Programme"
         },
         "text": {
@@ -716,7 +716,7 @@
         "paragraphs": {
           "es": [
             "El dominio de validez de una evidencia es el conjunto de condiciones y configuraciones para las que se ha justificado su uso. Un ensayo de un equipo en un perfil ambiental histórico puede ser adecuado para ese alcance, pero no demostrar su comportamiento en otro. Una extrapolación es una extensión de resultados más allá de las condiciones estudiadas; exige justificación y no debe presentarse como evidencia ya validada.",
-            "Para un empleado no especialista, la contribución consiste en reconocer qué variable ha cambiado, qué función puede estar relacionada y quién posee los datos o autoridad para evaluarla. Procurement puede detectar diferencias entre alcances de proveedores; Quality puede revisar la identificación del ensayo; Programme puede planificar la investigación; Ingeniería decide sobre modelos, requisitos y evidencias. Ninguno de estos pasos equivale a calcular prestaciones reales ni a autorizar operaciones."
+            "Para un empleado no especialista, la contribución consiste en reconocer qué variable ha cambiado, qué función puede estar relacionada y quién posee los datos o autoridad para evaluarla. Compras puede detectar diferencias entre alcances de proveedores; Calidad puede revisar la identificación del ensayo; Programas puede planificar la investigación; Ingeniería decide sobre modelos, requisitos y evidencias. Ninguno de estos pasos equivale a calcular prestaciones reales ni a autorizar operaciones."
           ],
           "en": [
             "The validity domain of evidence is the set of conditions and configurations for which its use has been justified. Testing equipment within a historical environmental profile may be appropriate for that scope but does not demonstrate behaviour in another. Extrapolation extends results beyond studied conditions; it needs justification and must not be presented as already validated evidence.",
@@ -864,7 +864,7 @@
     "roles": [
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -874,7 +874,7 @@
       },
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -884,7 +884,7 @@
       },
       {
         "role": {
-          "es": "Quality / Programme",
+          "es": "Calidad / Programas",
           "en": "Quality / Programme"
         },
         "text": {
@@ -901,7 +901,7 @@
       12
     ],
     "caseIntro": {
-      "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Procurement recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis.",
+      "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Compras recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis.",
       "en": "A programme studies whether air in a future environment could be less dense. Procurement receives documents from two suppliers prepared under different atmospheric conditions. The aim is to understand the physical change and why reports require assumption checks before comparison."
     },
     "flowExplanation": [
@@ -1005,7 +1005,7 @@
         "paragraphs": {
           "es": [
             "Una comparación de materiales exige condiciones equivalentes y un indicador común. Si una probeta pierde 0,30 mm y otra 0,18 mm en condiciones idénticas, se puede calcular una reducción relativa de pérdida. Si una tercera se ensaya con partículas diferentes, no se puede clasificar automáticamente por su espesor perdido. El protocolo, identificación de muestra, incertidumbre y condiciones deben permanecer disponibles para interpretar el dato.",
-            "Procurement puede solicitar evidencia comparable y preguntar por reparación o sustitución de material; Ingeniería determina relevancia funcional; Quality verifica identificación y alcance; In-Service aporta observaciones y necesidades de soporte. El beneficio defendible es acotado al ensayo hasta que se justifique su transferencia al producto. No debe convertirse en una garantía de vida útil ni en una cifra de disponibilidad."
+            "Compras puede solicitar evidencia comparable y preguntar por reparación o sustitución de material; Ingeniería determina relevancia funcional; Calidad verifica identificación y alcance; Soporte en servicio aporta observaciones y necesidades de soporte. El beneficio defendible es acotado al ensayo hasta que se justifique su transferencia al producto. No debe convertirse en una garantía de vida útil ni en una cifra de disponibilidad."
           ],
           "en": [
             "Material comparison requires equivalent conditions and a common indicator. If one specimen loses 0.30 mm and another 0.18 mm under identical conditions, relative loss reduction can be calculated. If a third is tested using different particles, it cannot automatically be ranked by lost thickness. Protocol, specimen identification, uncertainty and conditions must remain available to interpret the data.",
@@ -1155,7 +1155,7 @@
           "en": "The chart shows B lost less thickness in that test. It does not claim 40% longer life. If C loses 0.10 mm under another particle profile, we cannot rank it against A and B."
         },
         {
-          "es": "Decisión: solicitar condiciones de ensayo, identificación del material, evidencia de durabilidad, interfaces y reparación. Ingeniería decide si el resultado es relevante para la función; In-Service puede aportar necesidades de mantenimiento.",
+          "es": "Decisión: solicitar condiciones de ensayo, identificación del material, evidencia de durabilidad, interfaces y reparación. Ingeniería decide si el resultado es relevante para la función; Soporte en servicio puede aportar necesidades de mantenimiento.",
           "en": "Decision: request test conditions, material identification, durability, interface and repair evidence. Engineering determines functional relevance; In-Service can contribute maintenance needs."
         }
       ],
@@ -1167,7 +1167,7 @@
     "roles": [
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -1177,7 +1177,7 @@
       },
       {
         "role": {
-          "es": "Engineering / Quality",
+          "es": "Ingeniería / Calidad",
           "en": "Engineering / Quality"
         },
         "text": {
@@ -1187,7 +1187,7 @@
       },
       {
         "role": {
-          "es": "In-Service",
+          "es": "Soporte en servicio",
           "en": "In-Service"
         },
         "text": {
@@ -1441,7 +1441,7 @@
       },
       "steps": [
         {
-          "es": "Situación: Quality recibe un registro con 12 condiciones ficticias de evaluación. Cada condición tiene un estado documental: completa, parcial o sin evidencia. No son 12 fallos ni 12 componentes.",
+          "es": "Situación: Calidad recibe un registro con 12 condiciones ficticias de evaluación. Cada condición tiene un estado documental: completa, parcial o sin evidencia. No son 12 fallos ni 12 componentes.",
           "en": "Situation: Quality receives a register of 12 fictional assessment conditions. Each has a documentary status: complete, partial or missing. They are not 12 failures or components."
         },
         {
@@ -1457,7 +1457,7 @@
           "en": "Assume the remaining condition is combined exposure relevant to a critical function. Although coverage is high, evidence for that function remains pending. The figure measures neither failure probability nor safety."
         },
         {
-          "es": "Decisión: Quality conserva la carencia y su alcance, Ingeniería revisa la criticidad y la evidencia necesaria, y Programa asigna recursos. Solo el proceso autorizado puede determinar el cierre.",
+          "es": "Decisión: Calidad conserva la carencia y su alcance, Ingeniería revisa la criticidad y la evidencia necesaria, y Programa asigna recursos. Solo el proceso autorizado puede determinar el cierre.",
           "en": "Decision: Quality retains the gap and scope, Engineering reviews criticality and evidence needs, and Programme allocates resources. Only the authorised process can determine closure."
         }
       ],
@@ -1469,7 +1469,7 @@
     "roles": [
       {
         "role": {
-          "es": "Quality",
+          "es": "Calidad",
           "en": "Quality"
         },
         "text": {
@@ -1479,7 +1479,7 @@
       },
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -1489,7 +1489,7 @@
       },
       {
         "role": {
-          "es": "In-Service / Programme",
+          "es": "Soporte en servicio / Programas",
           "en": "In-Service / Programme"
         },
         "text": {
@@ -1507,7 +1507,7 @@
       11
     ],
     "caseIntro": {
-      "es": "Quality revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad.",
+      "es": "Calidad revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad.",
       "en": "Quality reviews a fictional dossier for electronic equipment with environmental protection. It contains twelve conditions requiring investigation. Some are individual and others combined. The goal is prioritising outstanding evidence, not certifying safety."
     },
     "flowExplanation": [
@@ -1747,7 +1747,7 @@
           "en": "Retain R-02 with its scope and revision; escalate R-03 because of criticality, even though margin cannot be calculated. Missing data is a gap, not a zero value."
         },
         {
-          "es": "Decisión: Programa registra cada acción y responsable; Ingeniería define qué evidencia permitiría resolver la carencia; Quality conserva trazabilidad y estado. El registro se revisa ante nueva información o cambios de configuración.",
+          "es": "Decisión: Programa registra cada acción y responsable; Ingeniería define qué evidencia permitiría resolver la carencia; Calidad conserva trazabilidad y estado. El registro se revisa ante nueva información o cambios de configuración.",
           "en": "Decision: Programme records each action and owner; Engineering defines evidence needed to resolve the gap; Quality retains traceability and status. Review the register when new information or configuration changes arise."
         }
       ],
@@ -1759,7 +1759,7 @@
     "roles": [
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -1769,7 +1769,7 @@
       },
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -1779,7 +1779,7 @@
       },
       {
         "role": {
-          "es": "Quality / Programme",
+          "es": "Calidad / Programas",
           "en": "Quality / Programme"
         },
         "text": {
@@ -1899,7 +1899,7 @@
         "paragraphs": {
           "es": [
             "El control de configuración permite identificar qué versiones de requisitos, documentos y componentes forman la referencia evaluada. Un cambio debe analizar efectos sobre interfaces, requisitos, seguridad, soporte, coste y evidencia. Una solicitud de cambio es una propuesta: solo tras los análisis y revisiones correspondientes puede adoptarse una decisión dentro del marco aplicable. Si se acepta, se controla la nueva revisión y su aplicabilidad.",
-            "La Agencia Europea de Defensa (EDA) publica documentos de requisitos armonizados europeos de aeronavegabilidad militar (EMAR). Su existencia no implica aplicación automática en todos los países o programas; deben comprobarse adopción nacional, autoridad competente y base del producto. Los responsables de Procurement, Programme, Quality, Engineering e In-Service colaboran según competencias reales. El resultado educativo consiste en formular una solicitud de revisión trazable, no actualizar manuales de forma unilateral."
+            "La Agencia Europea de Defensa (EDA) publica documentos de requisitos armonizados europeos de aeronavegabilidad militar (EMAR). Su existencia no implica aplicación automática en todos los países o programas; deben comprobarse adopción nacional, autoridad competente y base del producto. Los responsables de Compras, Programas, Calidad, Ingeniería e Soporte en servicio colaboran según competencias reales. El resultado educativo consiste en formular una solicitud de revisión trazable, no actualizar manuales de forma unilateral."
           ],
           "en": [
             "Configuration control identifies which revisions of requirements, documents and components form the assessed baseline. A change needs assessment of effects on interfaces, requirements, safety, support, cost and evidence. A change request is a proposal: only after relevant analyses and reviews may a decision be taken within the applicable framework. If accepted, the new revision and its applicability are controlled.",
@@ -2059,7 +2059,7 @@
           "en": "To transfer evidence to E-02 or K2, assess changed environmental conditions, different interfaces and the function to verify. Old evidence may retain value within scope, but applicability must be justified."
         },
         {
-          "es": "Decisión: Procurement pide un informe con configuración y condiciones identificadas; Engineering prepara la revisión de requisito y método de verificación; Quality registra la versión; Programa solicita una decisión a la autoridad correspondiente. No se modifica ningún manual en este ejercicio.",
+          "es": "Decisión: Compras pide un informe con configuración y condiciones identificadas; Ingeniería prepara la revisión de requisito y método de verificación; Calidad registra la versión; Programa solicita una decisión a la autoridad correspondiente. No se modifica ningún manual en este ejercicio.",
           "en": "Decision: Procurement requests a report with identified configuration and conditions; Engineering prepares requirement and verification-method review; Quality records revision; Programme requests a decision from the relevant authority. No manual is amended in this exercise."
         }
       ],
@@ -2071,7 +2071,7 @@
     "roles": [
       {
         "role": {
-          "es": "Engineering",
+          "es": "Ingeniería",
           "en": "Engineering"
         },
         "text": {
@@ -2081,7 +2081,7 @@
       },
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -2091,7 +2091,7 @@
       },
       {
         "role": {
-          "es": "Quality / Programme",
+          "es": "Calidad / Programas",
           "en": "Quality / Programme"
         },
         "text": {
@@ -2106,7 +2106,7 @@
       10
     ],
     "caseIntro": {
-      "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Procurement y Quality necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance.",
+      "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Compras y Calidad necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance.",
       "en": "Engineering receives a proposal to review environmental assumptions in a fictional design manual. The only report available concerns an earlier configuration. Procurement and Quality need to understand why a valid test cannot transfer without scope review."
     },
     "flowExplanation": [
@@ -2194,7 +2194,7 @@
         "paragraphs": {
           "es": [
             "Una estrategia puede estudiar cambios de diseño, incorporación a productos existentes (retrofit), mejora de soporte o medidas por etapas. El retrofit requiere revisar configuración, interfaces, compatibilidad y evidencia; un nuevo diseño puede integrar condiciones desde el inicio, pero también necesita recursos y validación. No existe una opción universalmente preferible. La comparación debe mantener función y restricciones equivalentes y reconocer incertidumbres.",
-            "El coste del ciclo de vida incluye inversión, desarrollo, verificación, incorporación, uso, mantenimiento, soporte y retirada. Una comparación sin descuento permite entender tendencias, pero no sustituye un business case financiero con incertidumbre y flujos temporales. Una alternativa que reduce un riesgo puede aumentar otro: dependencia energética, complejidad de reparación o dependencia de un proveedor. Este desplazamiento de riesgo puede constituir maladaptación. El análisis debe estudiar el conjunto, no solo un indicador favorable."
+            "El coste del ciclo de vida incluye inversión, desarrollo, verificación, incorporación, uso, mantenimiento, soporte y retirada. Una comparación sin descuento permite entender tendencias, pero no sustituye un justificación económica financiero con incertidumbre y flujos temporales. Una alternativa que reduce un riesgo puede aumentar otro: dependencia energética, complejidad de reparación o dependencia de un proveedor. Este desplazamiento de riesgo puede constituir maladaptación. El análisis debe estudiar el conjunto, no solo un indicador favorable."
           ],
           "en": [
             "A strategy may investigate design changes, retrofit to existing products, support improvements or staged measures. Retrofit requires configuration, interface, compatibility and evidence review; a new design can incorporate conditions from the outset but also needs resources and validation. There is no universally preferable option. Compare equivalent function and constraints and acknowledge uncertainty.",
@@ -2374,7 +2374,7 @@
           "en": "However, A retains an environmental gap and B an unverified interface. Lower cost does not establish that B retains function or is more resilient. Equivalence, support and outstanding risks must be studied."
         },
         {
-          "es": "Decisión: Programme y Finance solicitan una comparación de alcance y costes; Engineering define evidencia técnica; Procurement investiga dependencias; In-Service aporta necesidades de soporte. Se fija un hito para revisar la decisión cuando existan datos representativos.",
+          "es": "Decisión: Programas y Finanzas solicitan una comparación de alcance y costes; Ingeniería define evidencia técnica; Compras investiga dependencias; Soporte en servicio aporta necesidades de soporte. Se fija un hito para revisar la decisión cuando existan datos representativos.",
           "en": "Decision: Programme and Finance request a scope and cost comparison; Engineering defines technical evidence; Procurement investigates dependencies; In-Service contributes support needs. Set a milestone to revisit the decision when representative data are available."
         }
       ],
@@ -2386,7 +2386,7 @@
     "roles": [
       {
         "role": {
-          "es": "Programme / Finance",
+          "es": "Programas / Finanzas",
           "en": "Programme / Finance"
         },
         "text": {
@@ -2396,7 +2396,7 @@
       },
       {
         "role": {
-          "es": "Procurement",
+          "es": "Compras",
           "en": "Procurement"
         },
         "text": {
@@ -2406,7 +2406,7 @@
       },
       {
         "role": {
-          "es": "Engineering / In-Service",
+          "es": "Ingeniería / Soporte en servicio",
           "en": "Engineering / In-Service"
         },
         "text": {
@@ -2416,7 +2416,7 @@
       },
       {
         "role": {
-          "es": "Sustainability / Quality",
+          "es": "Sostenibilidad / Calidad",
           "en": "Sustainability / Quality"
         },
         "text": {
@@ -2434,7 +2434,7 @@
       15
     ],
     "caseIntro": {
-      "es": "Programa y Finance comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias.",
+      "es": "Programa y Finanzas comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias.",
       "en": "Programme and Finance compare two fictional adaptation strategies for generic equipment over ten years. One requires lower initial investment; the other lower annual support cost. Both have open technical questions. The aim is understanding cost alongside function and dependencies."
     },
     "flowExplanation": [
