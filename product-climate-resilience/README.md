@@ -23,3 +23,6 @@ The educational material explains general climate science and engineering concep
 
 ## Embedded visual learning resources
 Eight original bilingual technical SVG illustrations placed alongside the relevant chapters, seven quantitative worked-example charts and one evidence-coverage matrix, with titles, units, interpretation and limitations. Charts use the existing fictional exercise data; illustrations are conceptual and do not represent real platform designs. Existing comparative tables, explained worked cases and module labs remain available.
+
+## Photographic illustration edition
+All eight technical illustrations now use 29 AI-generated photographic crops with accessible bilingual HTML captions. Quantitative charts remain programmatically rendered from fictional course data. Images are illustrative, not evidence of actual Airbus designs or requirements.
