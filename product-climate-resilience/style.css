@@ -32,3 +32,23 @@
 .lab-error{color:#932a24;font-weight:700}
 #stage>.secondary{margin:12px 0 0 10px}
 @media(max-width:760px){.lecture-chapter h3{font-size:20px}.lecture-chapter p{font-size:16px}.data-table{min-width:320px}#stage>.secondary{margin-left:0}}
+
+/* v4 textbook: structured reading, visual explanations and annotated sources */
+.chapter-contents{margin:24px 0;padding:20px;border:1px solid var(--line);background:#f4f0e7;max-width:80ch}
+.chapter-contents h3{font-size:18px}.chapter-contents ol{margin:12px 0 0;padding-left:22px}.chapter-contents li{margin:8px 0;line-height:1.5}.chapter-contents a{color:#244d60;text-decoration:underline;text-underline-offset:3px}
+.lecture-chapter{scroll-margin-top:24px}.lecture-chapter h3{font-size:clamp(20px,2.4vw,25px)}.lecture-chapter p{font-size:17px;line-height:1.78}
+.textbook-figure{margin:32px 0;padding:20px;border:1px solid #aebbc0;background:#edf1ef;border-radius:6px;min-width:0}
+.textbook-figure h3{margin-bottom:16px;color:#203c46}.textbook-figure figcaption{color:#4b595a;font-size:14px;line-height:1.5}
+.learning-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;align-items:stretch;margin:14px 0 22px}
+.flow-cell{position:relative;padding:12px 9px;background:#fffdf8;border:1px solid #a2b0b0;border-top:4px solid #426e7b;min-width:0;overflow-wrap:anywhere}
+.flow-index{display:block;font:700 12px ui-monospace,monospace;color:#835327;margin-bottom:8px}
+.flow-cell strong{font-size:14px;line-height:1.4;display:block}
+.textbook-table{border-collapse:collapse;width:100%;min-width:360px;font-size:15px;background:#fffdf8}.textbook-table th,.textbook-table td{padding:11px 10px;border-bottom:1px solid #c8cfcb;text-align:left;vertical-align:top}.textbook-table thead th{background:#dce5e2;color:#203c46}
+.textbook-table tbody th{font-weight:650}.textbook-figure .table-wrap{margin-bottom:10px}
+.worked-example{border-left:5px solid #a65b28;background:#f2e6d6;padding:22px;margin:26px 0}.worked-example h3{font-size:21px}.worked-example ol{padding-left:22px}.worked-example li{margin:13px 0;font-size:16px;line-height:1.65}
+.role-application{margin:32px 0}.role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.role-card{padding:16px;border:1px solid #b5c2c1;background:#fffdf8;min-width:0}.role-card h4{margin:0 0 7px;font-size:16px;color:#254753}.role-card p{font-size:15px;line-height:1.6;margin:0}
+.lesson-glossary{padding:20px;border-top:2px solid #426e7b;background:#f4f0e7;margin:30px 0}.lesson-glossary dl{margin:0}.lesson-glossary dt{font-weight:750;margin:15px 0 4px}.lesson-glossary dd{margin:0 0 12px;font-size:16px;line-height:1.6}
+.source-card{border-top:1px solid var(--line);padding:10px 0}.source-card a{display:block;font-weight:700;overflow-wrap:anywhere;font-size:15px;color:#244d60}.source-card p{font-size:14px;line-height:1.55;margin:4px 0;color:var(--muted)}
+.lesson-preview{font-size:14px;padding:7px 12px;min-height:36px;margin-bottom:8px;background:#fffdf8}
+@media(max-width:760px){.learning-flow,.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.textbook-figure{padding:12px}.textbook-table{min-width:320px}.lecture-chapter p{font-size:16px}}
+@media(max-width:420px){.role-grid{grid-template-columns:1fr}}

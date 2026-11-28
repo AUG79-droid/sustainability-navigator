@@ -381,8 +381,8 @@
         "en": "Lab 03 · Density sensitivity"
       },
       "brief": {
-        "es": "Compara dos estados idealizados de aire seco a igual presión. No se calcula ninguna prestación aeronáutica.",
-        "en": "Compare two idealised dry-air states at equal pressure. No aircraft performance is calculated."
+        "es": "Compara tres estados idealizados de aire seco: A mantiene la presión de referencia y B también la modifica. No se calcula ninguna prestación aeronáutica.",
+        "en": "Compare three idealised dry-air states: A retains baseline pressure and B also changes it. No aircraft performance is calculated."
       },
       "rows": [
         [

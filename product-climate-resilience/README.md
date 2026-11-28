@@ -1,8 +1,6 @@
-# Product Climate Resilience — academy v3
+# Product Climate Resilience — university-style interactive textbook v4
 
-Eight bilingual modules with 24 developed chapters (48 paragraphs per language), 72 optional technical reference sections, eight mandatory applied labs, 25 linked objective tasks and eight written justifications, followed by a seven-section integrated 2050 review dossier. No standalone multiple-choice question sequence in the main route. The legacy 64-question bank is retained in content.js for compatibility and reference; not a completion requirement.
-
-The home, objectives and learning screens are distinct. Progress and draft answers use a new local v3 key. The existing Navigator assessment and resource identity are preserved. Objective lab calculations/selections receive feedback after submission. Written work and technical claims require human review; completion is not approval, qualification or demonstrated competency.
+Audience: adult aerospace professionals without a climate-science specialism. Eight modules; 32 developed chapters; eight visual concept sequences, eight explanatory tables, eight worked examples, 27 role applications and 24 glossary terms, in Spanish and English. Public source links are identified by title, scope and purpose. Legacy short theory and quiz content remains in content.js for compatibility only; not shown in v4. Modules may be consulted independently from the learning objectives, without marking any activity complete. Main route remains eight applied labs (25 objective tasks and eight written analyses) and the seven-part integrated dossier. Local v4 state separates this edition from v3. The Navigator resource identity and pre/post instrument are preserved.
 
 ## Learning traceability and acceptance (proposed, not approved)
 
@@ -18,8 +16,7 @@ The home, objectives and learning screens are distinct. Progress and draft answe
 | Programme longevity | 8 | strategy | alternative trade-offs, indicator, residual risk and trigger |
 
 
-## Acceptance and open gates
 
-- Engineering/Science specialist review of theory and exercise scope: pending.
-- End-to-end ES/EN browser, responsive, persistence and Navigator integration: verified only when new CI runs succeed.
-- Pilot approval: pending. Public sources provide context, not Airbus-specific design requirements. All data are fictional. No operational advice, real platform performance model or confidential information.
+## Review and acceptance
+
+The educational material explains general climate science and engineering concepts using fictional data, no real platform performance or company requirements. Public references are annotated; applicability of technical standards must be checked. Technical and pedagogical review by authorised subject matter specialists and a representative learner pilot remain pending. Browser and deployment verification are governed by CI; never treat a Git commit as confirmed publication. No automatic grading of written technical competence.
