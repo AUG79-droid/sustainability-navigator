@@ -32,3 +32,5 @@ Eight mandatory two-round budget allocation missions, 48 possible actions, eight
 
 ## Navigation and assessment clarity
 Review theory and completed exercises from the module rail without altering progress. Previous-page control opens the previous learning activity and allows resuming the current position. Spanish numeric inputs use comma decimals; English uses decimal points. Assessment explains the separate baseline/final probes, professional survey and game score.
+
+Saved V4 lab submissions remain available as read-only archived exercises in the module rail; they do not count as V5 game completion.
