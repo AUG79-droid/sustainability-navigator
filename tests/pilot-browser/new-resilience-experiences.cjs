@@ -10,7 +10,7 @@ for(let i=0;i<18;i++){
   await page.locator("#cards .result-card").nth(j).click();
   assert.equal(await page.locator("#detail").isVisible(),true);
   assert.equal(await page.locator("#detail .work-panel li").count(),3);
-  assert.equal(await page.locator("#detail .hybrid-actions button").count(),3);
+  assert.equal(await page.locator("#detail .hybrid-actions > *").count(),3);
   await page.locator("#detail > button").first().click();
  }
 }
@@ -18,11 +18,11 @@ await page.locator("#modeSearch").click();
 await page.locator("#query").fill(lang==="es"?"proveedores":"supplier");
 assert.ok(await page.locator("#cards .result-card").count()>0);
 await page.locator("#cards .result-card").first().click();
-const dlCard=page.waitForEvent("download");
-await page.locator("#detail .hybrid-actions button").nth(1).click();
-const card=await dlCard;
+const downloadLink=page.locator("#detail .hybrid-actions a[download]");
+assert.ok((await downloadLink.getAttribute("href")).startsWith("data:text/plain"));
+const [card]=await Promise.all([page.waitForEvent("download"),downloadLink.click()]);
 assert.ok(fs.readFileSync(await card.path(),"utf8").length>100);
-await page.locator("#detail .hybrid-actions button").nth(2).click();
+await page.locator("#detail .hybrid-actions button").last().click();
 await page.locator("#modeSaved").click();
 assert.equal(await page.locator("#cards .result-card").count(),1);
 await page.reload();
