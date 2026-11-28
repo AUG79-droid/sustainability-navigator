@@ -242,7 +242,11 @@
           "es": "Aplicación profesional: Procurement solicita al proveedor documentación sobre las condiciones de almacenamiento y funcionamiento, alcance de ensayos y configuración. Sustainability aporta el indicador climático; In-Service aporta información de uso; Ingeniería compara la evidencia y determina si existe una brecha. No se selecciona un proveedor ni se cambia un requisito solo por los 23 días.",
           "en": "Professional application: Procurement requests supplier documentation on storage and operating conditions, test scope and configuration. Sustainability provides the climate indicator; In-Service contributes usage information; Engineering compares evidence and determines whether a gap exists. No supplier selection or requirement change follows from the 23 days alone."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: conocer qué etapas podrían verse afectadas permite solicitar evidencia y anticipar adaptaciones antes de que surjan limitaciones de servicio. El número de días cálidos no mide resiliencia.",
+        "en": "Resilience: identifying potentially affected stages enables evidence requests and anticipates adaptations before service constraints arise. Hot-day counts do not measure resilience."
+      }
     },
     "roles": [
       {
@@ -442,8 +446,8 @@
     ],
     "visual": {
       "title": {
-        "es": "Calor exterior ≠ temperatura interna",
-        "en": "Ambient heat ≠ internal temperature"
+        "es": "Del calor exterior a la función del equipo",
+        "en": "From outdoor heat to equipment function"
       },
       "caption": {
         "es": "Cadena conceptual: cada nivel necesita información propia; no es un modelo de producto.",
@@ -451,45 +455,45 @@
       },
       "headers": [
         {
-          "es": "Nivel",
-          "en": "Level"
+          "es": "Etapa de análisis",
+          "en": "Analysis stage"
         },
         {
-          "es": "Factor relevante",
-          "en": "Relevant factor"
+          "es": "Qué ocurre en el caso",
+          "en": "What happens in this case"
         },
         {
-          "es": "Qué verificar",
-          "en": "What to verify"
+          "es": "Qué necesitamos comprobar",
+          "en": "What we need to check"
         }
       ],
       "rows": [
         [
           {
-            "es": "Entorno",
-            "en": "Environment"
+            "es": "Entorno exterior",
+            "en": "Outdoor environment"
           },
           {
-            "es": "Temperatura, radiación y duración",
-            "en": "Temperature, radiation and duration"
+            "es": "Datos del lugar: temperatura máxima, radiación y duración del calor.",
+            "en": "Location data: maximum temperature, radiation and heat duration."
           },
           {
-            "es": "Perfil ambiental",
-            "en": "Environmental profile"
+            "es": "Información climática y exposición real durante el uso.",
+            "en": "Climate information and actual exposure during use."
           }
         ],
         [
           {
-            "es": "Interfaz térmica",
-            "en": "Thermal interface"
+            "es": "Intercambio de calor",
+            "en": "Heat exchange"
           },
           {
-            "es": "Conducción, convección, radiación",
-            "en": "Conduction, convection, radiation"
+            "es": "El recinto y el propio circuito modifican la temperatura.",
+            "en": "The enclosure and circuit change temperature."
           },
           {
-            "es": "Condiciones de transferencia",
-            "en": "Transfer conditions"
+            "es": "Condiciones de instalación y evidencia del análisis térmico.",
+            "en": "Installation conditions and thermal-analysis evidence."
           }
         ],
         [
@@ -498,49 +502,65 @@
             "en": "Component"
           },
           {
-            "es": "Temperatura y ciclos reales",
-            "en": "Actual temperature and cycles"
+            "es": "Temperatura interna y duración de la exposición.",
+            "en": "Internal temperature and exposure duration."
           },
           {
-            "es": "Margen y durabilidad",
-            "en": "Margin and durability"
+            "es": "Mediciones o estimaciones, incertidumbre y durabilidad.",
+            "en": "Measurements or estimates, uncertainty and durability."
           }
         ],
         [
           {
-            "es": "Función",
-            "en": "Function"
+            "es": "Función de diagnóstico",
+            "en": "Diagnostic function"
           },
           {
-            "es": "Consecuencia de degradación",
-            "en": "Consequence of degradation"
+            "es": "Posible pérdida de estabilidad o degradación con el tiempo.",
+            "en": "Potential instability or degradation over time."
           },
           {
-            "es": "Criterio funcional y evidencia",
-            "en": "Functional criterion and evidence"
+            "es": "Criterio funcional, configuración y evidencia representativa.",
+            "en": "Functional criterion, configuration and representative evidence."
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "La tabla desglosa las cuatro etapas anteriores. Permite saber qué información debe solicitar Compras y qué debe comprobar Ingeniería antes de afirmar que el equipo está preparado para un entorno más cálido.",
+        "en": "The table breaks down the four preceding stages. It identifies what Procurement needs to request and Engineering needs to check before claiming equipment is prepared for warmer conditions."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: interpretar un margen incierto",
-        "en": "Worked example: interpreting an uncertain margin"
+        "es": "Caso resuelto: ¿podemos confiar en el margen térmico del equipo?",
+        "en": "Worked case: can we rely on the equipment thermal margin?"
       },
       "steps": [
         {
-          "es": "Criterio superior ficticio: 80 °C. Estimación interna: 77–83 °C. Margen = 80 − temperatura interna.",
-          "en": "Fictional upper criterion: 80°C. Internal estimate: 77–83°C. Margin = 80 − internal temperature."
+          "es": "Situación profesional. Ingeniería estudia si un equipo electrónico genérico puede conservar su función de diagnóstico en un entorno futuro más cálido. Compras necesita saber qué información pedir al proveedor antes de respaldar una decisión.",
+          "en": "Professional situation. Engineering is investigating whether generic electronic equipment can retain its diagnostic function in a warmer future. Procurement needs to know what evidence to request before supporting a decision."
         },
         {
-          "es": "Margen mínimo = 80 − 83 = −3 °C. Máximo = 80 − 77 = +3 °C. La incertidumbre atraviesa cero.",
-          "en": "Minimum margin = 80 − 83 = −3°C. Maximum = 80 − 77 = +3°C. Uncertainty crosses zero."
+          "es": "Dato 1: se adopta un criterio didáctico de temperatura interna máxima de 80 °C para la función estudiada. Es ficticio y no es una especificación de Airbus. Dato 2: un análisis preliminar estima 80 °C, con un rango de 77 a 83 °C debido a incertidumbre sobre la transferencia de calor. Todas las temperaturas se refieren al interior del mismo equipo, en condiciones comparables.",
+          "en": "Data 1: a fictional maximum internal temperature criterion of 80°C is adopted for the studied function. It is not an Airbus specification. Data 2: a preliminary analysis estimates 80°C, with a range of 77–83°C because of uncertainty in heat transfer. All temperatures concern the same equipment interior under comparable conditions."
         },
         {
-          "es": "Conclusión: brecha abierta; no se deduce una probabilidad de fallo. Revisar representatividad del modelo y la evidencia de función y durabilidad.",
-          "en": "Conclusion: open gap; no failure probability follows. Review model representativeness and function/durability evidence."
+          "es": "¿Qué es el margen? Es la diferencia entre el máximo admitido en este ejemplo y la temperatura interna estimada. Si el resultado es positivo, la estimación queda por debajo del criterio; si es negativo, lo supera. Cero significa que no queda margen.",
+          "en": "What is margin? It is the difference between the example maximum criterion and estimated internal temperature. A positive result is below the criterion; a negative result exceeds it. Zero means no margin remains."
+        },
+        {
+          "es": "Calculamos ambos extremos: con 77 °C, margen = 80 − 77 = +3 °C; con 83 °C, margen = 80 − 83 = −3 °C. Por tanto, el margen posible abarca de −3 a +3 °C. El gráfico representa este intervalo, no dos alternativas ni una probabilidad de fallo.",
+          "en": "Calculate both ends: at 77°C, margin = 80 − 77 = +3°C; at 83°C, margin = 80 − 83 = −3°C. Possible margin thus spans −3 to +3°C. The chart represents this interval, not two options or a failure probability."
+        },
+        {
+          "es": "Decisión: no podemos afirmar que el margen sea suficiente para todas las condiciones estudiadas. Compras solicita al proveedor el alcance de sus ensayos; Ingeniería revisa el modelo térmico y la evidencia de función y durabilidad; Programa mantiene abierta la decisión hasta disponer de evidencia adecuada.",
+          "en": "Decision: we cannot claim sufficient margin for all assessed conditions. Procurement requests supplier test scope; Engineering reviews the thermal model and functional/durability evidence; Programme retains the open decision pending adequate evidence."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Traducción a resiliencia: anticipar la posible pérdida de margen permite investigar una vulnerabilidad antes de que se convierta en una limitación de servicio. El valor potencial es proteger continuidad y mantenibilidad; aún no se ha demostrado una mejora real.",
+        "en": "Resilience translation: anticipating possible margin loss allows a vulnerability to be investigated before it becomes a service constraint. Potential value is continuity and maintainability; actual improvement is not yet demonstrated."
+      }
     },
     "roles": [
       {
@@ -590,6 +610,52 @@
       4,
       7,
       13
+    ],
+    "caseIntro": {
+      "es": "Continuamos con un equipo electrónico ficticio que controla una función de diagnóstico. El programa estudia si los episodios de calor futuro podrían afectar a su funcionamiento o aumentar las intervenciones de mantenimiento. No estamos estudiando una aeronave concreta. Necesitamos distinguir el calor exterior de la temperatura que alcanza el propio equipo y comprobar qué evidencia existe.",
+      "en": "We continue with fictional electronic equipment providing a diagnostic function. The programme is investigating whether future heat episodes could affect its operation or increase maintenance needs. No specific aircraft is assessed. We must distinguish outdoor heat from actual equipment temperature and check available evidence."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Ambiente exterior: ¿qué calor recibe el equipo?",
+          "en": "Outdoor environment: what heat reaches the equipment?"
+        },
+        "text": {
+          "es": "Una jornada calurosa expone el recinto al aire caliente y a la radiación solar. La temperatura exterior es un dato de partida, no la temperatura del circuito.",
+          "en": "A hot day exposes the enclosure to warm air and sunlight. Outdoor temperature is a starting point, not circuit temperature."
+        }
+      },
+      {
+        "title": {
+          "es": "Transferencia de calor: ¿cómo llega o sale la energía?",
+          "en": "Heat transfer: how does energy enter or leave?"
+        },
+        "text": {
+          "es": "El recinto transmite parte del calor y el circuito genera calor al funcionar. La conducción, convección y radiación determinan cómo se intercambia esa energía.",
+          "en": "The enclosure transfers some heat and the circuit generates heat while operating. Conduction, convection and radiation determine energy exchange."
+        }
+      },
+      {
+        "title": {
+          "es": "Temperatura interna: ¿qué alcanza el componente?",
+          "en": "Internal temperature: what does the component experience?"
+        },
+        "text": {
+          "es": "Se necesitan mediciones o estimaciones representativas del equipo instalado. El resultado puede diferir del ambiente exterior.",
+          "en": "Representative measurements or estimates of installed equipment are needed. The result can differ from ambient conditions."
+        }
+      },
+      {
+        "title": {
+          "es": "Función y margen: ¿hay suficiente evidencia?",
+          "en": "Function and margin: is there enough evidence?"
+        },
+        "text": {
+          "es": "Comparamos la temperatura interna con un criterio de la misma función y configuración. Si el margen no está demostrado, pedimos revisión técnica; no declaramos un fallo.",
+          "en": "Compare internal temperature with a criterion for the same function and configuration. If margin is not demonstrated, request technical review; do not declare failure."
+        }
+      }
     ]
   },
   {
@@ -757,27 +823,43 @@
             "en": "Operating limit"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "Cada fila separa una relación física conocida de una conclusión que no podemos extraer sin un modelo de producto. Así se evita confundir una propiedad del aire con una prestación aeronáutica.",
+        "en": "Each row separates a known physical relationship from a conclusion we cannot draw without a product model. This avoids confusing an air property with aircraft performance."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: densidad relativa",
-        "en": "Worked example: relative density"
+        "es": "Caso resuelto: comparar dos ambientes sin confundir densidad y prestaciones",
+        "en": "Worked case: compare two environments without confusing density and performance"
       },
       "steps": [
         {
-          "es": "A igual presión, aire seco ideal a 293 K y 313 K. La razón de densidades es 293/313 ≈ 0,936.",
-          "en": "At equal pressure, ideal dry air at 293 K and 313 K. Density ratio is 293/313 ≈ 0.936."
+          "es": "Situación: un responsable de programa pide determinar si el aumento de temperatura merece revisar documentación ambiental de un equipo que intercambia calor con el aire. No disponemos de un modelo de producto.",
+          "en": "Situation: a programme owner asks whether rising temperature warrants review of environmental documentation for air heat-exchange equipment. No product model is available."
         },
         {
-          "es": "Reducción relativa: (1 − 0,936) × 100 ≈ 6,4 %. Se compara una propiedad del aire, no prestaciones.",
-          "en": "Relative reduction: (1 − 0.936) × 100 ≈ 6.4%. This compares an air property, not performance."
+          "es": "Datos ficticios: 20 °C (aproximadamente 293 K) y 40 °C (313 K), con aire seco ideal a igual presión. Kelvin es la escala absoluta de temperatura necesaria para aplicar la ecuación de los gases.",
+          "en": "Fictional data: 20°C (approximately 293 K) and 40°C (313 K), ideal dry air at equal pressure. Kelvin is the absolute temperature scale needed for the gas equation."
         },
         {
-          "es": "Si además cambia la presión, se debe incluir su razón. Cualquier efecto en prestaciones requiere evidencia específica.",
-          "en": "If pressure also changes, include its ratio. Any performance effect needs specific evidence."
+          "es": "La densidad es inversamente proporcional a la temperatura absoluta cuando la presión es constante. Dividimos la densidad futura entre la histórica: 293/313 = 0,936 aproximadamente. Tomando la histórica como 100 %, la futura es 93,6 %.",
+          "en": "Density is inversely proportional to absolute temperature at constant pressure. Divide future density by baseline: 293/313 ≈ 0.936. With baseline at 100%, future density is 93.6%."
+        },
+        {
+          "es": "La reducción es 100 − 93,6 = 6,4 %. Si la presión también baja al 95 % de la inicial, la razón es 0,95 × 293/313 ≈ 0,889: queda el 88,9 % de densidad. El gráfico compara estos tres estados.",
+          "en": "Reduction is 100 − 93.6 = 6.4%. If pressure also drops to 95% of baseline, ratio is 0.95 × 293/313 ≈ 0.889: 88.9% density remains. The chart compares these three states."
+        },
+        {
+          "es": "Decisión: Ingeniería debe comprobar si la evidencia del equipo representa esas condiciones. Compras puede solicitar presión, temperatura, configuración y alcance de los informes. No se deduce un 6,4 % de pérdida de función o prestaciones.",
+          "en": "Decision: Engineering must check whether equipment evidence represents those conditions. Procurement can request pressure, temperature, configuration and report scope. A 6.4% loss of function or performance cannot be inferred."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: identificar con antelación condiciones que requieren revisión ayuda a evitar decisiones de suministro o diseño basadas en evidencia fuera de alcance. La continuidad futura es un objetivo, no un resultado calculado.",
+        "en": "Resilience: identifying conditions requiring review in advance helps avoid supply or design decisions based on out-of-scope evidence. Future continuity is an objective, not a calculated outcome."
+      }
     },
     "roles": [
       {
@@ -817,6 +899,52 @@
       6,
       8,
       12
+    ],
+    "caseIntro": {
+      "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Procurement recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis.",
+      "en": "A programme studies whether air in a future environment could be less dense. Procurement receives documents from two suppliers prepared under different atmospheric conditions. The aim is to understand the physical change and why reports require assumption checks before comparison."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Condiciones atmosféricas",
+          "en": "Atmospheric conditions"
+        },
+        "text": {
+          "es": "Temperatura, presión y humedad describen el estado del aire. Hay que conocerlas antes de comparar dos informes.",
+          "en": "Temperature, pressure and humidity describe air state. They must be known before comparing reports."
+        }
+      },
+      {
+        "title": {
+          "es": "Densidad del aire",
+          "en": "Air density"
+        },
+        "text": {
+          "es": "Es la masa contenida en un volumen; puede cambiar aunque el lugar sea el mismo.",
+          "en": "It is mass in a volume; it can change at the same location."
+        }
+      },
+      {
+        "title": {
+          "es": "Función dependiente del aire",
+          "en": "Air-dependent function"
+        },
+        "text": {
+          "es": "El aire interviene en fuerzas aerodinámicas y en intercambios de calor. La respuesta concreta necesita evidencia específica.",
+          "en": "Air affects aerodynamic forces and heat exchange. Specific responses require specific evidence."
+        }
+      },
+      {
+        "title": {
+          "es": "Revisión de evidencia",
+          "en": "Evidence review"
+        },
+        "text": {
+          "es": "Comprobar qué condiciones y configuraciones cubren los informes antes de trasladar resultados al producto.",
+          "en": "Check covered conditions and configurations before transferring results to product."
+        }
+      }
     ]
   },
   {
@@ -998,27 +1126,43 @@
             "en": "Which function depends on that flow?"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "La tabla ayuda a identificar qué se está midiendo en cada mecanismo. Un ensayo de pérdida de espesor no demuestra automáticamente que también se evite una obstrucción o que mejore la capacidad de reparación.",
+        "en": "The table helps identify what is measured in each mechanism. A thickness-loss test does not automatically establish blockage prevention or improved repairability."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: pérdida de espesor",
-        "en": "Worked example: thickness loss"
+        "es": "Caso resuelto: ¿el material B dura un 40 % más?",
+        "en": "Worked case: does material B last 40% longer?"
       },
       "steps": [
         {
-          "es": "Probetas A y B: 0,30 y 0,18 mm de pérdida, mismo ensayo ficticio.",
-          "en": "Specimens A and B: 0.30 and 0.18 mm loss, same fictional test."
+          "es": "Situación: dos proveedores presentan probetas (muestras de material) A y B sometidas al mismo ensayo ficticio de partículas. Compras necesita interpretar la diferencia antes de solicitar una revisión a Ingeniería.",
+          "en": "Situation: two suppliers present specimens (material samples) A and B subjected to the same fictional particle test. Procurement needs to interpret the difference before requesting Engineering review."
         },
         {
-          "es": "Reducción relativa = (0,30 − 0,18)/0,30 × 100 = 40 %.",
-          "en": "Relative reduction = (0.30 − 0.18)/0.30 × 100 = 40%."
+          "es": "A pierde 0,30 mm de espesor y B pierde 0,18 mm. Se mide la cantidad de material perdido, no el tiempo de servicio. Las condiciones del ensayo son comparables por hipótesis.",
+          "en": "A loses 0.30 mm thickness and B loses 0.18 mm. This measures material loss, not service time. Test conditions are comparable by assumption."
         },
         {
-          "es": "El 40 % corresponde a ese indicador y ensayo; no a vida de servicio, fiabilidad o disponibilidad. Falta evidencia de interfaces y durabilidad.",
-          "en": "The 40% applies to that indicator and test, not service life, reliability or availability. Interface and durability evidence is missing."
+          "es": "Diferencia absoluta: 0,30 − 0,18 = 0,12 mm. Para expresar la reducción respecto a A, dividimos 0,12 entre 0,30 y multiplicamos por 100: 40 %.",
+          "en": "Absolute difference: 0.30 − 0.18 = 0.12 mm. To express reduction relative to A, divide 0.12 by 0.30 and multiply by 100: 40%."
+        },
+        {
+          "es": "El gráfico muestra que B perdió menos espesor en ese ensayo. No afirma que dure un 40 % más. Si C pierde 0,10 mm bajo otro perfil de partículas, no podemos clasificarlo con A y B.",
+          "en": "The chart shows B lost less thickness in that test. It does not claim 40% longer life. If C loses 0.10 mm under another particle profile, we cannot rank it against A and B."
+        },
+        {
+          "es": "Decisión: solicitar condiciones de ensayo, identificación del material, evidencia de durabilidad, interfaces y reparación. Ingeniería decide si el resultado es relevante para la función; In-Service puede aportar necesidades de mantenimiento.",
+          "en": "Decision: request test conditions, material identification, durability, interface and repair evidence. Engineering determines functional relevance; In-Service can contribute maintenance needs."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: investigar deterioro y reparabilidad puede anticipar necesidades de mantenimiento y evitar nuevas dependencias de soporte. La reducción de espesor no demuestra disponibilidad ni extensión de vida.",
+        "en": "Resilience: investigating degradation and repairability can anticipate maintenance needs and avoid new support dependencies. Thickness-loss reduction does not demonstrate availability or life extension."
+      }
     },
     "roles": [
       {
@@ -1057,6 +1201,52 @@
       4,
       7,
       14
+    ],
+    "caseIntro": {
+      "es": "Compras debe comparar dos propuestas de materiales para una superficie genérica expuesta a partículas. Una tercera parece mejor, pero se ensayó en condiciones distintas. El objetivo es aprender a solicitar evidencia comparable y considerar la reparación, no seleccionar un material real.",
+      "en": "Procurement compares two material proposals for a generic particle-exposed surface. A third looks better but was tested under different conditions. The goal is requesting comparable evidence and considering repair, not selecting actual material."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Exposición a partículas",
+          "en": "Particle exposure"
+        },
+        "text": {
+          "es": "Se investiga qué partículas llegan a la superficie y en qué condiciones.",
+          "en": "Investigate which particles reach the surface and under what conditions."
+        }
+      },
+      {
+        "title": {
+          "es": "Mecanismo de deterioro",
+          "en": "Degradation mechanism"
+        },
+        "text": {
+          "es": "Los impactos, el roce, la acumulación y la obstrucción son procesos diferentes.",
+          "en": "Impact, rubbing, accumulation and blockage are distinct processes."
+        }
+      },
+      {
+        "title": {
+          "es": "Indicador observable",
+          "en": "Observable indicator"
+        },
+        "text": {
+          "es": "La pérdida de espesor puede medir erosión; otros mecanismos necesitan otros indicadores.",
+          "en": "Thickness loss can measure erosion; other mechanisms require other indicators."
+        }
+      },
+      {
+        "title": {
+          "es": "Consecuencia funcional",
+          "en": "Functional consequence"
+        },
+        "text": {
+          "es": "Ingeniería debe establecer si el deterioro afecta a una función y si la opción es reparable.",
+          "en": "Engineering must establish whether degradation affects a function and whether the option is repairable."
+        }
+      }
     ]
   },
   {
@@ -1238,27 +1428,43 @@
             "en": "Combined-condition evidence"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "Las filas muestran por qué una prueba mecánica no sustituye una evaluación de humedad o de efectos eléctricos. El último caso indica que tampoco se debe asumir que ensayos individuales cubren una exposición combinada.",
+        "en": "Rows show why a mechanical test cannot replace moisture or electrical assessment. The final case also shows why individual tests cannot be assumed to cover combined exposure."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: cobertura no es seguridad",
-        "en": "Worked example: coverage is not safety"
+        "es": "Caso resuelto: ¿una cobertura del 91,7 % permite cerrar el expediente?",
+        "en": "Worked case: does 91.7% coverage allow dossier closure?"
       },
       "steps": [
         {
-          "es": "Registro ficticio de 12 condiciones: ocho completas, dos parciales y dos sin evidencia.",
-          "en": "Fictional 12-condition register: eight complete, two partial and two lacking evidence."
+          "es": "Situación: Quality recibe un registro con 12 condiciones ficticias de evaluación. Cada condición tiene un estado documental: completa, parcial o sin evidencia. No son 12 fallos ni 12 componentes.",
+          "en": "Situation: Quality receives a register of 12 fictional assessment conditions. Each has a documentary status: complete, partial or missing. They are not 12 failures or components."
         },
         {
-          "es": "Cobertura completa = 8/12 × 100 = 66,7 %. Si se cierran tres brechas, será 11/12 = 91,7 %.",
-          "en": "Complete coverage = 8/12 × 100 = 66.7%. If three gaps close, it becomes 11/12 = 91.7%."
+          "es": "Ocho cuentan con evidencia completa, dos parcial y dos ninguna. Cobertura completa significa únicamente que ocho de las doce condiciones definidas disponen de la evidencia documental prevista en el caso.",
+          "en": "Eight have complete evidence, two partial and two none. Complete coverage only means eight of the twelve defined conditions have the documentary evidence envisaged in the case."
         },
         {
-          "es": "Si la última carencia es crítica, sigue abierta y requiere escalado. Un promedio no compensa una brecha crítica.",
-          "en": "If the last gap is critical, it remains open and needs escalation. An average does not offset a critical gap."
+          "es": "Calculamos 8/12 × 100 = 66,7 %. El gráfico muestra las tres categorías. Si posteriormente se completan tres de las cuatro carencias, la cobertura pasa a 11/12 × 100 = 91,7 %.",
+          "en": "Calculate 8/12 × 100 = 66.7%. The chart shows the three categories. If three of the four gaps are later completed, coverage becomes 11/12 × 100 = 91.7%."
+        },
+        {
+          "es": "Supongamos que la condición que queda abierta es una exposición combinada relevante para una función crítica. Aunque el porcentaje sea alto, la evidencia de esa función sigue pendiente. La cifra no mide probabilidad de fallo ni seguridad.",
+          "en": "Assume the remaining condition is combined exposure relevant to a critical function. Although coverage is high, evidence for that function remains pending. The figure measures neither failure probability nor safety."
+        },
+        {
+          "es": "Decisión: Quality conserva la carencia y su alcance, Ingeniería revisa la criticidad y la evidencia necesaria, y Programa asigna recursos. Solo el proceso autorizado puede determinar el cierre.",
+          "en": "Decision: Quality retains the gap and scope, Engineering reviews criticality and evidence needs, and Programme allocates resources. Only the authorised process can determine closure."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: mantener visibles las carencias críticas y dependencias de recuperación facilita anticipar interrupciones. No se convierte la cobertura documental en una puntuación de resiliencia.",
+        "en": "Resilience: keeping critical gaps and recovery dependencies visible helps anticipate interruptions. Documentary coverage is not a resilience score."
+      }
     },
     "roles": [
       {
@@ -1299,6 +1505,52 @@
       5,
       7,
       11
+    ],
+    "caseIntro": {
+      "es": "Quality revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad.",
+      "en": "Quality reviews a fictional dossier for electronic equipment with environmental protection. It contains twelve conditions requiring investigation. Some are individual and others combined. The goal is prioritising outstanding evidence, not certifying safety."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Fenómeno meteorológico",
+          "en": "Weather phenomenon"
+        },
+        "text": {
+          "es": "Una tormenta puede combinar precipitación, granizo, viento y fenómenos eléctricos.",
+          "en": "A storm can combine precipitation, hail, wind and electrical phenomena."
+        }
+      },
+      {
+        "title": {
+          "es": "Exposición individual o combinada",
+          "en": "Individual or combined exposure"
+        },
+        "text": {
+          "es": "Una interfaz previamente deteriorada puede responder de manera distinta a humedad posterior.",
+          "en": "A previously degraded interface may respond differently to later moisture."
+        }
+      },
+      {
+        "title": {
+          "es": "Función afectada",
+          "en": "Affected function"
+        },
+        "text": {
+          "es": "Cada mecanismo puede afectar una propiedad o función diferente del equipo.",
+          "en": "Each mechanism can affect a different equipment property or function."
+        }
+      },
+      {
+        "title": {
+          "es": "Evidencia y prioridad",
+          "en": "Evidence and priority"
+        },
+        "text": {
+          "es": "Se comprueba qué condiciones cubren los informes y se escala cualquier carencia crítica.",
+          "en": "Check which conditions reports cover and escalate any critical gap."
+        }
+      }
     ]
   },
   {
@@ -1466,27 +1718,43 @@
             "en": "Escalate; authorised review before closure"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "R-01, R-02 y R-03 son identificadores inventados de tres requisitos, no códigos de Airbus. Cada fila muestra un estado distinto y la acción que permite avanzar.",
+        "en": "R-01, R-02 and R-03 are invented identifiers for three requirements, not Airbus codes. Each row shows a different state and action to progress."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: clasificar una brecha",
-        "en": "Worked example: classify a gap"
+        "es": "Caso resuelto: transformar tres requisitos en un plan de revisión",
+        "en": "Worked case: turn three requirements into a review plan"
       },
       "steps": [
         {
-          "es": "Criterio 80 °C; demanda futura 78–83 °C; evidencia parcial.",
-          "en": "Criterion 80°C; future demand 78–83°C; partial evidence."
+          "es": "Situación: el programa recibe tres registros de evidencia. R-01 corresponde al criterio térmico interno de 80 °C de un equipo genérico; R-02 tiene evidencia completa en el alcance estudiado; R-03 carece de evidencia para una función considerada crítica en este caso ficticio.",
+          "en": "Situation: the programme receives three evidence records. R-01 concerns an 80°C internal thermal criterion for generic equipment; R-02 has complete evidence within assessed scope; R-03 lacks evidence for a function considered critical in this fictional case."
         },
         {
-          "es": "Margen mínimo −3 °C; máximo +2 °C. La estimación no permite una conclusión única.",
-          "en": "Minimum margin −3°C; maximum +2°C. The estimate does not support one definite conclusion."
+          "es": "En R-01 se estima una temperatura interna futura de 78 a 83 °C. Restamos cada extremo al criterio: 80 − 83 = −3 °C; 80 − 78 = +2 °C. El gráfico representa el intervalo de margen posible.",
+          "en": "For R-01 future internal temperature is estimated at 78–83°C. Subtract each end from the criterion: 80 − 83 = −3°C; 80 − 78 = +2°C. The chart shows the possible margin range."
         },
         {
-          "es": "Estado abierto, resultado indeterminado. Propuesta: evaluar evidencia representativa; responsable técnico y criterio de cierre por confirmar.",
-          "en": "Open, indeterminate result. Proposal: assess representative evidence; technical owner and closure criterion to be confirmed."
+          "es": "El intervalo cruza cero: hay condiciones estimadas que quedan por debajo y otras por encima del criterio. No permite declarar cumplimiento ni fallo real. R-01 sigue abierto hasta revisar evidencia representativa.",
+          "en": "The interval crosses zero: some estimates are below and others above the criterion. It establishes neither compliance nor actual failure. R-01 remains open pending representative evidence review."
+        },
+        {
+          "es": "R-02 se conserva con su alcance y versión; R-03 debe escalarse por su criticidad, aunque no pueda calcularse un margen. La ausencia de datos es una carencia, no un valor cero.",
+          "en": "Retain R-02 with its scope and revision; escalate R-03 because of criticality, even though margin cannot be calculated. Missing data is a gap, not a zero value."
+        },
+        {
+          "es": "Decisión: Programa registra cada acción y responsable; Ingeniería define qué evidencia permitiría resolver la carencia; Quality conserva trazabilidad y estado. El registro se revisa ante nueva información o cambios de configuración.",
+          "en": "Decision: Programme records each action and owner; Engineering defines evidence needed to resolve the gap; Quality retains traceability and status. Review the register when new information or configuration changes arise."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: un registro permite anticipar decisiones y priorizar recursos antes de que las carencias afecten a la continuidad. Tener un registro no demuestra que los riesgos estén resueltos.",
+        "en": "Resilience: a register enables anticipating decisions and prioritising resources before gaps affect continuity. Having a register does not prove risks are resolved."
+      }
     },
     "roles": [
       {
@@ -1525,6 +1793,52 @@
       7,
       9,
       11
+    ],
+    "caseIntro": {
+      "es": "Un equipo de programa necesita organizar las dudas sobre tres requisitos ficticios de un equipo genérico. Un requisito tiene incertidumbre térmica, otro evidencia completa en su alcance y otro carece de evidencia para una función crítica. El reto es convertir las dudas en acciones trazables.",
+      "en": "A programme team needs to organise uncertainties about three fictional requirements for generic equipment. One has thermal uncertainty, another complete in-scope evidence and another lacks evidence for a critical function. The challenge is turning uncertainty into traceable actions."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Referencia y escenario",
+          "en": "Baseline and scenario"
+        },
+        "text": {
+          "es": "Identificar la función, el criterio original y las condiciones futuras de estudio.",
+          "en": "Identify function, original criterion and future study conditions."
+        }
+      },
+      {
+        "title": {
+          "es": "Requisito y evidencia",
+          "en": "Requirement and evidence"
+        },
+        "text": {
+          "es": "Comprobar si los documentos se refieren a la misma función, magnitud y configuración.",
+          "en": "Check whether documents refer to the same function, quantity and configuration."
+        }
+      },
+      {
+        "title": {
+          "es": "Brecha y prioridad",
+          "en": "Gap and priority"
+        },
+        "text": {
+          "es": "Clasificar qué información falta y qué consecuencias requieren revisión; no inventar un resultado.",
+          "en": "Classify missing information and consequences requiring review; do not invent results."
+        }
+      },
+      {
+        "title": {
+          "es": "Acción y cierre",
+          "en": "Action and closure"
+        },
+        "text": {
+          "es": "Asignar responsable, evidencia necesaria y condición de revisión. El cierre requiere autoridad.",
+          "en": "Assign owner, evidence need and review condition. Closure requires authority."
+        }
+      }
     ]
   },
   {
@@ -1720,27 +2034,39 @@
             "en": "Which configuration is covered?"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "La secuencia muestra qué información debe producir el equipo antes de una decisión. Es un ejemplo de coordinación entre funciones, no un procedimiento interno de Airbus.",
+        "en": "The sequence shows what information the team needs to produce before a decision. It is an example of cross-functional coordination, not an internal Airbus procedure."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: evidencia de otra configuración",
-        "en": "Worked example: evidence from another configuration"
+        "es": "Caso resuelto: ¿sirve el informe de la configuración anterior?",
+        "en": "Worked case: can the earlier configuration report be used?"
       },
       "steps": [
         {
-          "es": "Manual ficticio M-01 revisión A, perfil E-01 histórico y configuración K1; se estudia E-02 para K2.",
-          "en": "Fictional manual M-01 revision A, historical E-01 profile and K1 configuration; E-02 is studied for K2."
+          "es": "Situación: el manual ficticio M-01, revisión A, utiliza el perfil ambiental E-01. Se propone estudiar E-02, un perfil nuevo por condiciones climáticas cambiantes. K1 identifica la configuración antigua y K2 una configuración con interfaces distintas. Todos los identificadores son inventados.",
+          "en": "Situation: fictional manual M-01 revision A uses environmental profile E-01. E-02 is a proposed new profile due to changing climate conditions. K1 identifies the old configuration and K2 one with different interfaces. All identifiers are invented."
         },
         {
-          "es": "Un resultado de K1 no acredita automáticamente K2. Se identifican diferencias de interfaces y condiciones, y se analiza aplicabilidad.",
-          "en": "A K1 result does not automatically establish K2. Identify interface and condition differences and assess applicability."
+          "es": "El único informe aporta evidencia parcial para E-01 con K1. La matriz muestra las combinaciones de perfiles y configuraciones. Una celda sin evidencia indica que no se ha aportado documentación para esa combinación, no que exista un fallo demostrado.",
+          "en": "The only report provides partial evidence for E-01 with K1. The matrix shows combinations of profiles and configurations. A missing-evidence cell means no documentation has been supplied for that combination, not proven failure."
         },
         {
-          "es": "La solicitud documenta los requisitos afectados, evidencia pendiente, revisión y autoridad. No modifica el manual por sí misma.",
-          "en": "The request documents affected requirements, outstanding evidence, review and authority. It does not itself amend the manual."
+          "es": "Para trasladar evidencia a E-02 o K2 hay que estudiar qué condición ambiental cambió, qué interfaces son distintas y qué función se pretende verificar. La evidencia antigua puede conservar valor dentro de su alcance, pero su aplicabilidad debe justificarse.",
+          "en": "To transfer evidence to E-02 or K2, assess changed environmental conditions, different interfaces and the function to verify. Old evidence may retain value within scope, but applicability must be justified."
+        },
+        {
+          "es": "Decisión: Procurement pide un informe con configuración y condiciones identificadas; Engineering prepara la revisión de requisito y método de verificación; Quality registra la versión; Programa solicita una decisión a la autoridad correspondiente. No se modifica ningún manual en este ejercicio.",
+          "en": "Decision: Procurement requests a report with identified configuration and conditions; Engineering prepares requirement and verification-method review; Quality records revision; Programme requests a decision from the relevant authority. No manual is amended in this exercise."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: revisar hipótesis y requisitos a tiempo puede reducir la necesidad de adaptaciones tardías y facilitar la continuidad a largo plazo. La propuesta no equivale a aprobación ni a conformidad demostrada.",
+        "en": "Resilience: timely review of assumptions and requirements can reduce the need for late adaptations and facilitate long-term continuity. A proposal is not approval or demonstrated conformity."
+      }
     },
     "roles": [
       {
@@ -1778,6 +2104,52 @@
       7,
       9,
       10
+    ],
+    "caseIntro": {
+      "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Procurement y Quality necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance.",
+      "en": "Engineering receives a proposal to review environmental assumptions in a fictional design manual. The only report available concerns an earlier configuration. Procurement and Quality need to understand why a valid test cannot transfer without scope review."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Hipótesis ambiental",
+          "en": "Environmental assumption"
+        },
+        "text": {
+          "es": "El perfil histórico podría no representar el entorno futuro; se documenta la razón de revisión.",
+          "en": "The historical profile may not represent the future environment; document the reason for review."
+        }
+      },
+      {
+        "title": {
+          "es": "Requisito y configuración",
+          "en": "Requirement and configuration"
+        },
+        "text": {
+          "es": "Identificar qué función, documento, versión e interfaces están afectados.",
+          "en": "Identify affected function, document, revision and interfaces."
+        }
+      },
+      {
+        "title": {
+          "es": "Verificación y validación",
+          "en": "Verification and validation"
+        },
+        "text": {
+          "es": "Comprobar si la evidencia existente cubre la nueva condición y configuración; definir lo que falta.",
+          "en": "Check whether existing evidence covers the new condition and configuration; define what is missing."
+        }
+      },
+      {
+        "title": {
+          "es": "Revisión autorizada",
+          "en": "Authorised review"
+        },
+        "text": {
+          "es": "Presentar una solicitud trazable; la decisión de aprobar o modificar corresponde a las funciones autorizadas.",
+          "en": "Submit a traceable request; approval or amendment belongs to authorised functions."
+        }
+      }
     ]
   },
   {
@@ -1973,27 +2345,43 @@
             "en": "Needs scope and assumptions"
           }
         ]
-      ]
+      ],
+      "intro": {
+        "es": "Los indicadores de la tabla permiten hacer seguimiento de aspectos diferentes. No se suman para obtener una nota de resiliencia: cada uno requiere un dato, alcance y responsable propios.",
+        "en": "Table indicators monitor different aspects. They are not added into a resilience score: each needs its own data, scope and owner."
+      }
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: comparar alternativas a diez años",
-        "en": "Worked example: compare options over ten years"
+        "es": "Caso resuelto: ¿la alternativa más barata es la más resiliente?",
+        "en": "Worked case: is the cheaper option the more resilient one?"
       },
       "steps": [
         {
-          "es": "Datos ficticios: A inversión 100 y soporte anual 12; B inversión 160 y soporte anual 5. Unidades genéricas, sin descuento.",
-          "en": "Fictional data: A investment 100 and annual support 12; B investment 160 and annual support 5. Generic units, no discounting."
+          "es": "Situación: el programa necesita conservar una función durante diez años. A requiere una inversión inicial de 100 unidades de coste ficticias y soporte anual de 12; B requiere 160 inicialmente y 5 al año. No son euros ni costes reales de Airbus.",
+          "en": "Situation: the programme needs to retain a function for ten years. A requires 100 fictional cost units initially and 12 annually for support; B requires 160 initially and 5 annually. These are not euros or actual Airbus costs."
         },
         {
-          "es": "A = 100 + 10×12 = 220; B = 160 + 10×5 = 210. Diferencia: 10 unidades a favor de B en este cálculo acotado.",
-          "en": "A = 100 + 10×12 = 220; B = 160 + 10×5 = 210. Difference: 10 units favouring B in this bounded calculation."
+          "es": "Para entender el efecto del tiempo utilizamos una suma simple, sin inflación, descuento ni incertidumbre: coste acumulado = inversión inicial + años × soporte anual. Solo comparamos estos dos conceptos de coste.",
+          "en": "To understand the time effect use a simple sum without inflation, discounting or uncertainty: cumulative cost = initial investment + years × annual support. Only these two cost categories are compared."
         },
         {
-          "es": "Si A conserva una brecha ambiental y B una interfaz sin verificar, no se aprueba ninguna por coste. Definir evidencia, riesgos, responsables y revisión.",
-          "en": "If A retains an environmental gap and B an unverified interface, approve neither on cost. Define evidence, risks, owners and review."
+          "es": "A: 100 + 10 × 12 = 220. B: 160 + 10 × 5 = 210. El gráfico muestra cómo B empieza más cara, pero acumula coste más lentamente. Al año 10 la diferencia es de 10 unidades ficticias a favor de B.",
+          "en": "A: 100 + 10 × 12 = 220. B: 160 + 10 × 5 = 210. The chart shows B starts more expensive but accumulates cost more slowly. At year 10 the difference is 10 fictional units in B's favour."
+        },
+        {
+          "es": "Sin embargo, A conserva una brecha ambiental y B una interfaz sin verificar. El menor coste no demuestra que B conserve la función ni que sea más resiliente. Deben estudiarse equivalencia, soporte y riesgos pendientes.",
+          "en": "However, A retains an environmental gap and B an unverified interface. Lower cost does not establish that B retains function or is more resilient. Equivalence, support and outstanding risks must be studied."
+        },
+        {
+          "es": "Decisión: Programme y Finance solicitan una comparación de alcance y costes; Engineering define evidencia técnica; Procurement investiga dependencias; In-Service aporta necesidades de soporte. Se fija un hito para revisar la decisión cuando existan datos representativos.",
+          "en": "Decision: Programme and Finance request a scope and cost comparison; Engineering defines technical evidence; Procurement investigates dependencies; In-Service contributes support needs. Set a milestone to revisit the decision when representative data are available."
         }
-      ]
+      ],
+      "resilience": {
+        "es": "Resiliencia: la planificación por etapas permite anticipar inversiones y dependencias que podrían afectar al servicio. La comparación ficticia no prueba ahorros, extensión de vida o disponibilidad.",
+        "en": "Resilience: staged planning anticipates investments and dependencies that could affect service. The fictional comparison does not establish savings, life extension or availability."
+      }
     },
     "roles": [
       {
@@ -2044,6 +2432,52 @@
       9,
       11,
       15
+    ],
+    "caseIntro": {
+      "es": "Programa y Finance comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias.",
+      "en": "Programme and Finance compare two fictional adaptation strategies for generic equipment over ten years. One requires lower initial investment; the other lower annual support cost. Both have open technical questions. The aim is understanding cost alongside function and dependencies."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Horizonte de servicio",
+          "en": "Service horizon"
+        },
+        "text": {
+          "es": "Definir durante qué período se necesita mantener la función y qué condiciones podrían cambiar.",
+          "en": "Define how long the function is needed and what conditions may change."
+        }
+      },
+      {
+        "title": {
+          "es": "Alternativas y compromisos",
+          "en": "Options and trade-offs"
+        },
+        "text": {
+          "es": "Comparar inversión, soporte y efectos adversos con alcance equivalente.",
+          "en": "Compare investment, support and adverse effects with equivalent scope."
+        }
+      },
+      {
+        "title": {
+          "es": "Evidencia y riesgo residual",
+          "en": "Evidence and residual risk"
+        },
+        "text": {
+          "es": "Identificar qué preguntas siguen abiertas, incluidas dependencias de suministro.",
+          "en": "Identify outstanding questions, including supply dependencies."
+        }
+      },
+      {
+        "title": {
+          "es": "Revisión adaptativa",
+          "en": "Adaptive review"
+        },
+        "text": {
+          "es": "Definir qué dato o hito hará reconsiderar la estrategia antes de adoptar decisiones irreversibles.",
+          "en": "Define which data or milestone triggers strategy review before irreversible decisions."
+        }
+      }
     ]
   }
 ];})(typeof globalThis!=="undefined"?globalThis:this);

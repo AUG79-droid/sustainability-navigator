@@ -221,8 +221,8 @@
         "en": "Lab 02 · Thermal margin and evidence"
       },
       "brief": {
-        "es": "Un equipo electrónico genérico tiene un criterio interno ficticio de 80 °C. Compara estimaciones, no prestaciones reales.",
-        "en": "A generic electronic device has a fictional 80°C internal criterion. Compare estimates, not real performance."
+        "es": "Continuamos con un equipo electrónico ficticio que controla una función de diagnóstico. El programa estudia si los episodios de calor futuro podrían afectar a su funcionamiento o aumentar las intervenciones de mantenimiento. No estamos estudiando una aeronave concreta. Necesitamos distinguir el calor exterior de la temperatura que alcanza el propio equipo y comprobar qué evidencia existe. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Un equipo electrónico genérico tiene un criterio interno ficticio de 80 °C. Compara estimaciones, no prestaciones reales.",
+        "en": "We continue with fictional electronic equipment providing a diagnostic function. The programme is investigating whether future heat episodes could affect its operation or increase maintenance needs. No specific aircraft is assessed. We must distinguish outdoor heat from actual equipment temperature and check available evidence. Now apply the lesson to the following fictional lab data. A generic electronic device has a fictional 80°C internal criterion. Compare estimates, not real performance."
       },
       "rows": [
         [
@@ -381,8 +381,8 @@
         "en": "Lab 03 · Density sensitivity"
       },
       "brief": {
-        "es": "Compara tres estados idealizados de aire seco: A mantiene la presión de referencia y B también la modifica. No se calcula ninguna prestación aeronáutica.",
-        "en": "Compare three idealised dry-air states: A retains baseline pressure and B also changes it. No aircraft performance is calculated."
+        "es": "Un programa estudia si el aire de un entorno futuro podría ser menos denso. El equipo de Procurement recibe documentación de dos proveedores elaborada bajo condiciones atmosféricas distintas. El objetivo es entender qué cambia físicamente y por qué los informes no pueden compararse sin revisar sus hipótesis. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Compara tres estados idealizados de aire seco: A mantiene la presión de referencia y B también la modifica. No se calcula ninguna prestación aeronáutica.",
+        "en": "A programme studies whether air in a future environment could be less dense. Procurement receives documents from two suppliers prepared under different atmospheric conditions. The aim is to understand the physical change and why reports require assumption checks before comparison. Now apply the lesson to the following fictional lab data. Compare three idealised dry-air states: A retains baseline pressure and B also changes it. No aircraft performance is calculated."
       },
       "rows": [
         [
@@ -532,8 +532,8 @@
         "en": "Lab 04 · Test comparability"
       },
       "brief": {
-        "es": "Cupones ficticios, no componentes reales. A y B usan el mismo ensayo; C utiliza un perfil de partículas distinto.",
-        "en": "Fictional coupons, not actual components. A and B share the same test; C uses a different particle profile."
+        "es": "Compras debe comparar dos propuestas de materiales para una superficie genérica expuesta a partículas. Una tercera parece mejor, pero se ensayó en condiciones distintas. El objetivo es aprender a solicitar evidencia comparable y considerar la reparación, no seleccionar un material real. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Cupones ficticios, no componentes reales. A y B usan el mismo ensayo; C utiliza un perfil de partículas distinto.",
+        "en": "Procurement compares two material proposals for a generic particle-exposed surface. A third looks better but was tested under different conditions. The goal is requesting comparable evidence and considering repair, not selecting actual material. Now apply the lesson to the following fictional lab data. Fictional coupons, not actual components. A and B share the same test; C uses a different particle profile."
       },
       "rows": [
         [
@@ -697,8 +697,8 @@
         "en": "Lab 05 · Combined evidence"
       },
       "brief": {
-        "es": "Registro ficticio de condiciones. Identifica evidencia suficiente y prioriza sin convertir cobertura documental en seguridad.",
-        "en": "Fictional conditions register. Identify sufficient evidence and prioritise without converting coverage into safety."
+        "es": "Quality revisa un expediente ficticio de un equipo electrónico con protección frente a condiciones ambientales. El expediente contiene doce condiciones que deben investigarse. Algunas son individuales y otras combinadas. Se busca priorizar evidencias pendientes, no certificar seguridad. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Registro ficticio de condiciones. Identifica evidencia suficiente y prioriza sin convertir cobertura documental en seguridad.",
+        "en": "Quality reviews a fictional dossier for electronic equipment with environmental protection. It contains twelve conditions requiring investigation. Some are individual and others combined. The goal is prioritising outstanding evidence, not certifying safety. Now apply the lesson to the following fictional lab data. Fictional conditions register. Identify sufficient evidence and prioritise without converting coverage into safety."
       },
       "rows": [
         [
@@ -857,8 +857,8 @@
         "en": "Lab 06 · Gap register"
       },
       "brief": {
-        "es": "Tres requisitos ficticios. Se dispone de información limitada y ninguna autorización de cambio.",
-        "en": "Three fictional requirements. Limited information is available and no change is authorised."
+        "es": "Un equipo de programa necesita organizar las dudas sobre tres requisitos ficticios de un equipo genérico. Un requisito tiene incertidumbre térmica, otro evidencia completa en su alcance y otro carece de evidencia para una función crítica. El reto es convertir las dudas en acciones trazables. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Tres requisitos ficticios. Se dispone de información limitada y ninguna autorización de cambio.",
+        "en": "A programme team needs to organise uncertainties about three fictional requirements for generic equipment. One has thermal uncertainty, another complete in-scope evidence and another lacks evidence for a critical function. The challenge is turning uncertainty into traceable actions. Now apply the lesson to the following fictional lab data. Three fictional requirements. Limited information is available and no change is authorised."
       },
       "rows": [
         [
@@ -1034,8 +1034,8 @@
         "en": "Lab 07 · Review request"
       },
       "brief": {
-        "es": "Manual ficticio M-01 revisión A, perfil histórico E-01; se estudia E-02. El único ensayo disponible corresponde a K1, no a K2.",
-        "en": "Fictional manual M-01 revision A, historical profile E-01; E-02 is under study. The only available test covers K1, not K2."
+        "es": "Ingeniería recibe una propuesta para revisar las hipótesis ambientales de un manual de diseño ficticio. El único informe disponible pertenece a una configuración anterior. Procurement y Quality necesitan entender por qué un ensayo válido en su origen no puede trasladarse sin comprobar su alcance. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Manual ficticio M-01 revisión A, perfil histórico E-01; se estudia E-02. El único ensayo disponible corresponde a K1, no a K2.",
+        "en": "Engineering receives a proposal to review environmental assumptions in a fictional design manual. The only report available concerns an earlier configuration. Procurement and Quality need to understand why a valid test cannot transfer without scope review. Now apply the lesson to the following fictional lab data. Fictional manual M-01 revision A, historical profile E-01; E-02 is under study. The only available test covers K1, not K2."
       },
       "rows": [
         [
@@ -1213,8 +1213,8 @@
         "en": "Lab 08 · Staged strategy"
       },
       "brief": {
-        "es": "Costes ficticios sin descuento en unidades genéricas. A mantiene una brecha ambiental; B tiene una interfaz sin verificar. No hay equivalencia demostrada.",
-        "en": "Fictional undiscounted costs in generic units. A retains an environmental gap; B has an unverified interface. Equivalence is not demonstrated."
+        "es": "Programa y Finance comparan dos estrategias ficticias de adaptación para un equipo genérico durante diez años. Una requiere menos inversión inicial; la otra, menos coste anual de soporte. Ambas presentan preguntas técnicas abiertas. El objetivo es entender el coste junto con la función y las dependencias. Ahora aplica lo aprendido a los siguientes datos ficticios del laboratorio. Costes ficticios sin descuento en unidades genéricas. A mantiene una brecha ambiental; B tiene una interfaz sin verificar. No hay equivalencia demostrada.",
+        "en": "Programme and Finance compare two fictional adaptation strategies for generic equipment over ten years. One requires lower initial investment; the other lower annual support cost. Both have open technical questions. The aim is understanding cost alongside function and dependencies. Now apply the lesson to the following fictional lab data. Fictional undiscounted costs in generic units. A retains an environmental gap; B has an unverified interface. Equivalence is not demonstrated."
       },
       "rows": [
         [
