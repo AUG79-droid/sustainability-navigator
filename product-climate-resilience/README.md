@@ -20,3 +20,6 @@ Audience: adult aerospace professionals without a climate-science specialism. Ei
 ## Review and acceptance
 
 The educational material explains general climate science and engineering concepts using fictional data, no real platform performance or company requirements. Public references are annotated; applicability of technical standards must be checked. Technical and pedagogical review by authorised subject matter specialists and a representative learner pilot remain pending. Browser and deployment verification are governed by CI; never treat a Git commit as confirmed publication. No automatic grading of written technical competence.
+
+## Embedded visual learning resources
+Eight original bilingual technical SVG illustrations placed alongside the relevant chapters, seven quantitative worked-example charts and one evidence-coverage matrix, with titles, units, interpretation and limitations. Charts use the existing fictional exercise data; illustrations are conceptual and do not represent real platform designs. Existing comparative tables, explained worked cases and module labs remain available.

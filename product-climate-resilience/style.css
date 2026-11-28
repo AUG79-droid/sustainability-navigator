@@ -55,3 +55,12 @@
 
 /* Continuous example: explicit questions and explanations, not disconnected numbered labels */
 .module-case-intro{max-width:80ch;background:#e7eeeb;border-left:4px solid #426e7b;padding:16px;line-height:1.7;font-size:16px}.explained-chain{margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid #b8c4c2}.explained-flow{grid-template-columns:1fr;gap:16px}.explained-flow .flow-cell{padding:15px;border-top:1px solid #a2b0b0;border-left:4px solid #426e7b}.explained-flow .flow-cell strong{font-size:16px;line-height:1.5}.explained-flow .flow-cell p{font-size:15px;line-height:1.6;margin:8px 0 0}.explained-flow .flow-cell:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-18px;color:#426e7b;font-size:16px;font-weight:700}.figure-intro{font-size:16px;line-height:1.65}.worked-example li{padding-bottom:8px}
+
+/* Illustrations embedded next to the relevant concepts, and quantitative worked-case figures. */
+.embedded-visual{margin:24px 0 32px;padding:18px;border:1px solid #aebdc0;background:#f8faf9;border-radius:7px;min-width:0;max-width:100%;box-sizing:border-box}
+.embedded-visual h4{font-size:20px;line-height:1.35;margin:0 0 9px;color:#203c46}
+.embedded-visual .visual-intro{font-size:15px;line-height:1.65;color:#43575d;margin:0 0 13px}
+.technical-svg{display:block;width:100%;height:auto;max-width:100%;font-family:system-ui,sans-serif}
+.embedded-visual figcaption{padding-top:13px;border-top:1px solid #ccd8d7;margin-top:13px;font-size:14px;line-height:1.6;color:#42575b}
+.worked-example .embedded-visual{margin:20px 0 0;background:#fffdf8}
+@media(max-width:760px){.embedded-visual{padding:12px;margin:18px 0}.embedded-visual h4{font-size:17px}.embedded-visual .visual-intro,.embedded-visual figcaption{font-size:14px}}
