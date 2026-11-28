@@ -29,3 +29,6 @@ All eight technical illustrations now use 29 AI-generated photographic crops wit
 
 ## Climate Resilience Missions (v5)
 Eight mandatory two-round budget allocation missions, 48 possible actions, eight surprise developments, six professional roles, evidence-gap ledger, role-specific transfer action and indicator, bounded-claim selection, replay and game scores (0–5 per mission). Game points measure simulated investigation coverage and conclusion quality, not actual resilience or safety. All prior theory, photography, worked examples, labs and dossier are retained. Mission outcomes and commitments are included in the final TXT report, separate from the Navigator's existing paired pre/post score. The v5 local storage namespace separates previous course completions; no real work data should be entered. Actual specialist and representative learner review remains pending.
+
+## Navigation and assessment clarity
+Review theory and completed exercises from the module rail without altering progress. Previous-page control opens the previous learning activity and allows resuming the current position. Spanish numeric inputs use comma decimals; English uses decimal points. Assessment explains the separate baseline/final probes, professional survey and game score.

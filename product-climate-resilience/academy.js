@@ -753,8 +753,8 @@
         },
         {
           "prompt": {
-            "es": "Si se completan 3 de las 4 brechas, ¿cuál sería la cobertura documental?",
-            "en": "If 3 of the 4 gaps are closed, what would documentary coverage be?"
+            "es": "Si se completan 3 de las 4 brechas, ¿cuál sería la cobertura documental? (Un decimal, en %)",
+            "en": "If 3 of the 4 gaps are closed, what would documentary coverage be? (One decimal, in %)"
           },
           "kind": "number",
           "answer": 91.7,
@@ -1257,8 +1257,8 @@
       "tasks": [
         {
           "prompt": {
-            "es": "Coste total simple de A a diez años.",
-            "en": "Simple total cost of A over ten years."
+            "es": "Coste total simple de A a diez años. (Unidades de coste ficticias)",
+            "en": "Simple total cost of A over ten years. (Fictional cost units)"
           },
           "kind": "number",
           "answer": 220,
@@ -1269,8 +1269,8 @@
         },
         {
           "prompt": {
-            "es": "Coste total simple de B a diez años.",
-            "en": "Simple total cost of B over ten years."
+            "es": "Coste total simple de B a diez años. (Unidades de coste ficticias)",
+            "en": "Simple total cost of B over ten years. (Fictional cost units)"
           },
           "kind": "number",
           "answer": 210,

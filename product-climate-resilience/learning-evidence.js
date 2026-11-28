@@ -45,7 +45,7 @@ function check(){
 }
 function updateDock(){
  if(!session?.opened){dock.hidden=true;return;}
- const text=session.outcome!==null?t("Resultado de aprendizaje","Learning result"):eligible||config.manual?t("Evaluación final","Final assessment"):t("Mi evaluación","My assessment");
+ const text=session.outcome!==null?t("Resultado de aprendizaje","Learning result"):eligible||config.manual?t("Evaluación final","Final assessment"):t("Cómo funciona mi evaluación","How my assessment works");
  if(dock.dataset.label===text&&!dock.hidden)return;
  dock.dataset.label=text;dock.replaceChildren(button(text,()=>show(session.outcome!==null?"result":"finish")));dock.hidden=false;
 }
@@ -81,10 +81,12 @@ function reviewAnswers(phase,parent){
  });parent.append(list);
 }
 function show(mode,outcome){
- dialogMode=mode;dialog.lang=language;dialog.replaceChildren(el("p",t("LEARNING EVIDENCE · EVALUACIÓN","LEARNING EVIDENCE · ASSESSMENT"),"kicker"));
- const title=el("h2",mode==="pre"?t("Antes de comenzar","Before you start"):mode==="pre-review"?t("Corrección de la evaluación inicial","Initial assessment review"):mode==="result"?t("Tu resultado de aprendizaje","Your learning result"):t("Después de la experiencia","After the experience"));title.id="sn-evidence-title";dialog.append(title);
+ dialogMode=mode;dialog.lang=language;dialog.replaceChildren(el("p",t("EVIDENCIA DE APRENDIZAJE · EVALUACIÓN","LEARNING EVIDENCE · ASSESSMENT"),"kicker"));
+ const title=el("h2",mode==="pre"?t("Antes de comenzar","Before you start"):mode==="pre-review"?t("Corrección de la evaluación inicial","Initial assessment review"):mode==="result"?t("Tu resultado de aprendizaje","Your learning result"):mode==="finish"?t("Cómo funciona tu evaluación","How your assessment works"):t("Después de la experiencia","After the experience"));title.id="sn-evidence-title";dialog.append(title);
  note(t("Respuestas locales, sin nombres ni envío automático. Comparte el resultado solo por el canal autorizado. No introduzcas información de trabajo.","Local responses, no names or automatic transmission. Share results only through an authorised channel. Do not enter work information."));
  if(!storageOK)note(t("El almacenamiento no está disponible. Mantén la página abierta y descarga el resultado antes de salir.","Storage is unavailable. Keep this page open and download the result before leaving."),"notice");
+
+ if(mode==="pre"||mode==="finish"){const info=el("section",undefined,"assessment-guide");info.append(el("h3",t("¿Qué mide y para qué sirve?","What does it measure and why?")),el("p",t("La evaluación inicial de cuatro preguntas registra tu punto de partida. Después completas la teoría, las ocho misiones, los laboratorios y el expediente. Al terminar se habilitan cuatro preguntas finales y una encuesta de utilidad profesional. Comparamos los resultados antes y después para observar el aprendizaje; no hay nota mínima ni certificación de competencia. Los puntos de juego se muestran aparte. Puedes consultar esta explicación durante el recorrido sin finalizar tu sesión.","Four initial questions record your starting point. Then complete the theory, eight missions, labs and dossier. At the end, four final questions and a professional usefulness survey become available. We compare before and after results to observe learning; there is no pass mark or competency certification. Game points are separate. You may consult this explanation during the journey without ending your session.")));dialog.append(info);}
  if(mode==="pre"){
    if(!config.fixedLanguage){const a=el("div",undefined,"actions");a.append(button("Español",()=>{language="es";session=m.newSession(id,language,uid());show("pre");},"secondary"),button("English",()=>{language="en";session=m.newSession(id,language,uid());show("pre");},"secondary"));dialog.append(a);}
    note(measured?t("Responde cuatro preguntas sin consultar el contenido. No hay nota mínima. Para medir una experiencia nueva, realiza el recorrido desde el principio tras responder; si conservas progreso previo, reinicia el ejercicio cuando sea posible.","Answer four questions without consulting the content. There is no pass score. To measure a new experience, complete the journey from the beginning after answering; if prior progress exists, restart the exercise where possible."):t("La biblioteca es de consulta libre. Solo medimos utilidad y uso declarado, no cambio de conocimientos.","The library is for free exploration. Only usefulness and declared use are measured, not knowledge gain."));
@@ -101,7 +103,7 @@ function show(mode,outcome){
    note(config.manual?t("Indica si has terminado el recorrido de aprendizaje DESPUÉS de la evaluación inicial. La finalización es autodeclarada.","Indicate whether you completed the learning journey AFTER the initial assessment. Completion is self-reported."):eligible?t("Has llegado a la pantalla de resultados. Si has completado el recorrido después de la evaluación inicial, revisa tu resultado y realiza la evaluación final.","You reached the results screen. If you completed the journey after the initial assessment, review your result and take the final assessment."):t("La evaluación final de conocimientos se habilita cuando llegues a los resultados de la actividad. Puedes continuar o registrar una sesión parcial.","The final knowledge assessment becomes available when you reach the activity results. You can continue or record a partial session."));
    const row=el("div",undefined,"actions");
    if(eligible||config.manual)row.append(button(t("He terminado · evaluación final","I finished · final assessment"),()=>show("survey","completed")));
-   row.append(button(t("No he terminado","I did not finish"),()=>show("survey","partial"),"secondary"),button(t("Volver a la actividad","Return to activity"),close,"secondary"));dialog.append(row);
+   row.append(button(t("Registrar sesión parcial (finaliza esta evaluación)","Record partial session (ends this assessment)"),()=>show("survey","partial"),"secondary"),button(t("Volver a la actividad","Return to activity"),close,"secondary"));dialog.append(row);
  }else if(mode==="survey"){
    if(outcome==="completed"&&!(eligible||config.manual)){show("finish");return;}
    const f=el("form"),answers=outcome==="completed"&&measured?questions(f,"post"):null,get=survey(f);
