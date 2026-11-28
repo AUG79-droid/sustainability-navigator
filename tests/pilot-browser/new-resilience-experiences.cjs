@@ -41,20 +41,20 @@ async function play(i,checkReplay=false){
  await page.locator(".activity-mission").nth(i).click();
  assert.equal(await page.locator(".game-step-status progress").evaluate(e=>e.value),1);
  assert.equal(await page.locator(".game-phases").count(),0);
- assert.equal(await page.locator(".game-action").count(),5);
+ assert.equal(await page.locator(".game-action").count(),5);assert.equal(await page.locator(".game-finding").count(),0);
  assert.ok((await page.locator(".activity-guide").innerText()).includes(lang==="es"?"Cómo se juega":"How to play"));
  const mission=model.data.missions[i];
  if(checkReplay){await page.locator(".game-action").first().click();assert.equal(await page.locator(".game-action.selected").count(),1);await page.locator(".game-action.selected").click();assert.equal(await page.locator(".game-action.selected").count(),0);}
  await page.locator('.game-action[data-action="'+mission.actions[5].id+'"]').click();
  await page.locator(".game-commit").click();assert.equal(await page.locator(".game-event").count(),1);
- assert.equal(await page.locator(".game-step-status progress").evaluate(e=>e.value),2);
+ assert.equal(await page.locator(".game-step-status progress").evaluate(e=>e.value),2);assert.equal(await page.locator(".game-finding[data-target]").count(),2);assert.equal(await page.locator(".game-finding[data-target=\""+mission.targets[3].id+"\"]").count(),0);
  const target=mission.targets.find(x=>!mission.actions[5].covers.includes(x.id)&&x.id!==mission.targets[3].id);
  const action=mission.actions.find(x=>x.covers.length===1&&x.covers.includes(target.id));
  await page.locator('.game-action[data-action="'+action.id+'"]').click();
  await page.locator('.game-action[data-action="'+mission.actions[4].id+'"]').click();
  if(checkReplay){await page.reload();assert.equal(await page.locator(".game-event").count(),1);assert.equal(await page.locator(".game-action.selected").count(),2);}
  await page.locator(".game-commit").click();
- assert.equal(await page.locator(".game-step-status progress").evaluate(e=>e.value),3);
+ assert.equal(await page.locator(".game-step-status progress").evaluate(e=>e.value),3);assert.equal(await page.locator(".game-finding[data-target]").count(),4);assert.ok((await page.locator(".game-finding .finding-data").allTextContents()).every(x=>x.length>35));
  await page.locator(".game-transfer select[name=role]").selectOption("proc");
  await page.locator(".game-transfer select[name=gap]").selectOption({index:1});
  await page.locator(".game-transfer textarea[name=action]").fill("Request fictional supplier evidence and review scope with authorised Engineering.");

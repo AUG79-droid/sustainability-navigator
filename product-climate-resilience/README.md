@@ -41,3 +41,6 @@ All eight modules expose independent theory, mission and exercise entries. Free 
 
 ## V6 usability audit
 One shared progress record for all eight modules in any order; separate practice banners and progress removed. Migrates saved V5 and free-practice records; retains earlier V4 exercise archives. Each mission has case data, specific goal, explicit game mechanics, phase progress, and decision-specific feedback. Every lab has a task-specific guide. Spanish departmental terminology localised. Charts have vertical headroom. Learning and technical review remain separate from simulated points.
+
+## Mission findings edition
+All 32 investigation questions now unlock bilingual fictional findings with interpretation and residual uncertainty, only after confirmed resource allocation. The eight non-investigative options also yield specific consequences. The second round uses first-round findings; final recommendations are mission-specific, and findings and remaining checks appear in the final dossier and text export. Existing scoring and progress records are retained; results are illustrative, not validated operational predictions.
