@@ -1,0 +1,76 @@
+name: Two pilots — current revision browser audit
+on:
+  push:
+    branches: [audit-two-pilots-2026-11-29]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  matrix:
+    runs-on: ubuntu-24.04
+    outputs:
+      entries: ${{ steps.list.outputs.entries }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: list
+        run: echo 'entries=[{"repo":"mission-energy","commit":"c8c9a8931fdb918f6cd0dbf9ec15de7537ea4085","kind":"static"},{"repo":"material-sovereignty","commit":"2161b102e3cf30274548802a6151602b9bab8cca","kind":"static"},{"repo":"fuel-sovereignty","commit":"cdbc419c6ea1df434562061f42198561a9d19847","kind":"static"},{"repo":"tass-readiness-resilience-simulator","commit":"ebb6ecf612034098a61ec59892e4943725f9c600","kind":"static"},{"repo":"bio-airbus-ignite","commit":"de8c4fc70defab2da4dc013ce7b4cd7a046f70ce","kind":"biolab"},{"repo":"bio-airbus-ignite-en","commit":"6a66090a999f6bd59bfe13167d4b1f338aa33204","kind":"biolab"},{"repo":"trivia-airbus-quest","commit":"fc49a728cf52467d15b1f47bed725bc7f5e564b9","kind":"vite"},{"repo":"trivia-airbus-quest-en","commit":"cd4b76ad64cc76dd8001c8b7af4ade3d4f478dc1","kind":"vite"}]' >> "$GITHUB_OUTPUT"
+  validate:
+    needs: matrix
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        entry: ${{ fromJSON(needs.matrix.outputs.entries) }}
+    env:
+      APP_REPO: ${{ matrix.entry.repo }}
+      APP_SHA: ${{ matrix.entry.commit }}
+      APP_KIND: ${{ matrix.entry.kind }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fetch pinned candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir candidate
+          git -C candidate init
+          git -C candidate remote add origin "https://github.com/AUG79-droid/$APP_REPO.git"
+          git -C candidate fetch --depth 1 origin "$APP_SHA"
+          git -C candidate checkout --detach FETCH_HEAD
+          test "$(git -C candidate rev-parse HEAD)" = "$APP_SHA"
+          echo "APP_SOURCE=$PWD/candidate" >> "$GITHUB_ENV"
+      - name: Build candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="$PWD/candidate"
+          if [ "$APP_KIND" = asri ]; then dir="$dir/app"; fi
+          if [ "$APP_KIND" = static ]; then
+            echo "APP_SITE=$dir" >> "$GITHUB_ENV"
+          elif [ "$APP_KIND" = tanstack ]; then
+            (cd "$dir"; npm install --no-audit --no-fund; npm run build -- --base=/"$APP_REPO"/)
+            test -f "$dir/.output/public/_shell.html"
+            cp "$dir/.output/public/_shell.html" "$dir/.output/public/index.html"
+            echo "APP_SITE=$dir/.output/public" >> "$GITHUB_ENV"
+          elif [ "$APP_KIND" = next ]; then
+            (cd "$dir"; npm install --no-audit --no-fund; npx next build)
+            test -f "$dir/out/index.html"
+            echo "APP_SITE=$dir/out" >> "$GITHUB_ENV"
+          else
+            (cd "$dir"; npm install --no-audit --no-fund; npm run build)
+            test -f "$dir/dist/index.html"
+            echo "APP_SITE=$dir/dist" >> "$GITHUB_ENV"
+          fi
+      - name: Install browser
+        run: |
+          npm install --prefix tests/pilot-browser --no-save --no-audit --no-fund playwright@1.57.0
+          tests/pilot-browser/node_modules/.bin/playwright install chromium
+      - name: Validate native entry and export
+        run: node tests/pilot-browser/external-smoke.cjs
