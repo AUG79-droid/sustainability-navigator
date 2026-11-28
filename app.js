@@ -146,7 +146,7 @@
 
   function translateStaticUi() {
     document.documentElement.lang = state.lang;
-    const contributionLink = document.getElementById("contribution-link"); if (contributionLink) contributionLink.href = "my-contribution/?lang=" + state.lang;
+    const contributionLink = document.getElementById("contribution-link"); if (contributionLink) contributionLink.href = "my-contribution/resilience-v3.html?lang=" + state.lang;
     const climateLink = document.getElementById("climate-link"); if(climateLink) climateLink.href = "product-climate-resilience/?hubLang=" + state.lang;
     const pilotTitle = document.getElementById("pilot-banner-title"), pilotDescription = document.getElementById("pilot-banner-description"), pilotReport = document.getElementById("pilot-report-link");
     if (pilotTitle && pilotDescription && pilotReport) {
