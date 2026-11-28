@@ -136,5 +136,6 @@ function render(){
  lesson(root,i,false);
 }
 window.SNClimateReset=()=>{history=[];s=fresh();save();render();view("home");};
+const resetButton=$("full-reset"),resetError=$("reset-error");resetButton.textContent=t("↻ Reiniciar toda la formación","↻ Restart all training");resetButton.onclick=()=>{if(!window.confirm(t("¿Borrar todo el progreso de Resiliencia climática del producto? Se eliminarán todas las misiones, ejercicios, respuestas, puntuaciones, borradores, expediente y evaluaciones guardadas en este navegador, en español e inglés. No se puede deshacer. Las demás aplicaciones y los archivos descargados no se modificarán.","Delete all Product Climate Resilience progress? All missions, exercises, answers, scores, drafts, dossier and assessments saved in this browser, in Spanish and English, will be deleted. This cannot be undone. Other apps and downloaded files will not be changed.")))return;try{window.SNClimateFullReset.clear(localStorage);window.location.reload();}catch{resetError.hidden=false;resetError.textContent=t("No se ha podido completar el borrado. Comprueba los permisos de almacenamiento del navegador e inténtalo de nuevo.","Deletion could not be completed. Check browser storage permissions and retry.");}};
 render();view(s.entered?"learn":"home");
 })();

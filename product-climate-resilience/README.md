@@ -44,3 +44,6 @@ One shared progress record for all eight modules in any order; separate practice
 
 ## Mission findings edition
 All 32 investigation questions now unlock bilingual fictional findings with interpretation and residual uncertainty, only after confirmed resource allocation. The eight non-investigative options also yield specific consequences. The second round uses first-round findings; final recommendations are mission-specific, and findings and remaining checks appear in the final dossier and text export. Existing scoring and progress records are retained; results are illustrative, not validated operational predictions.
+
+## Full reset
+The persistent header control “Restart all training” asks for confirmation and removes only the Product Climate Resilience local progress namespace (all editions and both languages) and its native assessment record. Reload starts a fresh baseline. Other Navigator resources, imported dashboard datasets and files already downloaded are not modified.
