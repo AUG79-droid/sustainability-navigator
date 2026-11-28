@@ -27,7 +27,7 @@ function save(next){
  try{if(records.length>5000)throw Error("limit");localStorage.setItem(key,JSON.stringify(m.pack(records)));storageOK=true;}catch{storageOK=false;}
 }
 function transition(event){save(m.transition(session,event));}
-function startFresh(){if(config.reset)config.reset();session=m.newSession(id,language,uid());eligible=false;seenNonFinal=false;finalSignal=false;prompted=false;show("pre");}
+function startFresh(resetActivity=true){if(resetActivity&&config.reset)config.reset();session=m.newSession(id,language,uid());eligible=false;seenNonFinal=false;finalSignal=false;prompted=false;show("pre");}
 function close(){if(dialog.open)dialog.close();dialogMode="";updateDock();}
 dialog.addEventListener("cancel",e=>{if(dialogMode==="pre"||dialogMode==="pre-review"){e.preventDefault();return;}dialogMode="";updateDock();});
 const terminal=()=>{
@@ -117,7 +117,7 @@ function show(mode,outcome){
  }
  if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
 }
-if(!session||session.pre===null&&measured&&!session.opened){startFresh();}
+if(!session||session.pre===null&&measured&&!session.opened){startFresh(false);}
 else if(session.opened){seenNonFinal=!terminal();eligible=terminal();updateDock();}
 else show(measured&&session.pre?"pre-review":"pre");
 new MutationObserver(check).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["class","hidden","aria-hidden","data-sn-pilot-complete"]});
