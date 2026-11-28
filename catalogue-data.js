@@ -280,7 +280,7 @@
 
       resource("product-climate-resilience", "simulator", "climate-adaptation-challenge",
         text("Product Climate Resilience Challenge", "Product Climate Resilience Challenge"),
-        text("Cuatro misiones y 40 decisiones sobre calor extremo, densidad del aire, polvo y tormentas severas, con teoría, casos ficticios, análisis de brechas y evaluación.", "Four missions and 40 decisions about extreme heat, air density, dust and severe storms, with theory, fictional cases, gap analysis and assessment."),
+        text("Ocho módulos, ocho misiones y ocho laboratorios sobre adaptación climática del producto, con teoría, casos ficticios, análisis de brechas y evaluación.", "Eight modules, eight missions and eight labs on product climate adaptation, with theory, fictional cases, gap analysis and assessment."),
         text("Adaptación climática del producto aeronáutico", "Aircraft product climate adaptation"),
         ["general","engineering","operations","in-service","maintenance","quality","managers","environment","sustainability"],
         {es:"product-climate-resilience/?hubLang=es",en:"product-climate-resilience/?hubLang=en"},null,null,
