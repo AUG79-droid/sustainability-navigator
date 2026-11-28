@@ -1,5 +1,38 @@
 const {chromium}=require("playwright"),assert=require("node:assert/strict"),fs=require("node:fs"),m=require("../../pilot-assessment/model.js");
-(async()=>{const browser=await chromium.launch({headless:true});for(const lang of ["es","en"]){const page=await browser.newPage({viewport:{width:1280,height:900}});const errors=[];page.on("pageerror",e=>errors.push(e.message));await page.goto("http://127.0.0.1:8080/my-contribution/?lang="+lang);assert.equal(await page.locator("#roles button").count(),9);for(let i=0;i<9;i++)for(let a=0;a<2;a++){await page.locator("#roles button").nth(i).click();assert.equal(await page.locator("[data-activity]").count(),2);await page.locator("[data-activity]").nth(a).click();assert.equal(await page.locator("#scenario .choices button").count(),3);for(let j=0;j<3;j++){await page.locator("#scenario .choices button").nth(j).click();assert.equal(await page.locator("#result .chain article").count(),6);assert.ok(await page.locator("#result a.action").first().getAttribute("href"));}}await page.goto("http://127.0.0.1:8080/product-climate-resilience/?hubLang="+lang);
+(async()=>{const browser=await chromium.launch({headless:true});for(const lang of ["es","en"]){const page=await browser.newPage({viewport:{width:1280,height:900}});const errors=[];page.on("pageerror",e=>errors.push(e.message));await page.goto("http://127.0.0.1:8080/my-contribution/?lang="+lang);assert.equal(await page.locator("#areaGrid .area").count(),18);
+assert.equal(await page.locator("#browsePane").isVisible(),true);
+assert.equal(await page.locator("#areaCount").textContent(),"18");
+assert.equal(await page.locator("#questionCount").textContent(),"36");
+for(let i=0;i<18;i++){
+ await page.locator("#areaGrid .area").nth(i).click();
+ assert.equal(await page.locator("#cards .result-card").count(),2);
+ for(let j=0;j<2;j++){
+  await page.locator("#cards .result-card").nth(j).click();
+  assert.equal(await page.locator("#detail").isVisible(),true);
+  assert.equal(await page.locator("#detail .work-panel li").count(),3);
+  assert.equal(await page.locator("#detail .hybrid-actions button").count(),3);
+  await page.locator("#detail > button").first().click();
+ }
+}
+await page.locator("#modeSearch").click();
+await page.locator("#query").fill(lang==="es"?"proveedores":"supplier");
+assert.ok(await page.locator("#cards .result-card").count()>0);
+await page.locator("#cards .result-card").first().click();
+const dlCard=page.waitForEvent("download");
+await page.locator("#detail .hybrid-actions button").nth(1).click();
+const card=await dlCard;
+assert.ok(fs.readFileSync(await card.path(),"utf8").length>100);
+await page.locator("#detail .hybrid-actions button").nth(2).click();
+await page.locator("#modeSaved").click();
+assert.equal(await page.locator("#cards .result-card").count(),1);
+await page.reload();
+await page.locator("#modeSaved").click();
+assert.equal(await page.locator("#cards .result-card").count(),1);
+await page.locator("#practiceButton").click();
+assert.equal(await page.locator("#legacyDetails").evaluate(e=>e.open),true);
+assert.deepEqual(errors,[]);
+console.log("HYBRID PASS",lang,"18 areas, 36 cards, search, card download, saved cards persistence, legacy access");
+assert.equal(await page.locator("#roles button").count(),9);for(let i=0;i<9;i++)for(let a=0;a<2;a++){await page.locator("#roles button").nth(i).click();assert.equal(await page.locator("[data-activity]").count(),2);await page.locator("[data-activity]").nth(a).click();assert.equal(await page.locator("#scenario .choices button").count(),3);for(let j=0;j<3;j++){await page.locator("#scenario .choices button").nth(j).click();assert.equal(await page.locator("#result .chain article").count(),6);assert.ok(await page.locator("#result a.action").first().getAttribute("href"));}}await page.goto("http://127.0.0.1:8080/product-climate-resilience/?hubLang="+lang);
 await page.locator("#aircraft-photo").evaluate(async img=>{await img.decode();if(img.naturalWidth<1000)throw Error("Hero photograph failed");});
 const d=page.locator("#sn-native-learning-evidence dialog");
 await d.waitFor({state:"visible"});
