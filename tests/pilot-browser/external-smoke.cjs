@@ -31,7 +31,7 @@ async function finish(page,dialog,lang,resourceId=entry.id){
  await context.route("**/*",r=>{const q=r.request(),u=new URL(q.url());return q.url().startsWith(origin)||(entry.kind==="tanstack"&&u.protocol==="https:"&&u.pathname.startsWith("/rest/v1/")&&((q.method()==="GET"&&/\/rest\/v1\/(modules|quizzes|quiz_questions|quiz_options)$/.test(u.pathname))||(q.method()==="POST"&&u.pathname==="/rest/v1/rpc/grade_quiz")))?r.continue():r.abort();});
  const page=await context.newPage(),errors=[];
  page.on("pageerror",e=>errors.push(e.message));
- await page.goto(origin+prefix+"?hubLang="+lang+(track==="climate"?"&track=climate":""),{waitUntil:"domcontentloaded"});
+ await page.goto(origin+prefix+"?hubLang="+lang+(entry.climateEdition?"&track="+track:""),{waitUntil:"domcontentloaded"});
  if(entry.kind==="biolab"){
  await context.close();
  const bio=require("../../pilot-assessment/biolab-results.js");
@@ -42,8 +42,7 @@ async function finish(page,dialog,lang,resourceId=entry.id){
      await c.route("**/*",r=>r.request().url().startsWith(origin)?r.continue():r.abort());p.on("pageerror",e=>errs.push(e.message));
      await p.goto(origin+prefix+"?hubLang="+lang);
      const button=async name=>p.getByRole("button",{name,exact:true}).first().click({timeout:20000});
-     if(track==="general")await p.locator("button.biolab-btn-accent").last().click();
-     else await button(track==="climate"?t("Empezar adaptación climática","Start climate adaptation"):t("Empezar resiliencia estratégica","Start strategic resilience"));
+     await p.getByTestId("topic-"+track).click();await p.getByTestId("single-entry").click();
      await button(t("Formar los equipos","Form teams"));await p.getByRole("textbox").first().fill("Synthetic QA team");
      await button(t("Añadir","Add"));await button(t("Asignar retos","Assign challenges"));
      if(track==="general")await p.locator("button.biolab-btn-accent.w-full").click();
@@ -72,9 +71,10 @@ async function finish(page,dialog,lang,resourceId=entry.id){
  continue;
  }
  const native=page.locator("#sn-native-learning-evidence"),dialog=native.locator("dialog");
+ if(entry.climateEdition){await page.locator(".start-button").click();}
  await dialog.waitFor({state:"visible",timeout:45000});
  assert.equal(await dialog.getAttribute("lang"),lang);
- assert.equal(await dialog.locator("fieldset").count(),model.measured(entry.id)?4:0);
+ assert.equal(await dialog.locator("fieldset").count(),model.measured(track==="climate"&&entry.climateEdition?"climate-adaptation-quest":entry.id)?4:0);
  const t=(es,en)=>lang==="es"?es:en;
  for(const [i,f] of (await dialog.locator("fieldset").all()).entries())await f.locator('input[value="'+[0,1,3,0][i]+'"]').check();
  if(model.measured(entry.id)){await dialog.getByRole("button",{name:t("Corregir evaluación inicial","Correct initial assessment"),exact:true}).click();assert.equal(await dialog.locator('[data-initial-score="2"]').count(),1);assert.equal(await dialog.locator('[data-assessment-review="pre"] .review-item').count(),4);assert.equal(await dialog.locator('[data-assessment-review="pre"] .correct-answer').count(),4);assert.equal(await dialog.locator('[data-assessment-review="pre"] .review-item.incorrect').count(),2);await dialog.getByRole("button",{name:t("Comenzar actividad","Start activity"),exact:true}).click();}else await dialog.getByRole("button",{name:t("Guardar y empezar","Save and start"),exact:true}).click();
@@ -133,7 +133,7 @@ async function finish(page,dialog,lang,resourceId=entry.id){
  await click("#playNowBtn");let missions=0;
  while(!(await page.locator(".final-learning-recap").isVisible())){
    assert.ok(missions++<12,"Simulation did not reach recap");
-   await click('[data-opt]:enabled');await click("#confirmOperational");await click("#nextPhase");
+   for(let i=0;i<2;i++){const q=page.locator('#appliedLesson [data-check="'+i+'"]:enabled').first();await q.click();}await click('[data-opt]:enabled');await click("#confirmOperational");await click("#nextPhase");
    await click('[data-evidence]:enabled');await click("#confirmInvestigation");await click("#nextPhase");
    const available=page.locator('[data-invest]:enabled').filter({visible:true});await available.first().waitFor();
    // Pick the least expensive displayed option; retain normal budget constraints.
@@ -278,7 +278,7 @@ async function finish(page,dialog,lang,resourceId=entry.id){
  const graph=Array.from({length:43},()=>[]),link=(a,b)=>{graph[a].push(b);graph[b].push(a);};
  for(let i=0;i<6;i++){link(0,1+i*3);link(1+i*3,2+i*3);link(2+i*3,3+i*3);link(3+i*3,19+i);link(19+i,25+i*3);link(25+i*3,26+i*3);link(26+i*3,27+i*3);link(27+i*3,19+((i+1)%6));}
  const dist=(start,targets)=>{const q=[[start,0]],seen=new Set([start]);while(q.length){const [n,d]=q.shift();if(targets.includes(n))return d;for(const v of graph[n])if(!seen.has(v)){seen.add(v);q.push([v,d+1]);}}return 999;};
- await click(".start-button");await page.waitForFunction(k=>!!localStorage.getItem(k),key);
+ await page.waitForFunction(k=>!!localStorage.getItem(k),key);
  let rolls=0,answers=0,iterations=0;
  while(!(await page.locator(".victory-page").isVisible())){
    assert.ok(iterations++<700,"Game did not reach victory through normal moves");
