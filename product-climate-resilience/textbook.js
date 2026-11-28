@@ -100,16 +100,30 @@
           "es": "Perfil ambiental del ciclo de vida; caracteriza el entorno al que está expuesto el producto.",
           "en": "Life Cycle Environmental Profile; characterises the environment experienced by the product."
         }
+      },
+      {
+        "name": {
+          "es": "Umbral de estudio",
+          "en": "Screening threshold"
+        },
+        "definition": {
+          "es": "Valor elegido para contar o identificar condiciones que merecen investigación; no es automáticamente un requisito ni un límite de diseño.",
+          "en": "Value chosen to count or identify conditions meriting investigation; not automatically a requirement or design limit."
+        }
       }
     ],
     "visual": {
       "title": {
-        "es": "Perfil ambiental: una función, diferentes exposiciones",
-        "en": "Environmental profile: one function, different exposures"
+        "es": "Cómo cambia la exposición del mismo equipo a lo largo de su vida",
+        "en": "How exposure of the same equipment changes across its life"
+      },
+      "intro": {
+        "es": "La tabla aplica el concepto de perfil ambiental del ciclo de vida al equipo del caso. No todas sus etapas tienen la misma exposición al calor exterior: por eso contar días cálidos no basta para saber qué temperatura experimenta el equipo. En cada etapa preguntamos qué condiciones reales debemos conocer.",
+        "en": "This table applies the life cycle environmental profile concept to the equipment in our case. Its stages do not all have the same outdoor heat exposure: counting hot days alone cannot establish equipment temperature. At each stage we ask which actual conditions we need to know."
       },
       "caption": {
-        "es": "Ejemplo cualitativo de un equipo genérico. Las condiciones no son límites de diseño ni instrucciones de ensayo.",
-        "en": "Qualitative example of generic equipment. Conditions are neither design limits nor test instructions."
+        "es": "Ejemplo ilustrativo. Las condiciones de la tabla no son especificaciones de Airbus ni límites de diseño.",
+        "en": "Illustrative example. Conditions in this table are not Airbus specifications or design limits."
       },
       "headers": [
         {
@@ -117,12 +131,12 @@
           "en": "Stage"
         },
         {
-          "es": "Condiciones a investigar",
-          "en": "Conditions to investigate"
+          "es": "Situación del equipo",
+          "en": "Equipment situation"
         },
         {
-          "es": "Información necesaria",
-          "en": "Information needed"
+          "es": "¿Qué dato necesitamos y por qué?",
+          "en": "What data do we need and why?"
         }
       ],
       "rows": [
@@ -132,12 +146,12 @@
             "en": "Manufacturing"
           },
           {
-            "es": "Temperatura y humedad del proceso",
-            "en": "Process temperature and humidity"
+            "es": "Montaje en un recinto industrial.",
+            "en": "Assembly in an industrial building."
           },
           {
-            "es": "Condiciones y tiempos registrados",
-            "en": "Recorded conditions and durations"
+            "es": "Temperatura interior y duración: el ambiente puede estar controlado.",
+            "en": "Indoor temperature and duration: the environment may be controlled."
           }
         ],
         [
@@ -146,12 +160,12 @@
             "en": "Transport"
           },
           {
-            "es": "Variaciones térmicas y vibración",
-            "en": "Temperature changes and vibration"
+            "es": "Equipo embalado y sin alimentación.",
+            "en": "Packaged, unpowered equipment."
           },
           {
-            "es": "Ruta, duración y protección",
-            "en": "Route, duration and protection"
+            "es": "Temperatura dentro del embalaje y duración: el exterior no describe por sí solo el interior.",
+            "en": "Temperature inside packaging and duration: outdoor temperature alone does not describe the interior."
           }
         ],
         [
@@ -160,12 +174,12 @@
             "en": "Storage"
           },
           {
-            "es": "Humedad, calor, envejecimiento",
-            "en": "Moisture, heat, ageing"
+            "es": "Repuesto en almacén durante meses.",
+            "en": "Spare stored in a warehouse for months."
           },
           {
-            "es": "Tiempo, envase y estado",
-            "en": "Time, packaging and state"
+            "es": "Condiciones de conservación y registros térmicos: permiten estudiar la exposición acumulada.",
+            "en": "Storage conditions and thermal records: allow cumulative exposure to be studied."
           }
         ],
         [
@@ -174,12 +188,12 @@
             "en": "Use"
           },
           {
-            "es": "Entorno y calor interno",
-            "en": "Environment and internal heat"
+            "es": "Equipo instalado y en funcionamiento.",
+            "en": "Installed and powered equipment."
           },
           {
-            "es": "Configuración y función",
-            "en": "Configuration and function"
+            "es": "Temperatura interna, estado y tiempo de uso: el equipo genera su propio calor.",
+            "en": "Internal temperature, state and usage time: equipment generates its own heat."
           }
         ],
         [
@@ -188,33 +202,45 @@
             "en": "Maintenance"
           },
           {
-            "es": "Exposición durante intervención",
-            "en": "Exposure during intervention"
+            "es": "Equipo desmontado durante una intervención.",
+            "en": "Equipment removed during maintenance."
           },
           {
-            "es": "Estado y duración",
-            "en": "State and duration"
+            "es": "Condiciones del recinto y duración: pueden diferir de las de operación.",
+            "en": "Room conditions and duration: they may differ from use conditions."
           }
         ]
       ]
     },
     "worked": {
       "title": {
-        "es": "Ejemplo resuelto: seleccionar un escenario para estudiar",
-        "en": "Worked example: selecting a scenario to study"
+        "es": "Caso resuelto: ¿qué significa que haya 23 días cálidos adicionales?",
+        "en": "Worked case: what do 23 additional hot days mean?"
       },
       "steps": [
         {
-          "es": "Datos ficticios: referencia 12 días/año por encima del umbral de estudio; futuros de 20, 28 y 35 días/año.",
-          "en": "Fictional data: baseline 12 days/year above the screening threshold; futures of 20, 28 and 35 days/year."
+          "es": "Pregunta de estudio: ¿podrían aumentar las ocasiones en que el equipo electrónico del caso esté expuesto a condiciones térmicas exigentes durante su vida?",
+          "en": "Study question: might the electronic equipment encounter demanding thermal conditions more often over its life?"
         },
         {
-          "es": "La diferencia entre el escenario alto y la referencia es 35 − 12 = 23 días. El resultado describe el entorno potencial, no el número de días de exposición efectiva del equipo.",
-          "en": "The difference between the high scenario and baseline is 35 − 12 = 23 days. This describes the potential environment, not actual equipment exposure days."
+          "es": "Definimos un indicador climático ficticio: número de días al año cuya temperatura máxima exterior supera 45 °C en el emplazamiento de estudio. Elegimos 45 °C para ilustrar el método; no porque sea un límite del componente ni un valor aprobado.",
+          "en": "Define a fictional climate indicator: number of days per year with outdoor maximum temperature above 45°C at the study location. We choose 45°C to illustrate the method, not because it is a component limit or an approved value."
         },
         {
-          "es": "Siguiente decisión: cruzar esos datos con la fase de vida, lugar y registros de uso; comprobar qué requisito y evidencia podrían verse afectados.",
-          "en": "Next decision: match data to life stage, location and usage records; identify the requirement and evidence potentially affected."
+          "es": "En el período histórico ficticio el indicador es 12 días/año. Para mediados de siglo se estudian tres resultados ilustrativos: 20, 28 y 35 días/año. Son valores medios anuales de períodos, no fechas de olas de calor ni probabilidades de fallo.",
+          "en": "In the fictional historical period the indicator is 12 days/year. For mid-century we study three illustrative results: 20, 28 and 35 days/year. These are annual averages over periods, not heatwave dates or failure probabilities."
+        },
+        {
+          "es": "En el escenario de mayor exposición potencial, 35 − 12 = 23 días/año adicionales. Esos 23 días describen el cambio del clima exterior, no la temperatura interna del equipo ni cuántas veces fallará.",
+          "en": "In the higher potential exposure scenario, 35 − 12 = 23 additional days/year. These describe the outdoor climate change, not equipment internal temperature or how often it will fail."
+        },
+        {
+          "es": "Para pasar del indicador climático a la exposición real, imaginemos que, de esos 35 días futuros, solo en 10 el equipo está presente y funcionando en el emplazamiento. Hay 10 días de coincidencia potencial, no 35; aún debemos investigar la temperatura que experimenta el equipo. Los 10 días también son ficticios.",
+          "en": "To move from the climate indicator to actual exposure, imagine that on only 10 of those 35 future days the equipment is present and operating at the location. There are 10 days of potential overlap, not 35; equipment temperature still needs investigation. The 10 days are also fictional."
+        },
+        {
+          "es": "Aplicación profesional: Procurement solicita al proveedor documentación sobre las condiciones de almacenamiento y funcionamiento, alcance de ensayos y configuración. Sustainability aporta el indicador climático; In-Service aporta información de uso; Ingeniería compara la evidencia y determina si existe una brecha. No se selecciona un proveedor ni se cambia un requisito solo por los 23 días.",
+          "en": "Professional application: Procurement requests supplier documentation on storage and operating conditions, test scope and configuration. Sustainability provides the climate indicator; In-Service contributes usage information; Engineering compares evidence and determines whether a gap exists. No supplier selection or requirement change follows from the 23 days alone."
         }
       ]
     },
@@ -267,6 +293,52 @@
       5,
       7,
       11
+    ],
+    "caseIntro": {
+      "es": "Caso de referencia del módulo: un equipo electrónico genérico de larga vida, sin relación con una plataforma real. Estudiaremos la exposición al calor exterior durante su utilización y almacenamiento. Todos los datos de temperatura y frecuencia son ficticios. El objetivo es identificar qué debe investigar cada departamento, no decidir si el equipo es apto.",
+      "en": "Module reference case: generic long-life electronic equipment unrelated to any real platform. We will study exposure to outdoor heat during use and storage. All temperature and frequency data are fictional. The aim is to identify what each department needs to investigate, not decide equipment suitability."
+    },
+    "flowExplanation": [
+      {
+        "title": {
+          "es": "Amenaza: ¿qué cambia en el entorno?",
+          "en": "Hazard: what changes in the environment?"
+        },
+        "text": {
+          "es": "Se estudia un aumento de días con temperatura máxima exterior superior a 45 °C. Es una condición meteorológica de interés, no un límite del equipo.",
+          "en": "We study an increase in days with outdoor daily maximum temperature above 45°C. This is a meteorological condition of interest, not an equipment limit."
+        }
+      },
+      {
+        "title": {
+          "es": "Exposición: ¿cuándo coincide el equipo con el calor?",
+          "en": "Exposure: when does equipment encounter the heat?"
+        },
+        "text": {
+          "es": "El equipo puede estar instalado, almacenado en un recinto climatizado o en transporte. Solo con datos del lugar, duración y condiciones reales sabemos cuándo y cómo le afecta el entorno.",
+          "en": "Equipment may be installed, stored in a climate-controlled building or in transit. Location, duration and actual conditions are needed to establish when and how it encounters the environment."
+        }
+      },
+      {
+        "title": {
+          "es": "Vulnerabilidad: ¿por qué podría afectarle?",
+          "en": "Vulnerability: why might it be affected?"
+        },
+        "text": {
+          "es": "Los componentes disipan calor y algunos materiales se degradan con exposición térmica. Ingeniería debe comprobar las temperaturas internas, la sensibilidad de los elementos y el alcance de la evidencia existente.",
+          "en": "Components dissipate heat and some materials degrade with thermal exposure. Engineering must check internal temperatures, component sensitivity and existing evidence scope."
+        }
+      },
+      {
+        "title": {
+          "es": "Consecuencia: ¿qué efecto tendría sobre la función?",
+          "en": "Consequence: what effect might there be on the function?"
+        },
+        "text": {
+          "es": "Si se confirma degradación relevante, podrían aumentar las necesidades de mantenimiento o reducirse la disponibilidad. No se ha demostrado ninguna de estas consecuencias con los datos climáticos solos.",
+          "en": "If relevant degradation is confirmed, maintenance needs could increase or availability decrease. Climate data alone have not demonstrated any of these consequences."
+        }
+      }
     ]
   },
   {

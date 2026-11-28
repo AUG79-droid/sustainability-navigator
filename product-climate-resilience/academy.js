@@ -56,14 +56,14 @@
         "en": "Lab 01 · Scenario screening"
       },
       "brief": {
-        "es": "Conjunto ficticio: días por año por encima de un umbral ambiental de estudio. No representa un emplazamiento real ni un límite de operación.",
-        "en": "Fictional dataset: days per year above an environmental screening threshold. Not a real location or operating limit."
+        "es": "Continuamos con el equipo electrónico del caso. El indicador ficticio cuenta los días/año cuya máxima exterior supera 45 °C en el emplazamiento. El umbral se usa para investigar el entorno y no es una especificación del equipo. Los datos de uso no están disponibles.",
+        "en": "Continue with the electronic equipment from the lesson. The fictional indicator counts days/year with outdoor maximum above 45°C at the location. The threshold is used to investigate the environment and is not an equipment specification. Usage records are unavailable."
       },
       "rows": [
         [
           {
-            "es": "Días de referencia",
-            "en": "Baseline days"
+            "es": "Referencia histórica: días/año >45 °C",
+            "en": "Historical baseline: days/year >45°C"
           },
           "12",
           "12",
@@ -71,8 +71,8 @@
         ],
         [
           {
-            "es": "Escenario 2050",
-            "en": "2050 scenario"
+            "es": "Futuro: días/año >45 °C",
+            "en": "Future: days/year >45°C"
           },
           "20",
           "28",
@@ -91,8 +91,8 @@
       "tasks": [
         {
           "prompt": {
-            "es": "¿En cuántos días aumenta la exposición climática potencial en el escenario alto respecto a referencia?",
-            "en": "How many additional potential exposure days occur in the high scenario relative to baseline?"
+            "es": "¿Cuántos días al año adicionales supera el entorno los 45 °C en el escenario alto frente a la referencia?",
+            "en": "How many additional days per year does the environment exceed 45°C in the high scenario versus baseline?"
           },
           "kind": "number",
           "answer": 23,
@@ -155,12 +155,12 @@
         }
       ],
       "reason": {
-        "es": "Construye una cadena amenaza → exposición → vulnerabilidad → consecuencia. Identifica dos datos que faltan y un desencadenante de revisión.",
-        "en": "Construct a hazard → exposure → vulnerability → consequence chain. Identify two missing data items and a review trigger."
+        "es": "Para el equipo electrónico, explica la amenaza, la posible exposición, una vulnerabilidad a investigar y una consecuencia hipotética. Indica dos datos que solicitarías desde tu departamento y a quién los trasladarías.",
+        "en": "For the electronic equipment, explain the hazard, possible exposure, a vulnerability to investigate and a hypothetical consequence. State two data items you would request in your role and who you would share them with."
       },
       "review": {
-        "es": "Una respuesta sólida distingue el umbral ambiental de la condición del equipo, identifica función y estado, y propone revisar si cambian los escenarios o registros de exposición.",
-        "en": "A strong answer distinguishes the environmental threshold from equipment conditions, identifies function and state, and proposes reviewing revised scenarios or exposure records."
+        "es": "Amenaza: más días con calor exterior. Exposición: coincidencia con presencia, estado y condiciones del equipo. Vulnerabilidad: posible sensibilidad térmica, por comprobar. Consecuencia: posible degradación funcional, no demostrada. Son necesarios datos de uso y evidencia térmica representativa; Ingeniería debe revisar su relevancia.",
+        "en": "Hazard: more hot outdoor days. Exposure: overlap with equipment presence, state and conditions. Vulnerability: potential thermal sensitivity, to be checked. Consequence: potential functional degradation, not demonstrated. Usage data and representative thermal evidence are needed; Engineering must review relevance."
       }
     }
   },

@@ -52,3 +52,6 @@
 .lesson-preview{font-size:14px;padding:7px 12px;min-height:36px;margin-bottom:8px;background:#fffdf8}
 @media(max-width:760px){.learning-flow,.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.textbook-figure{padding:12px}.textbook-table{min-width:320px}.lecture-chapter p{font-size:16px}}
 @media(max-width:420px){.role-grid{grid-template-columns:1fr}}
+
+/* Continuous example: explicit questions and explanations, not disconnected numbered labels */
+.module-case-intro{max-width:80ch;background:#e7eeeb;border-left:4px solid #426e7b;padding:16px;line-height:1.7;font-size:16px}.explained-chain{margin:0 0 26px;padding-bottom:20px;border-bottom:1px solid #b8c4c2}.explained-flow{grid-template-columns:1fr;gap:16px}.explained-flow .flow-cell{padding:15px;border-top:1px solid #a2b0b0;border-left:4px solid #426e7b}.explained-flow .flow-cell strong{font-size:16px;line-height:1.5}.explained-flow .flow-cell p{font-size:15px;line-height:1.6;margin:8px 0 0}.explained-flow .flow-cell:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-18px;color:#426e7b;font-size:16px;font-weight:700}.figure-intro{font-size:16px;line-height:1.65}.worked-example li{padding-bottom:8px}
