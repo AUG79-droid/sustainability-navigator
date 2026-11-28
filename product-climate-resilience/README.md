@@ -26,3 +26,6 @@ Eight original bilingual technical SVG illustrations placed alongside the releva
 
 ## Photographic illustration edition
 All eight technical illustrations now use 29 AI-generated photographic crops with accessible bilingual HTML captions. Quantitative charts remain programmatically rendered from fictional course data. Images are illustrative, not evidence of actual Airbus designs or requirements.
+
+## Climate Resilience Missions (v5)
+Eight mandatory two-round budget allocation missions, 48 possible actions, eight surprise developments, six professional roles, evidence-gap ledger, role-specific transfer action and indicator, bounded-claim selection, replay and game scores (0–5 per mission). Game points measure simulated investigation coverage and conclusion quality, not actual resilience or safety. All prior theory, photography, worked examples, labs and dossier are retained. Mission outcomes and commitments are included in the final TXT report, separate from the Navigator's existing paired pre/post score. The v5 local storage namespace separates previous course completions; no real work data should be entered. Actual specialist and representative learner review remains pending.
