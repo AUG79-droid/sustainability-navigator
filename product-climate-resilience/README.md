@@ -36,3 +36,5 @@ Review theory and completed exercises from the module rail without altering prog
 Saved V4 lab submissions remain available as read-only archived exercises in the module rail; they do not count as V5 game completion.
 
 All eight modules now include a contextual professional case, explained causal sequence, table introduction, step-by-step worked case and bounded resilience translation. Lab introductions connect to the corresponding lesson scenario. All examples are fictional.
+
+All eight modules expose independent theory, mission and exercise entries. Free practice uses separate local state; it cannot grant official completion or alter the sequential assessed route. Browser test exercises modules 2–8 independently before the full official sequence.
