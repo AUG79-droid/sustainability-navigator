@@ -10,7 +10,7 @@ function getCard(data,wb,catalogue,role,activity,lang,base,sourceMap={}){
  const resources=p.apps.flatMap(entry=>{
   const resource=catalogue.find(x=>x.id===entry.id);
   if(!resource||!["application","simulator","game"].includes(resource.kind)||!resource.launches?.[lang])return [];
-  return [{resource:resource.id,title:resource.title[lang],url:new URL(resource.launches[lang],base).href,description:entry[lang],kind:resource.kind}];
+  return [{resource:resource.id,title:resource.title[lang],url:new URL(resource.launches[lang],base).href,description:entry[lang],kind:resource.kind,general:entry.general===true}];
  });
  const extended=activity.startsWith("activity-");
  const r=extended?sourceMap[i.ref]:data.refs[i.ref];
@@ -34,9 +34,9 @@ function render(root,opts){
  const apps=el("section",null,"rg-card rg-apps");
  apps.append(el("h3",t("Ponlo en práctica con nuestras aplicaciones","Put it into practice with our applications")));
  apps.append(el("p",t("Elige la experiencia que corresponda a tu situación. Cada recomendación explica qué practicar y cómo aprovecharlo en tu trabajo.","Choose the experience matching your situation. Each recommendation explains what to practise and how it relates to your work.")));
- if(!card.resources.length)apps.append(el("p",t("Todavía no disponemos de una aplicación interactiva específica para esta actividad. Utiliza la guía práctica y las referencias que aparecen debajo.","There is not yet a specific interactive application for this activity. Use the workplace guidance and references below."),"rg-gap"));
+ if(card.resources.length&&card.resources.every(item=>item.general))apps.append(el("p",t("Aplicaciones transversales para reforzar capacidades de resiliencia relacionadas con tu actividad.","Cross-functional applications to strengthen resilience skills related to your activity."),"rg-note"));
  const appGrid=el("div",null,"rg-app-grid");
- for(const item of card.resources){const p=el("article",null,"rg-resource");p.dataset.resource=item.resource;p.dataset.kind=item.kind;p.append(el("h4",item.title),el("p",item.description));const launch=link(t("Abrir aplicación","Open application")+" ↗",item.url);launch.className="application-launch";launch.setAttribute("aria-label",t("Abrir aplicación: ","Open application: ")+item.title);p.append(launch);appGrid.append(p);}
+ for(const item of card.resources){const p=el("article",null,"rg-resource");p.dataset.resource=item.resource;p.dataset.kind=item.kind;p.dataset.relevance=item.general?"general":"specific";p.append(el("h4",item.title));if(item.general)p.append(el("small",t("Aplicación transversal","Cross-functional application"),"rg-unit"));p.append(el("p",item.description));const launch=link(t("Abrir aplicación","Open application")+" ↗",item.url);launch.className="application-launch";launch.setAttribute("aria-label",t("Abrir aplicación: ","Open application: ")+item.title);p.append(launch);appGrid.append(p);}
  apps.append(appGrid);out.append(apps);
  const workplace=section(t("Qué hacer en tu trabajo","What to do in your work"),card.work);
  workplace.classList.add("rg-work");

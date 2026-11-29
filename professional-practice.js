@@ -261,7 +261,20 @@
   "terms": {
     "es": "Antes de negociar, relaciona cada obligación de continuidad con una capacidad verificable: aviso, recuperación, sustitución y pruebas. Señala cláusulas sin evidencia de capacidad y eleva propuestas a Contracts y al propietario técnico.",
     "en": "Before negotiation, link each continuity obligation to verifiable capability: notification, recovery, substitution and tests. Flag clauses lacking capacity evidence and refer proposals to Contracts and technical owners.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Explora cómo las decisiones de distintas funciones afectan a la disponibilidad.",
+        "en": "Explore how cross-functional decisions affect readiness.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Practica cómo relacionar alternativas, plazo y evidencia antes de formular compromisos.",
+        "en": "Practise connecting options, deadlines and evidence before making commitments.",
+        "general": true
+      }
+    ]
   },
   "compliance": {
     "es": "Cruza el inventario de usos con el requisito y fecha aplicables. Separa usos esenciales y posibles alternativas; comprueba si el tiempo de cualificación supera el plazo legal y escala esa brecha sin asumir exenciones.",
@@ -277,32 +290,110 @@
   "system": {
     "es": "Mapea servicio, procesos dependientes y objetivo autorizado de recuperación. Pide resultados de pruebas de restauración y confirma qué funciones se recuperan realmente. Documenta la alternativa permitida y la escalación a IT y Security.",
     "en": "Map service, dependent processes and authorised recovery target. Request restoration test results and confirm which functions actually recover. Document permitted fallback and escalation to IT and Security.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Entrena la priorización de funciones y recuperación ante restricciones.",
+        "en": "Practise prioritising functions and recovery under constraints.",
+        "general": true
+      },
+      {
+        "id": "sustainability-control-room",
+        "es": "Practica decisiones interdependientes bajo presión, como analogía de continuidad.",
+        "en": "Practise interconnected decisions under pressure as a continuity analogy.",
+        "general": true
+      }
+    ]
   },
   "data": {
     "es": "Ante cifras contradictorias, compara unidad, periodo, fuente, versión y transformación. Reconcilia con el propietario antes de usar el dato y señala qué conclusión cambia si la incertidumbre es material.",
     "en": "When figures conflict, compare unit, period, source, version and transformation. Reconcile with the owner before using data and flag which conclusion changes if uncertainty is material.",
-    "apps": []
+    "apps": [
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "En Comprobar, revisa supuestos y evidencias de un caso ficticio.",
+        "en": "In Validate, review assumptions and evidence in a fictional case.",
+        "general": true
+      },
+      {
+        "id": "year-15-challenge",
+        "es": "Practica distinguir una afirmación respaldada de una conclusión sin evidencia.",
+        "en": "Practise distinguishing supported claims from unsupported conclusions.",
+        "general": true
+      }
+    ]
   },
   "skills": {
     "es": "Identifica tareas que solo ejecuta una persona autorizada y cuándo la ausencia bloquearía el flujo. Acordad formación cruzada y comprobación práctica; mide cobertura real por turno, no número de cursos completados.",
     "en": "Identify tasks only one authorised person performs and when absence would block flow. Agree cross-training and practical verification; measure actual shift coverage, not courses completed.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Observa cómo la coordinación entre perfiles afecta a la disponibilidad.",
+        "en": "Observe how coordination across roles affects readiness.",
+        "general": true
+      },
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Practica colaboración y resolución de retos interdependientes.",
+        "en": "Practise collaboration and solving interconnected challenges.",
+        "general": true
+      }
+    ]
   },
   "knowledge": {
     "es": "Para cada traspaso identifica decisiones vigentes, fuente oficial, propietario y tarea que el receptor deberá ejecutar. Verifica que pueda localizar la información y realizar una tarea supervisada sin depender del anterior titular.",
     "en": "For each handover identify current decisions, official source, owner and task the recipient must perform. Verify they can locate information and complete a supervised task without relying on the previous owner.",
-    "apps": []
+    "apps": [
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Practica compartir pistas y coordinar conocimiento para resolver un reto común.",
+        "en": "Practise sharing clues and coordinating knowledge to solve a common challenge.",
+        "general": true
+      },
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Explora las consecuencias de las decisiones entre funciones.",
+        "en": "Explore consequences of decisions across functions.",
+        "general": true
+      }
+    ]
   },
   "safety": {
     "es": "Identifica límite autorizado, función afectada y condiciones de parada. Acordad con HSE qué alternativa permite mantener servicio sin exposición insegura; nunca uses continuidad como motivo para ignorar límites.",
     "en": "Identify authorised limit, affected function and stop conditions. Agree with HSE which alternative preserves service without unsafe exposure; never use continuity to ignore limits.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica decisiones de continuidad considerando restricciones operativas.",
+        "en": "Practise continuity decisions under operational constraints.",
+        "general": true
+      },
+      {
+        "id": "sustainability-control-room",
+        "es": "Explora compromisos bajo presión sin sustituir las instrucciones de seguridad.",
+        "en": "Explore trade-offs under pressure without replacing safety instructions.",
+        "general": true
+      }
+    ]
   },
   "incident": {
     "es": "Revisa el último ejercicio y detecta puntos de espera, interfaces sin responsable y fallos de comunicación. Propón repetir los controles que fallaron con criterios observables y un propietario de cada acción.",
     "en": "Review the last exercise and identify waits, unowned interfaces and communication failures. Propose retesting failed controls against observable criteria with an owner for each action.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica priorizar respuestas y recuperar disponibilidad ante incidentes ficticios.",
+        "en": "Practise prioritising responses and restoring readiness in fictional incidents.",
+        "general": true
+      },
+      {
+        "id": "sustainability-control-room",
+        "es": "Entrena decisiones coordinadas bajo presión.",
+        "en": "Practise coordinated decisions under pressure.",
+        "general": true
+      }
+    ]
   },
   "environment": {
     "es": "Selecciona un recurso ambiental del que dependa un proceso y cuantifica demanda y disponibilidad mínima. Compara prevención, reducción y respaldo autorizado; mide tanto impacto ambiental como servicio que se mantiene.",
@@ -334,12 +425,38 @@
   "bottleneck": {
     "es": "Mide trabajo y espera por etapa, localiza el punto que limita capacidad y prueba una mejora con su propietario. Compara antes y después, incluida una ausencia simulada, sin eliminar controles obligatorios.",
     "en": "Measure work and wait time by stage, identify the capacity-limiting point and test an improvement with its owner. Compare before and after, including simulated absence, without removing mandatory controls.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Observa el efecto de las dependencias sobre la recuperación del servicio.",
+        "en": "Observe the effect of dependencies on service recovery.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Compara plazos y alternativas de recuperación en un caso didáctico.",
+        "en": "Compare lead times and recovery options in an educational case.",
+        "general": true
+      }
+    ]
   },
   "handoff": {
     "es": "Toma una entrega devuelta, identifica la información que faltaba y define criterio de aceptación, propietario y escalación con el receptor. Verifica aceptación a la primera y tiempo de aclaración tras el cambio.",
     "en": "Take a returned handoff, identify missing information and define acceptance criteria, owner and escalation with the recipient. Verify first-pass acceptance and clarification time after change.",
-    "apps": []
+    "apps": [
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Entrena la colaboración entre participantes en retos conectados.",
+        "en": "Practise participant collaboration on connected challenges.",
+        "general": true
+      },
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Observa las consecuencias de decisiones transversales sobre disponibilidad.",
+        "en": "Observe cross-functional decision consequences for readiness.",
+        "general": true
+      }
+    ]
   },
   "customerpromise": {
     "es": "Transforma la petición de cliente en función, escenario y plazo. Separa prestaciones demostradas, hipótesis y compromisos; entrega una propuesta con indicador, evidencia y validación contractual pendiente cuando corresponda.",
@@ -377,7 +494,20 @@
   "exercise": {
     "es": "Define qué servicio debe recuperarse, plazo y criterio observable. Con autorización del propietario, revisa un ejercicio, registra desviaciones y programa repetición de controles fallidos; el documento del plan no basta.",
     "en": "Define service to recover, deadline and observable criterion. With owner authorisation, review an exercise, record deviations and plan retesting of failed controls; the plan document alone is insufficient.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica recuperación y priorización de funciones en escenarios ficticios.",
+        "en": "Practise recovery and function prioritisation in fictional scenarios.",
+        "general": true
+      },
+      {
+        "id": "mission-energy",
+        "es": "Explora continuidad de servicios durante una restricción energética.",
+        "en": "Explore service continuity during energy constraints.",
+        "general": true
+      }
+    ]
   },
   "technology": {
     "es": "Formula un problema funcional y una dependencia concreta, busca un mecanismo natural análogo y tradúcelo a una hipótesis medible. Compara con referencia y define prueba y criterio de descarte antes de escalar el concepto.",
@@ -442,7 +572,20 @@
   "activity-scope3supplier": {
     "es": "Elige una familia de compra y una unidad comparable. Distingue factores genéricos y datos primarios; cruza intensidad y dependencias energéticas con riesgo de interrupción. Solicita evidencia adicional solo donde cambie una decisión.",
     "en": "Choose a purchasing family and comparable unit. Distinguish generic factors and primary data; connect intensity and energy dependency with disruption risk. Request additional evidence only where it changes a decision.",
-    "apps": []
+    "apps": [
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Practica distinguir hipótesis de evidencia y limitar afirmaciones de sostenibilidad.",
+        "en": "Practise distinguishing hypotheses from evidence and bounding sustainability claims.",
+        "general": true
+      },
+      {
+        "id": "year-15-challenge",
+        "es": "Explora la relación entre recursos conservados y comunicación basada en evidencia.",
+        "en": "Explore the link between resource retention and evidence-based communication.",
+        "general": true
+      }
+    ]
   },
   "activity-ethicalminerals": {
     "es": "Solicita origen, transformadores y alcance de declaraciones. Identifica lagunas por lote y señales de riesgo; acuerda diligencia reforzada y alternativa si la fuente es crítica, sin afirmar que una declaración prueba toda la cadena.",
@@ -463,7 +606,20 @@
   "activity-purchasecontract": {
     "es": "En la renovación identifica piezas o servicios sin sustituto. Pide evidencia de recuperación y capacidad de respaldo, y contrasta plazos de aviso con cobertura disponible. Eleva a Contracts las cláusulas que faltan y el riesgo residual.",
     "en": "At renewal identify parts or services without substitutes. Request recovery and backup capacity evidence and compare notification times with coverage. Refer missing clauses and residual risk to Contracts.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica las consecuencias de dependencias de suministro sobre disponibilidad.",
+        "en": "Practise the readiness consequences of supply dependencies.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Compara alternativas y cumplimiento de plazo de un caso ficticio.",
+        "en": "Compare alternatives and deadline attainment in a fictional case.",
+        "general": true
+      }
+    ]
   },
   "activity-materialchoice": {
     "es": "1) Fija función, especificación y condiciones de servicio; separa requisitos obligatorios de preferencias. 2) Compara material actual y candidatos: origen real, fuentes independientes, capacidad, plazo, masa, durabilidad, reparabilidad y ciclo de vida. 3) Si el sustituto reduce impacto pero requiere cualificación larga, estima la brecha entre stock y suministro conforme. 4) Presenta una matriz de decisión con ensayos pendientes, responsable técnico y recomendación condicionada; no cambies la especificación sin aprobación.",
@@ -602,7 +758,20 @@
   "activity-predictive": {
     "es": "Elige un modo de fallo y una señal físicamente relacionada. Contrasta avisos con histórico independiente, incluye falsos negativos y positivos y valida cuándo se actúa; conserva inspecciones obligatorias hasta autorización.",
     "en": "Choose a failure mode and physically related signal. Compare alerts with independent history, including false negatives and positives, and validate action thresholds; retain mandatory inspections until authorised.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Explora cómo decisiones de mantenimiento afectan al retorno al servicio.",
+        "en": "Explore how maintenance decisions affect return to service.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Revisa sensibilidad de plazos y supuestos de reparación en un caso didáctico.",
+        "en": "Review sensitivity of repair lead times and assumptions in an educational case.",
+        "general": true
+      }
+    ]
   },
   "activity-repairnetwork": {
     "es": "Mapea talleres por alcance aprobado, capacidad, colas y transporte. Comprueba independencia de recursos y compara tiempo total hasta liberación; acuerda respaldo antes de que se sature el taller principal.",
@@ -639,7 +808,20 @@
   "activity-water": {
     "es": "Identifica procesos que no pueden operar sin agua de calidad requerida. Calcula demanda mínima y cobertura de reservas; compara reducción de pérdidas, recirculación permitida y respaldo, y valida permisos y calidad antes de aplicar.",
     "en": "Identify processes unable to operate without required-quality water. Calculate minimum demand and reserve coverage; compare loss reduction, permitted recirculation and fallback, validating permits and quality before application.",
-    "apps": []
+    "apps": [
+      {
+        "id": "sustainability-control-room",
+        "es": "Practica decisiones ambientales interdependientes bajo presión.",
+        "en": "Practise interconnected environmental decisions under pressure.",
+        "general": true
+      },
+      {
+        "id": "mission-energy",
+        "es": "Usa la priorización de recursos críticos como analogía de una restricción de agua.",
+        "en": "Use critical-resource prioritisation as an analogy for water constraints.",
+        "general": true
+      }
+    ]
   },
   "activity-hvac": {
     "es": "Identifica salas críticas y límites térmicos. Cruza demanda máxima con capacidad de refrigeración y respaldo durante calor o corte; calcula tiempo hasta superar límite y propone prueba de recuperación y reducción de carga autorizada.",
@@ -660,12 +842,38 @@
   "activity-assetmaint": {
     "es": "Clasifica activos por pérdida de servicio, no solo coste de reparación. Identifica modos de fallo, repuestos y tiempo hasta recuperación; ajusta prioridades de mantenimiento con responsable y verifica disponibilidad observada.",
     "en": "Classify assets by service loss, not just repair cost. Identify failure modes, spares and recovery time; adjust maintenance priorities with owner and verify observed availability.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica decisiones de mantenimiento y recuperación de disponibilidad.",
+        "en": "Practise maintenance and readiness recovery decisions.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Compara reparación y sustitución en un caso ficticio.",
+        "en": "Compare repair and replacement in a fictional case.",
+        "general": true
+      }
+    ]
   },
   "activity-wasteflow": {
     "es": "Compara generación diaria y capacidad autorizada de almacenamiento para calcular días hasta saturación. Si el gestor se retrasa, verifica alternativas autorizadas y prevención en origen; no excedas límites ni mezcles flujos incompatibles.",
     "en": "Compare daily generation with authorised storage capacity to calculate days to saturation. If collection is delayed, verify authorised alternatives and prevention at source; do not exceed limits or mix incompatible streams.",
-    "apps": []
+    "apps": [
+      {
+        "id": "sustainability-control-room",
+        "es": "Practica decisiones ambientales bajo presión y sus compromisos.",
+        "en": "Practise environmental decisions under pressure and their trade-offs.",
+        "general": true
+      },
+      {
+        "id": "year-15-challenge",
+        "es": "Explora prevención de sustituciones y conservación de recursos.",
+        "en": "Explore avoiding replacement and retaining resources.",
+        "general": true
+      }
+    ]
   },
   "activity-chemstore": {
     "es": "Cruza inventario con caducidad, consumo y condiciones autorizadas. Identifica productos que bloquearían proceso si caducan o se retiran; acuerda alternativas con Calidad y HSE y separa la revisión REACH de seguridad de almacenamiento.",
@@ -730,7 +938,20 @@
   "activity-tooling": {
     "es": "Identifica útiles que bloquean una operación y revisa disponibilidad y calibración. Compara reparación, respaldo cualificado y transferencia de carga; acuerda con Calidad un plan antes de la fecha de necesidad.",
     "en": "Identify tooling that blocks an operation and review availability and calibration. Compare repair, qualified backup and workload transfer; agree a plan with Quality before need date.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Explora cómo las restricciones de recursos afectan a la disponibilidad.",
+        "en": "Explore how resource constraints affect readiness.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Compara plazos y alternativas de recuperación como analogía.",
+        "en": "Compare lead times and recovery options as an analogy.",
+        "general": true
+      }
+    ]
   },
   "activity-processenergy": {
     "es": "Cruza curva de consumo con ciclos de fabricación y producción conforme. Propón reducir picos mediante programación o eficiencia sin alterar parámetros aprobados; mide energía por pieza y capacidad mantenida bajo limitación.",
@@ -1044,12 +1265,38 @@
   "activity-ai": {
     "es": "Clasifica la decisión por consecuencia y define qué datos y supervisión requiere. Prueba errores en escenarios representativos, documenta límites y alternativa manual autorizada; no uses datos sensibles ni adoptes resultados sin revisión.",
     "en": "Classify decision by consequence and define required data and oversight. Test errors in representative scenarios, document limits and authorised manual fallback; do not use sensitive data or adopt outputs without review.",
-    "apps": []
+    "apps": [
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Revisa supuestos, evidencias y límites de un simulador didáctico.",
+        "en": "Review assumptions, evidence and limitations of an educational simulator.",
+        "general": true
+      },
+      {
+        "id": "year-15-challenge",
+        "es": "Practica fundamentar decisiones y comunicar solo beneficios respaldados.",
+        "en": "Practise grounding decisions and communicating only supported benefits.",
+        "general": true
+      }
+    ]
   },
   "activity-digitalenergy": {
     "es": "Mide consumo y capacidad por servicio o transacción comparable. Identifica almacenamiento y cargas evitables; prueba optimización sin reducir disponibilidad, seguridad o recuperación y verifica resultados con IT.",
     "en": "Measure consumption and capacity per comparable service or transaction. Identify avoidable storage and workloads; test optimisation without degrading availability, security or recovery and verify results with IT.",
-    "apps": []
+    "apps": [
+      {
+        "id": "mission-energy",
+        "es": "Practica decisiones de priorización energética ante restricciones.",
+        "en": "Practise energy prioritisation under constraints.",
+        "general": true
+      },
+      {
+        "id": "sustainability-control-room",
+        "es": "Explora compromisos ambientales y operativos bajo presión.",
+        "en": "Explore environmental and operational trade-offs under pressure.",
+        "general": true
+      }
+    ]
   },
   "activity-model": {
     "es": "Documenta finalidad, dominio, versión y supuestos; contrasta con datos independientes representativos y sensibilidad. Si no hay calibración, limita el resultado a exploración condicional y no lo presentes como predicción.",
@@ -1081,27 +1328,92 @@
   "activity-onboarding": {
     "es": "Selecciona tareas que generan consultas repetidas. Mapea referencia vigente y contacto, prepara acceso en un único lugar y comprueba tiempo hasta completar tarea supervisada y número de consultas evitadas.",
     "en": "Select tasks generating repeated questions. Map current reference and contact, provide single-point access and check time to complete supervised task and questions avoided.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tas-sustainability-quest",
+        "es": "Utiliza el juego en equipo para familiarizarte con conceptos de sostenibilidad.",
+        "en": "Use the team game to become familiar with sustainability concepts.",
+        "general": true
+      },
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Practica colaboración para resolver retos conectados.",
+        "en": "Practise collaboration to solve connected challenges.",
+        "general": true
+      }
+    ]
   },
   "activity-future_skills": {
     "es": "Cruza cambios previstos de tecnología y procesos con tareas y competencias autorizadas. Identifica brechas por fecha y función, prioriza transferencia práctica y verifica cobertura antes de transición.",
     "en": "Compare planned technology and process changes with tasks and authorised skills. Identify gaps by date and function, prioritise practical transfer and verify coverage before transition.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Explora decisiones de distintos perfiles que contribuyen a la disponibilidad.",
+        "en": "Explore decisions across roles that contribute to readiness.",
+        "general": true
+      },
+      {
+        "id": "bio-inspired-innovation-lab",
+        "es": "Practica formulación de hipótesis y resolución de problemas mediante innovación bioinspirada.",
+        "en": "Practise hypothesis formation and problem solving through bio-inspired innovation.",
+        "general": true
+      }
+    ]
   },
   "activity-workload": {
     "es": "Identifica tareas sin respaldo y periodos de carga elevada. Acuerda prioridades, redistribución y escalación con responsable; verifica que la cobertura no depende de horas extra recurrentes ni deterioro de calidad.",
     "en": "Identify tasks without backup and high-load periods. Agree priorities, redistribution and escalation with owner; verify coverage does not depend on recurring overtime or quality deterioration.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica priorización de decisiones y dependencias entre funciones.",
+        "en": "Practise prioritising decisions and dependencies across functions.",
+        "general": true
+      },
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Entrena coordinación y colaboración en equipo.",
+        "en": "Practise team coordination and collaboration.",
+        "general": true
+      }
+    ]
   },
   "activity-learning_transfer": {
     "es": "Elige una tarea real y un criterio de éxito previo. Compara tiempo y calidad antes y después de consultar el recurso, recoge utilidad y evidencia de transferencia; no confundas finalización con desempeño.",
     "en": "Choose an actual task and predefined success criterion. Compare time and quality before and after consulting the resource, collect usefulness and transfer evidence; do not confuse completion with performance.",
-    "apps": []
+    "apps": [
+      {
+        "id": "year-15-challenge",
+        "es": "Prueba decisiones sobre conservación de recursos como actividad breve y observable.",
+        "en": "Try resource-retention decisions as a short observable activity.",
+        "general": true
+      },
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Usa una misión ficticia para discutir cómo trasladar decisiones de resiliencia al puesto.",
+        "en": "Use a fictional mission to discuss how resilience decisions transfer to work.",
+        "general": true
+      }
+    ]
   },
   "activity-heatstress": {
     "es": "Cruza actividad, exposición, duración y evaluación HSE vigente. Identifica condiciones de parada y medidas autorizadas, acuerda cobertura de tareas y verifica eficacia; la continuidad nunca justifica superar límites seguros.",
     "en": "Compare activity, exposure, duration and current HSE assessment. Identify stop conditions and authorised measures, agree task coverage and verify effectiveness; continuity never justifies exceeding safe limits.",
-    "apps": []
+    "apps": [
+      {
+        "id": "mission-energy",
+        "es": "Explora continuidad de funciones ante restricciones de energía, como analogía de calor extremo.",
+        "en": "Explore functional continuity under energy constraints as an extreme-heat analogy.",
+        "general": true
+      },
+      {
+        "id": "sustainability-control-room",
+        "es": "Practica compromisos bajo presión sin sustituir la evaluación de riesgos laborales.",
+        "en": "Practise trade-offs under pressure without replacing occupational risk assessment.",
+        "general": true
+      }
+    ]
   },
   "activity-chemicalrisk": {
     "es": "Identifica peligro, exposición y función del producto. Revisa eliminación o sustitución y sus riesgos nuevos con HSE y autoridad técnica; valida medidas y requisitos de proceso, sin confundir REACH con evaluación laboral.",
@@ -1117,12 +1429,38 @@
   "activity-contractors": {
     "es": "Antes del trabajo identifica interfaces, actividades simultáneas y riesgos compartidos. Revisa permisos, responsables y controles; confirma condiciones de inicio y parada y registra desviaciones con coordinador autorizado.",
     "en": "Before work identify interfaces, simultaneous activities and shared risks. Review permits, owners and controls; confirm start and stop conditions and record deviations with authorised coordinator.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica cómo decisiones de varias funciones condicionan la continuidad.",
+        "en": "Practise how decisions across functions affect continuity.",
+        "general": true
+      },
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Entrena coordinación y comunicación mediante retos colaborativos.",
+        "en": "Practise coordination and communication through collaborative challenges.",
+        "general": true
+      }
+    ]
   },
   "activity-incidentlearn": {
     "es": "Reconstruye hechos y barreras fallidas sin atribuir causa prematuramente. Identifica acciones que eliminan causas y define prueba de eficacia; revisa recurrencia por exposición y comparte aprendizaje autorizado.",
     "en": "Reconstruct facts and failed barriers without premature causal attribution. Identify actions removing causes and define effectiveness test; review recurrence per exposure and share authorised learning.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Revisa consecuencias de decisiones en incidentes ficticios.",
+        "en": "Review decision consequences in fictional incidents.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Practica contrastar hipótesis y evidencias antes de concluir.",
+        "en": "Practise checking hypotheses and evidence before drawing conclusions.",
+        "general": true
+      }
+    ]
   },
   "activity-legalenv": {
     "es": "Cruza cada obligación aplicable con proceso, evidencia y fecha de renovación. Identifica condiciones que pueden detener actividad y planifica medidas con responsables; separa evaluación legal y validación técnica.",
@@ -1186,12 +1524,38 @@
   "activity-standardise": {
     "es": "Selecciona proceso con dependencia de una persona o variación de calidad. Mapea pasos y controles, elimina solo redundancias verificadas y prueba nuevo flujo y transferencia con propietario; mide ciclo y continuidad.",
     "en": "Select process dependent on one person or quality variation. Map steps and controls, remove only verified redundancies and test new flow and handover with owner; measure cycle and continuity.",
-    "apps": []
+    "apps": [
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica identificar dependencias entre funciones que limitan disponibilidad.",
+        "en": "Practise identifying cross-functional dependencies that limit readiness.",
+        "general": true
+      },
+      {
+        "id": "sustainability-systems-escape-room",
+        "es": "Explora cómo coordinar acciones para resolver problemas conectados.",
+        "en": "Explore coordinating actions to solve interconnected problems.",
+        "general": true
+      }
+    ]
   },
   "activity-automation": {
     "es": "Identifica volumen, errores y excepciones de una tarea repetitiva. Prueba automatización con datos autorizados y alternativa manual, mide tiempo y errores antes y después y valida recuperación con propietario e IT.",
     "en": "Identify volume, errors and exceptions of a repetitive task. Test automation with authorised data and manual fallback, measure time and errors before and after and validate recovery with owner and IT.",
-    "apps": []
+    "apps": [
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Practica revisión de supuestos y límites antes de confiar en un resultado simulado.",
+        "en": "Practise reviewing assumptions and limitations before relying on simulated results.",
+        "general": true
+      },
+      {
+        "id": "bio-inspired-innovation-lab",
+        "es": "Explora definición del problema, hipótesis y criterios de prueba de una solución.",
+        "en": "Explore problem definition, hypotheses and solution test criteria.",
+        "general": true
+      }
+    ]
   },
   "activity-leanresource": {
     "es": "Compara entrada de recurso y salida conforme por turno. Identifica pérdidas evitables, prueba mejora y mide consumo, calidad y capacidad mantenida; no extrapoles ahorro de un periodo no comparable.",
@@ -1207,7 +1571,20 @@
   "activity-replication": {
     "es": "Define condiciones que hicieron eficaz la mejora original. Contrasta requisitos, recursos y dependencias del nuevo centro; prueba localmente, compara resultados y documenta límites antes de extender.",
     "en": "Define conditions making original improvement effective. Compare requirements, resources and dependencies at the receiving site; test locally, compare results and document limits before scaling.",
-    "apps": []
+    "apps": [
+      {
+        "id": "bio-inspired-innovation-lab",
+        "es": "Practica comparar una hipótesis de innovación con criterios de validación.",
+        "en": "Practise comparing an innovation hypothesis with validation criteria.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Revisa si los supuestos y evidencias permiten trasladar una conclusión a otro escenario.",
+        "en": "Review whether assumptions and evidence support transferring a conclusion to another scenario.",
+        "general": true
+      }
+    ]
   },
   "activity-availability": {
     "es": "Descompón indisponibilidad por fallo, espera, reparación y liberación. Compara rutas de recuperación y plazo contra el compromiso contractual; distingue resultado observado y escenario potencial antes de comunicar al cliente.",
@@ -1336,7 +1713,20 @@
   "activity-trl": {
     "es": "Define entorno representativo, requisito y evidencia de madurez. Identifica brechas de rendimiento, fabricación, suministro y cualificación; prioriza pruebas que reduzcan incertidumbre antes de comprometer escalado.",
     "en": "Define representative environment, requirement and maturity evidence. Identify performance, manufacturing, supply and qualification gaps; prioritise uncertainty-reducing tests before committing to scale.",
-    "apps": []
+    "apps": [
+      {
+        "id": "bio-inspired-innovation-lab",
+        "es": "Practica convertir un mecanismo en hipótesis técnica y definir pruebas necesarias.",
+        "en": "Practise turning a mechanism into a technical hypothesis and defining required tests.",
+        "general": true
+      },
+      {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Revisa límites de evidencia y alternativas antes de formular conclusiones.",
+        "en": "Review evidence limits and alternatives before drawing conclusions.",
+        "general": true
+      }
+    ]
   },
   "activity-circulartech": {
     "es": "Caracteriza flujo recuperado y calidad exigida. Compara rendimiento, pureza, energía y capacidad de recuperación con material virgen; identifica ensayos y coste necesarios para una alternativa utilizable.",
