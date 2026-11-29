@@ -14,9 +14,34 @@
     es: {
       contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante.",
       prototype: "Hub de aprendizaje", eyebrow: "Explorar · Aprender · Practicar · Evaluar",
-      heroLead: "Busca conocimiento o elige una experiencia de aprendizaje para avanzar en sostenibilidad aeronáutica.",
+      navGuide: "Guía profesional",
+      heroMessage: "Tu trabajo diario, conectado con resiliencia y sostenibilidad",
+      heroLead: "Encuentra rápidamente qué hacer, qué recurso utilizar y cómo justificar su contribución en tu trabajo.",
+      heroGuide: "Abrir guía profesional →",
+      heroPilots: "Explorar pilotos",
+      heroQueries: "Ver consultas disponibles",
+      heroSearchLabel: "¿Buscas un concepto o una referencia?",
+      heroWorkflowKicker: "De tu tarea a la acción",
+      heroWorkflowTitle: "Una guía. Tres pasos.",
+      heroStep1: "Elige tu área y tu tarea",
+      heroStep1Detail: "Parte de lo que necesitas resolver.",
+      heroStep2: "Conecta tu trabajo con la resiliencia",
+      heroStep2Detail: "Obtén argumentos, acciones y evidencias.",
+      heroStep3: "Ponlo en práctica",
+      heroStep3Detail: "Abre aplicaciones y cursos relacionados.",
+      metricQueries: "Consultas profesionales",
+      metricAreas: "Áreas de trabajo",
+      metricPractice: "Aplicaciones prácticas",
+      metricCourses: "Cursos complementarios",
+      metricTotal: "recursos en total",
+      consultKicker: "Encuentra tu situación",
+      consultIntro: "Busca por palabra clave o abre una consulta directamente. No necesitas repetir la selección de tu área.",
+      consultClear: "Limpiar búsqueda",
+      pilotKicker: "Aprendizaje aplicado",
+      pilotHeading: "Explora los dos pilotos",
+      pilotIntro: "Selección de experiencias prácticas propuestas para evaluar la utilidad del Navigator.",
       searchLabel: "Buscar en el Navigator", searchButton: "Buscar", tryLabel: "Prueba:",
-      sixPillars: "Seis perspectivas, una visión de sistema", entries: "fichas", sources: "fuentes", learningResources: "recursos", bilingual: "bilingüe",
+      entries: "fichas", sources: "fuentes", learningResources: "recursos", bilingual: "bilingüe",
       architecture: "Arquitectura", explorePillars: "Explora los seis pilares", showAll: "Ver todo", filters: "Filtros", clear: "Limpiar",
       contentType: "Tipo de contenido", all: "Todo", glossary: "Glosario", audience: "Audiencia",
       governanceTitle: "Gobernanza del contenido", governanceBody: "Cada ficha muestra fuente, fecha y responsable propuesto. El contenido sigue en validación funcional.",
@@ -52,9 +77,34 @@
     en: {
       contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material.",
       prototype: "Learning Hub", eyebrow: "Explore · Learn · Practice · Assess",
-      heroLead: "Search knowledge or choose a learning experience to advance your understanding of sustainability in aviation.",
+      navGuide: "Professional guide",
+      heroMessage: "Your daily work, connected to resilience and sustainability",
+      heroLead: "Quickly find what to do, which resource to use and how to explain its contribution to your work.",
+      heroGuide: "Open professional guide →",
+      heroPilots: "Explore pilots",
+      heroQueries: "Browse available questions",
+      heroSearchLabel: "Looking for a concept or reference?",
+      heroWorkflowKicker: "From your task to action",
+      heroWorkflowTitle: "One guide. Three steps.",
+      heroStep1: "Choose your area and task",
+      heroStep1Detail: "Start with what you need to solve.",
+      heroStep2: "Connect your work to resilience",
+      heroStep2Detail: "Get arguments, actions and evidence.",
+      heroStep3: "Put it into practice",
+      heroStep3Detail: "Open related applications and courses.",
+      metricQueries: "Professional questions",
+      metricAreas: "Work areas",
+      metricPractice: "Interactive applications",
+      metricCourses: "Complementary courses",
+      metricTotal: "total resources",
+      consultKicker: "Find your situation",
+      consultIntro: "Search by keyword or open a question directly. No need to select your area again.",
+      consultClear: "Clear search",
+      pilotKicker: "Applied learning",
+      pilotHeading: "Explore the two pilots",
+      pilotIntro: "Practical experiences proposed for evaluating the Navigator's usefulness.",
       searchLabel: "Search the Navigator", searchButton: "Search", tryLabel: "Try:",
-      sixPillars: "Six perspectives, one systems view", entries: "entries", sources: "sources", learningResources: "resources", bilingual: "bilingual",
+      entries: "entries", sources: "sources", learningResources: "resources", bilingual: "bilingual",
       architecture: "Architecture", explorePillars: "Explore the six pillars", showAll: "Show all", filters: "Filters", clear: "Clear",
       contentType: "Content type", all: "All", glossary: "Glossary", audience: "Audience",
       governanceTitle: "Content governance", governanceBody: "Every entry shows a source, date and proposed owner. Content is pending functional validation.",
@@ -416,6 +466,12 @@
     document.querySelector("#metric-items").textContent = data.entries.length;
     document.querySelector("#metric-sources").textContent = Object.keys(data.sources).length;
     document.querySelector("#metric-learning-resources").textContent = activeResourceCount();
+    const groups=window.SN_RESILIENCE_KNOWLEDGE.groups;
+    const available=window.SN_CATALOGUE.resources.filter(window.SNCatalogue.discoverable);
+    document.querySelector("#metric-queries").textContent=groups.reduce((n,g)=>n+window.SNProfessionalGuide.getTasks(window.SN_RESILIENCE_KNOWLEDGE,g.id).length,0);
+    document.querySelector("#metric-areas").textContent=groups.length;
+    document.querySelector("#metric-practice").textContent=available.filter(r=>["application","simulator","game"].includes(r.kind)).length;
+    document.querySelector("#metric-courses").textContent=available.filter(r=>r.kind==="course").length;
     const withoutType = rankedEntries({ type: "all" });
     document.querySelector("#count-all").textContent = withoutType.length;
     document.querySelector("#count-faq").textContent = withoutType.filter(result => result.entry.type === "faq").length;
@@ -428,6 +484,16 @@
     state.catalogueIntent = intentionId;
     catalogueController?.applyIntention(intentionId);
     document.querySelector("#applications").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function buildPilotCards(){
+    const es=state.lang==="es", root=document.getElementById("sn-pilot-cards");root.replaceChildren();
+    const asri="airbus-strategic-resilience-intelligence";
+    const pilots=[
+      {title:"Resilience in Action",desc:es?"Conecta las decisiones profesionales con la disponibilidad y la continuidad.":"Connect professional decisions with readiness and continuity.",items:[["guide","My Contribution to Resilience"],["material-sovereignty","Material Sovereignty"],["mission-energy","Mission Energy"],["fuel-sovereignty","Fuel Sovereignty"],["tass-readiness-resilience-simulator","Readiness & Resilience"],[asri,"ASRI"]]},
+      {title:"Climate Adaptation in Action",desc:es?"Explora exposición, adaptación y respuestas a escenarios climáticos.":"Explore exposure, adaptation and responses to climate scenarios.",items:[[asri,"ASRI · Climate Adaptation"],[asri,"ASRI · Wildfire"],["mission-energy","Mission Energy"],["product-climate-resilience","Product Climate Resilience Challenge"],["bio-inspired-innovation-lab","Bio-Inspired Innovation Lab"],["tas-sustainability-quest","Sustainability Quest"]]}
+    ];
+    pilots.forEach((pilot,i)=>{const card=document.createElement("article");card.className="sn-pilot-card";const number=document.createElement("span");number.className="sn-pilot-number";number.textContent=(es?"PILOTO ":"PILOT ")+String(i+1).padStart(2,"0");const h=document.createElement("h3");h.textContent=pilot.title;const d=document.createElement("p");d.textContent=pilot.desc;const ul=document.createElement("ul");for(const [id,title] of pilot.items){const li=document.createElement("li");const link=document.createElement("a");const resource=window.SN_CATALOGUE.resources.find(r=>r.id===id);if(id!=="guide"&&!resource?.launches?.[state.lang])continue;link.href=id==="guide"?"#professional-guide":resource.launches[state.lang];link.textContent=title+" →";if(id!=="guide"){link.target="_blank";link.rel="noopener noreferrer";}li.append(link);if(i===1&&id===asri){const note=document.createElement("small");note.textContent=es?"Selecciona el escenario dentro de ASRI.":"Select the scenario within ASRI.";li.append(note);}ul.append(li);}card.append(number,h,d,ul);root.append(card);});
   }
 
   function buildLearningExperience() {
@@ -501,6 +567,7 @@
     }
     syncInputs();
     updateMetrics();
+    buildPilotCards();
     buildPillars();
     buildLearningExperience();
     buildResults();
