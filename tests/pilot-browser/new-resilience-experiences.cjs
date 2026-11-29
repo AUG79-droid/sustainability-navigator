@@ -9,7 +9,10 @@ for(let i=0;i<18;i++){
  for(let j=0;j<2;j++){
   await page.locator("#cards .result-card").nth(j).click();
   assert.equal(await page.locator("#detail").isVisible(),true);
-  assert.equal(await page.locator("#detail .work-panel li").count(),3);
+  assert.equal(await page.locator("#detail .chain-work article").count(),5);
+  assert.ok((await page.locator("#detail .chain-work article p").allTextContents()).every(x=>x.length>18));
+  assert.equal(await page.locator("#detail .evidence-work").count(),1);
+  assert.ok((await page.locator("#detail .evidence-work p").innerText()).length>18);
   assert.equal(await page.locator("#detail .hybrid-actions > *").count(),3);
   await page.locator("#detail > button").first().click();
  }
@@ -24,7 +27,7 @@ await downloadLink.scrollIntoViewIfNeeded();
 await downloadLink.evaluate(a=>{window.__resilienceDownloadClick=false;a.addEventListener("click",()=>{window.__resilienceDownloadClick=true;},{once:true});});
 const [card]=await Promise.all([page.waitForEvent("download",{timeout:10000}).catch(async e=>{console.error("DOWNLOAD DIAGNOSTICS",await page.evaluate(()=>({clicked:window.__resilienceDownloadClick,status:document.getElementById("status")?.textContent,focused:document.activeElement?.outerHTML?.slice(0,180)})),errors);throw e;}),downloadLink.click()]);
 assert.equal(await page.evaluate(()=>window.__resilienceDownloadClick),true);
-assert.ok(fs.readFileSync(await card.path(),"utf8").length>100);
+const exported=fs.readFileSync(await card.path(),"utf8");assert.ok(exported.length>350);assert.ok(exported.includes(lang==="es"?"Ejemplo ficticio:":"Fictional example:"));assert.ok(exported.includes(lang==="es"?"Próximo paso útil:":"Useful next step:"));
 await page.locator("#detail .hybrid-actions button").last().click();
 await page.locator("#modeSaved").click();
 assert.equal(await page.locator("#cards .result-card").count(),1);
@@ -35,7 +38,7 @@ await page.locator("#practiceButton").click();
 assert.equal(await page.locator("#legacyDetails").evaluate(e=>e.open),true);
 assert.deepEqual(errors,[]);
 console.log("HYBRID PASS",lang,"18 areas, 36 cards, search, card download, saved cards persistence, legacy access");
-assert.equal(await page.locator("#roles button").count(),9);for(let i=0;i<9;i++)for(let a=0;a<2;a++){await page.locator("#roles button").nth(i).click();assert.equal(await page.locator("[data-activity]").count(),2);await page.locator("[data-activity]").nth(a).click();assert.equal(await page.locator("#scenario .choices button").count(),3);for(let j=0;j<3;j++){await page.locator("#scenario .choices button").nth(j).click();assert.equal(await page.locator("#result .chain article").count(),6);assert.ok(await page.locator("#result a.action").first().getAttribute("href"));}}await page.goto("http://127.0.0.1:8080/product-climate-resilience/?hubLang="+lang);
+assert.equal(await page.locator("#roles button").count(),9);for(let i=0;i<9;i++)for(let a=0;a<2;a++){await page.locator("#roles button").nth(i).click();assert.equal(await page.locator("[data-activity]").count(),2);await page.locator("[data-activity]").nth(a).click();assert.equal(await page.locator("#scenario .choices button").count(),3);for(let j=0;j<3;j++){await page.locator("#scenario .choices button").nth(j).click();assert.equal(await page.locator("#result .chain article").count(),3);assert.equal(await page.locator("#result .feedback").count(),1);const links=page.locator("#result a.action");const expectedLinks=([6,8].includes(i)||i===7&&a===0)?0:1;assert.equal(await links.count(),expectedLinks);if(expectedLinks)assert.match(await links.first().getAttribute("href"),/^https?:\/\//);}}await page.goto("http://127.0.0.1:8080/product-climate-resilience/?hubLang="+lang);
 await page.locator("#aircraft-photo").evaluate(async img=>{await img.decode();if(img.naturalWidth<1000)throw Error("Hero photograph failed");});
 const d=page.locator("#sn-native-learning-evidence dialog");
 await d.waitFor({state:"visible"});
