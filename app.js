@@ -11,7 +11,7 @@
 
   const ui = {
     es: {
-      contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante.", contributionOpen: "Explorar fichas y retos de My Contribution →", climateOpen: "Explorar adaptación climática →",
+      contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante.",
       prototype: "Hub de aprendizaje", eyebrow: "Explorar · Aprender · Practicar · Evaluar",
       heroLead: "Busca conocimiento o elige una experiencia de aprendizaje para avanzar en sostenibilidad aeronáutica.",
       searchLabel: "Buscar en el Navigator", searchButton: "Buscar", tryLabel: "Prueba:",
@@ -49,7 +49,7 @@
       knowledgeIntro: "Busca conceptos, preguntas frecuentes y referencias conectadas con los mismos seis pilares del catálogo de aprendizaje."
     },
     en: {
-      contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material.", contributionOpen: "Explore My Contribution cards and challenges →", climateOpen: "Explore climate adaptation →",
+      contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material.",
       prototype: "Learning Hub", eyebrow: "Explore · Learn · Practice · Assess",
       heroLead: "Search knowledge or choose a learning experience to advance your understanding of sustainability in aviation.",
       searchLabel: "Search the Navigator", searchButton: "Search", tryLabel: "Try:",
@@ -146,8 +146,6 @@
 
   function translateStaticUi() {
     document.documentElement.lang = state.lang;
-    const contributionLink = document.getElementById("contribution-link"); if (contributionLink) contributionLink.href = "my-contribution/?mode=explore&lang=" + state.lang;
-    const climateLink = document.getElementById("climate-link"); if(climateLink) climateLink.href = "product-climate-resilience/?hubLang=" + state.lang;
     const pilotTitle = document.getElementById("pilot-banner-title"), pilotDescription = document.getElementById("pilot-banner-description"), pilotReport = document.getElementById("pilot-report-link");
     if (pilotTitle && pilotDescription && pilotReport) {
       pilotTitle.textContent = state.lang === "en" ? "Pilot · Learning evidence" : "Piloto · Evidencias de aprendizaje";

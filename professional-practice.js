@@ -685,6 +685,11 @@
     "en": "Identify dominant degradation and baseline life. Compare protection, inspection or material alternatives with tests and maintenance; require additional-life evidence and review when to repair or replace.",
     "apps": [
       {
+        "id": "airbus-strategic-resilience-intelligence",
+        "es": "Caso Eurodrone: compara reparación cualificada y sustitución, incluidos plazos, costes y prolongación del servicio. Revisa qué evidencia justificaría una vida útil adicional; no sustituye los ensayos de durabilidad.",
+        "en": "Eurodrone case: compare qualified repair and replacement, including lead times, costs and extended service. Review the evidence needed to justify additional service life; does not replace durability testing."
+      },
+      {
         "id": "year-15-challenge",
         "es": "Practica decisiones de conservación y vida útil",
         "en": "Practise retention and service-life decisions"
@@ -693,6 +698,21 @@
         "id": "tassg-composite-guardian",
         "es": "Si son composites, practica protección y reparación.",
         "en": "For composites, practise protection and repair."
+      },
+      {
+        "id": "tass-readiness-resilience-simulator",
+        "es": "Practica decisiones de mantenimiento, repuestos y recuperación de disponibilidad durante el servicio.",
+        "en": "Practise maintenance, spares and readiness recovery decisions during service."
+      },
+      {
+        "id": "material-sovereignty",
+        "es": "Explora compromisos de ecodiseño, materiales y cualificación al elegir alternativas para el ciclo de vida.",
+        "en": "Explore eco-design, material and qualification trade-offs when choosing lifecycle alternatives."
+      },
+      {
+        "id": "eco-retrofit-mineral-footprint",
+        "es": "Si estudias prolongar la vida mediante retrofit, compara las implicaciones de la huella mineral de la modernización.",
+        "en": "If assessing life extension through retrofit, compare the mineral-footprint implications of modernisation."
       }
     ]
   },
