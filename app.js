@@ -4,6 +4,7 @@
   const data = window.SN_DATA;
   const search = window.SNSearch;
   const PAGE_SIZE = 12;
+  const activeResourceCount = () => window.SN_CATALOGUE.resources.filter(window.SNCatalogue.discoverable).length;
   const state = {
     lang: "es", query: "", pillar: "all", type: "all", audience: "all", sort: "relevance", visible: PAGE_SIZE,
     catalogueIntent: "all", learningPathId: null
@@ -40,7 +41,7 @@
       navHome: "Inicio", navKnowledge: "Conocimiento", navApplications: "Catálogo", navCourses: "Cursos",
       navPaths: "Rutas de aprendizaje", navProgress: "Mi progreso", navAbout: "Acerca de", learningStart: "Empieza aquí",
       learningIntentionsTitle: "¿Cómo quieres aprender hoy?",
-      learningIntentionsIntro: "Elige una intención para ver una selección del catálogo o utiliza los filtros avanzados para explorar los 34 recursos.",
+      get learningIntentionsIntro() { return `Elige una intención para ver una selección del catálogo o utiliza los filtros avanzados para explorar los ${activeResourceCount()} recursos.`; },
       learningPathsEyebrow: "Progresiones guiadas", learningPathsTitle: "Rutas de aprendizaje",
       learningPathsIntro: "Compara seis progresiones construidas exclusivamente con los recursos existentes y abre la secuencia que mejor encaje con tu objetivo.",
       interactiveLearning: "Catálogo completo", applicationsTitle: "Todos los recursos de aprendizaje",
@@ -78,7 +79,7 @@
       navHome: "Home", navKnowledge: "Knowledge", navApplications: "Catalogue", navCourses: "Courses",
       navPaths: "Learning Paths", navProgress: "My progress", navAbout: "About", learningStart: "Start here",
       learningIntentionsTitle: "How do you want to learn today?",
-      learningIntentionsIntro: "Choose an intention to see a catalogue selection, or use advanced filters to explore all 34 resources.",
+      get learningIntentionsIntro() { return `Choose an intention to see a catalogue selection, or use advanced filters to explore all ${activeResourceCount()} resources.`; },
       learningPathsEyebrow: "Guided progressions", learningPathsTitle: "Learning Paths",
       learningPathsIntro: "Compare six progressions built exclusively from existing resources and open the sequence that best fits your goal.",
       interactiveLearning: "Complete catalogue", applicationsTitle: "All learning resources",
@@ -414,7 +415,7 @@
   function updateMetrics() {
     document.querySelector("#metric-items").textContent = data.entries.length;
     document.querySelector("#metric-sources").textContent = Object.keys(data.sources).length;
-    document.querySelector("#metric-learning-resources").textContent = window.SN_CATALOGUE.resources.length;
+    document.querySelector("#metric-learning-resources").textContent = activeResourceCount();
     const withoutType = rankedEntries({ type: "all" });
     document.querySelector("#count-all").textContent = withoutType.length;
     document.querySelector("#count-faq").textContent = withoutType.filter(result => result.entry.type === "faq").length;

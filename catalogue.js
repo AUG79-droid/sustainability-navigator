@@ -172,6 +172,8 @@
   }
 
   function previewSrc(resourceId, uiLanguage) {
+    const hubArtwork = globalThis.SN_HUB_PREVIEWS?.[resourceId];
+    if (hubArtwork) return hubArtwork;
     const language = uiLanguage === "en" ? "en" : "es";
     if (["material-sovereignty", "fuel-sovereignty", "airbus-strategic-resilience-intelligence", "product-climate-resilience"].includes(resourceId)) return `assets/previews/${resourceId}-${language}.svg`;
     if (resourceId === "mission-energy") return "https://aug79-droid.github.io/mission-energy/assets/mission-energy-hero.png";
