@@ -1,5 +1,5 @@
 /* Activity-specific workplace guidance and curated interactive resource links. */
-(function(root,factory){const data=factory();if(typeof module==="object"&&module.exports)module.exports=data;else root.SNProfessionalPractice=data;})(typeof globalThis!=="undefined"?globalThis:this,()=>{
+(function(root,factory){const data=factory();if(typeof module==="object"&&module.exports)module.exports=data;else root.SNProfessionalPractice=data;})(typeof globalThis!=="undefined"?globalThis:this,()=>({
   "supplier": {
     "es": "Cruza los hallazgos EcoVadis con la criticidad de cada familia de compra. Prioriza los que puedan detener una entrega, pide prueba de la acción correctora y comprueba si la alternativa comparte origen. Lleva a la revisión una propuesta de seguimiento por riesgo, no por puntuación.",
     "en": "Cross-reference EcoVadis findings with purchasing-family criticality. Prioritise findings that could stop delivery, request corrective-action proof and check shared origin. Take risk-based follow-up proposals to the review rather than relying on scores.",
@@ -1365,4 +1365,4 @@
       }
     ]
   }
-});
+}));
