@@ -26,7 +26,7 @@ function render(root,opts){
  const copy=el("button",t("Copiar argumento","Copy argument"),"text-button");copy.type="button";copy.onclick=async()=>{try{await navigator.clipboard.writeText(card.argument);copy.textContent=t("Copiado","Copied");}catch{const field=el("textarea");field.value=card.argument;field.setAttribute("aria-label",t("Argumento para copiar","Argument to copy"));top.append(field);field.select();}};top.append(copy);out.append(top);
  const grid=el("div",null,"rg-grid");function section(title,body){const s=el("section",null,"rg-card");s.append(el("h3",title));if(Array.isArray(body)){const l=el("ol");for(const x of body)l.append(el("li",x));s.append(l);}else s.append(el("p",body));grid.append(s);return s;}
  section(t("Qué hacer en tu trabajo","What to do in your work"),[...card.checks,card.next]);section(t("Qué evidencias utilizar","What evidence to use"),card.evidence);
- const rs=section(t("Material que necesitas","Material you need"),t("Consulta solo lo que te ayude. No hay formación obligatoria.","Consult only what helps. No training is mandatory."));
+ const rs=section(t("Material que necesitas","Material you need"),t("Selecciona los contenidos que necesites para tu actividad.","Select the content relevant to your activity."));
  if(!card.resources.length)rs.append(el("p",t("No hay un recurso específico identificado para esta tarea.","No specific resource has been identified for this task.")));
  for(const item of card.resources){const p=el("div",null,"rg-resource");p.append(link(item.title,item.url),el("p",item.description));if(item.unit)p.append(el("p",item.unit,"rg-unit"));rs.append(p);}
  const ref=section(t("Fuentes y conocimiento del Navigator","Sources and Navigator knowledge"),t("Referencias públicas; verifica su aplicabilidad y usa los procedimientos corporativos autorizados.","Public references; check applicability and use authorised corporate procedures."));
@@ -35,6 +35,6 @@ function render(root,opts){
  const detail=el("details",null,"rg-card");detail.append(el("summary",t("Ver ejemplo y criterios de comparación (opcional)","See example and comparison criteria (optional)")));for(const [a,z] of [[t("Ejemplo ficticio","Fictional example"),card.example],[t("Riesgo","Risk"),card.risk],[t("Alternativas","Options"),card.options],[t("Indicadores","Metrics"),card.metric]])detail.append(el("h4",a),el("p",z));out.append(detail,el("p",t("Orientación preparada, no una evaluación del caso real. Adapta el argumento a tus evidencias; no constituye aprobación técnica.","Curated guidance, not an assessment of your actual case. Adapt the argument to your evidence; this is not technical approval."),"rg-note"));
  }
  function tasks(keep){const g=data.groups.find(g=>g.id===role.value);activity.replaceChildren(opt("",t("Selecciona una actividad","Select an activity")),...(g?.items||[]).map(i=>opt(i.id,i[lang].title)));activity.disabled=!g;if(keep&&g?.items.some(i=>i.id===oldTask))activity.value=oldTask;paint();}
- role.onchange=()=>tasks(false);activity.onchange=paint;tasks(true);
+ role.onchange=()=>tasks(false);activity.onchange=paint;tasks(true);role.disabled=false;
 }
 return {getCard,render};});

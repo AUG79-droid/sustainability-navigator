@@ -35,12 +35,6 @@ jobs:
         run: |
           python -m pip install Pillow
           python scripts/prepare-climate-photo.py
-      - name: Browser validation of new experiences
-        run: |
-          npm install --no-save playwright
-          npx playwright install --with-deps chromium
-          python -m http.server 8080 >/tmp/navigator-http.log 2>&1 &
-          node tests/pilot-browser/new-resilience-experiences.cjs
       - name: Prepare site
         shell: bash
         run: |
@@ -53,7 +47,7 @@ jobs:
               if node -e "const p=require('./package.json'); process.exit((p.dependencies&&p.dependencies.vite)||(p.devDependencies&&p.devDependencies.vite)?0:1)"; then npm run build -- --base=./; else npm run build; fi
             fi
           fi
-          site_files=(index.html styles.css mission-passport.css mission-passport.js app.js data.js search-engine.js catalogue-data.js catalogue.js learning-paths-data.js learning-paths.js progress-model.js progress-store.js progress-service.js progress-selectors.js progress-bridge.js progress-ui.js completion-ui.js)
+          site_files=(index.html professional-guide.js styles.css mission-passport.css mission-passport.js app.js data.js search-engine.js catalogue-data.js catalogue.js learning-paths-data.js learning-paths.js progress-model.js progress-store.js progress-service.js progress-selectors.js progress-bridge.js progress-ui.js completion-ui.js)
           for file in "${site_files[@]}"; do test -f "$file"; cp "$file" _site/; done
           # Cache-bust the Passport assets on each deployment so browsers never reuse an old JS/CSS file.
           node -e 'const fs=require("node:fs"); const p="_site/index.html"; const s=fs.readFileSync(p,"utf8"); const t=s.replace(/mission-passport\.(js|css)\?v=[^"\s<]+/g, (_,ext)=>`mission-passport.${ext}?v=${process.env.GITHUB_SHA}`); if(t===s || !t.includes(`mission-passport.js?v=${process.env.GITHUB_SHA}`) || !t.includes(`mission-passport.css?v=${process.env.GITHUB_SHA}`)) process.exit(1); fs.writeFileSync(p,t);'
@@ -62,6 +56,12 @@ jobs:
           asset_dirs=(assets)
           for dir in "${asset_dirs[@]}"; do test -d "$dir"; cp -a "$dir" _site/; done
           touch _site/.nojekyll
+      - name: Browser validation of packaged site
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python -m http.server 8080 --directory _site >/tmp/navigator-http.log 2>&1 &
+          node tests/pilot-browser/new-resilience-experiences.cjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact

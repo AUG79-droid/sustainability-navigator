@@ -11,7 +11,7 @@
 
   const ui = {
     es: {
-      contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante, sin cursos ni evaluaciones obligatorios.", contributionOpen: "Explorar fichas y retos de My Contribution →", climateOpen: "Explorar adaptación climática →",
+      contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante.", contributionOpen: "Explorar fichas y retos de My Contribution →", climateOpen: "Explorar adaptación climática →",
       prototype: "Hub de aprendizaje", eyebrow: "Explorar · Aprender · Practicar · Evaluar",
       heroLead: "Busca conocimiento o elige una experiencia de aprendizaje para avanzar en sostenibilidad aeronáutica.",
       searchLabel: "Buscar en el Navigator", searchButton: "Buscar", tryLabel: "Prueba:",
@@ -49,7 +49,7 @@
       knowledgeIntro: "Busca conceptos, preguntas frecuentes y referencias conectadas con los mismos seis pilares del catálogo de aprendizaje."
     },
     en: {
-      contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material, without mandatory courses or assessments.", contributionOpen: "Explore My Contribution cards and challenges →", climateOpen: "Explore climate adaptation →",
+      contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material.", contributionOpen: "Explore My Contribution cards and challenges →", climateOpen: "Explore climate adaptation →",
       prototype: "Learning Hub", eyebrow: "Explore · Learn · Practice · Assess",
       heroLead: "Search knowledge or choose a learning experience to advance your understanding of sustainability in aviation.",
       searchLabel: "Search the Navigator", searchButton: "Search", tryLabel: "Try:",
@@ -490,7 +490,16 @@
 
   function render(options = {}) {
     translateStaticUi();
-    if(window.SNProfessionalGuide) window.SNProfessionalGuide.render(document.getElementById("professional-guide"),{data:window.SN_RESILIENCE_KNOWLEDGE,wb:window.SN_WORKBENCH,catalogue:window.SN_CATALOGUE.resources,lang:state.lang,base:new URL("./",location.href)});
+    const guideStatus=document.getElementById("rg-status");
+    try {
+      if (!window.SNProfessionalGuide || !window.SN_RESILIENCE_KNOWLEDGE || !window.SN_WORKBENCH) throw new Error("Professional guide assets unavailable");
+      window.SNProfessionalGuide.render(document.getElementById("professional-guide"),{data:window.SN_RESILIENCE_KNOWLEDGE,wb:window.SN_WORKBENCH,catalogue:window.SN_CATALOGUE.resources,lang:state.lang,base:new URL("./",location.href)});
+      guideStatus.hidden=true;
+    } catch(error) {
+      console.error("Professional guide:",error);
+      guideStatus.hidden=false;
+      guideStatus.textContent=state.lang==="es"?"No se ha podido cargar la guía profesional. Recarga la página.":"The professional guide could not load. Reload the page.";
+    }
     syncInputs();
     updateMetrics();
     buildPillars();
