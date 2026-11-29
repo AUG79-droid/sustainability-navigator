@@ -208,10 +208,7 @@
     const kind = document.createElement("span");
     kind.className = "application-kind";
     kind.textContent = l[resource.kind] || resource.kind;
-    const status = document.createElement("span");
-    status.className = "application-status";
-    status.textContent = l[resource.lifecycle] || l[resource.status] || resource.lifecycle || resource.status;
-    top.append(kind, status);
+    top.append(kind);
     preview.append(top);
 
     const title = document.createElement("h3");
