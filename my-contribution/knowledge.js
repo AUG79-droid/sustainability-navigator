@@ -26,40 +26,42 @@ window.SN_RESILIENCE_KNOWLEDGE = {
         {
           "id": "supplier",
           "es": {
-            "title": "Evaluación de proveedores",
-            "question": "¿Cómo detectar dependencias críticas de un proveedor?",
+            "title": "Evaluación de proveedores y EcoVadis",
+            "question": "¿Cómo conectar la evaluación de proveedores con la resiliencia?",
             "checks": [
-              "Identificar origen y subproveedores críticos",
-              "Comparar cobertura de stock y recuperación",
-              "Verificar independencia y cualificación de alternativas"
+              "Revisa alertas y áreas de mejora de EcoVadis según el alcance evaluado.",
+              "Relaciona cada hallazgo material con componentes críticos, funciones y subproveedores.",
+              "Contrasta acciones correctoras, stock utilizable, recuperación y alternativas independientes cualificadas."
             ],
-            "contribution": "Detectar dependencias y alternativas viables puede reducir exposición a interrupciones; una puntuación ESG no lo demuestra por sí sola.",
-            "evidence": "Declaraciones de origen por nivel, capacidad confirmada, plazos de recuperación y alcance de aprobación.",
+            "contribution": "Las evaluaciones ambientales, sociales y de gobernanza ayudan a identificar señales de riesgo. Relacionarlas con criticidad, dependencia común y capacidad de recuperación permite anticipar vulnerabilidades de suministro. Una buena puntuación EcoVadis no acredita continuidad ni cualificación.",
+            "evidence": "Ficha EcoVadis vigente y alcance, evidencia de acciones correctoras, mapa de origen, criticidad del componente, capacidad, plazos y alcance de cualificación.",
             "example": "Dos distribuidores compran a la misma planta de transformación.",
             "risk": "Una interrupción de esa planta anula la diversificación nominal.",
             "options": "Comparar reserva temporal y una segunda ruta independiente y cualificada, verificando subproveedores.",
             "metric": "Semanas de cobertura frente a recuperación; demanda cubierta por rutas independientes.",
-            "next": "Pedir a Compras y Calidad el mapa de origen, capacidad y aprobación de cada ruta."
+            "next": "En tu próxima revisión de proveedores, vincula cada hallazgo material de sostenibilidad a un posible efecto en el suministro y a una acción verificable.",
+            "argument": "Al incorporar los riesgos de sostenibilidad de los proveedores a la evaluación de criticidad y continuidad, contribuyo a anticipar interrupciones de suministro y priorizar acciones preventivas basadas en evidencias."
           },
           "en": {
-            "title": "Supplier assessment",
-            "question": "How can I identify critical supplier dependencies?",
+            "title": "Supplier assessment and EcoVadis",
+            "question": "How does supplier assessment contribute to resilience?",
             "checks": [
-              "Identify origin and critical sub-tier suppliers",
-              "Compare stock coverage and recovery time",
-              "Verify alternative independence and qualification"
+              "Review EcoVadis alerts and improvement areas within the assessed scope.",
+              "Link each material finding to critical components, functions and sub-tier suppliers.",
+              "Check corrective actions, usable stock, recovery and qualified independent alternatives."
             ],
-            "contribution": "Identifying dependencies and viable alternatives can reduce disruption exposure; an ESG score alone does not prove it.",
-            "evidence": "Tier-level origin statements, confirmed capacity, recovery times and approval scope.",
+            "contribution": "Environmental, social and governance assessments help identify warning signs. Linking them to criticality, shared dependencies and recovery capability can anticipate supply vulnerabilities. A strong EcoVadis score does not certify continuity or qualification.",
+            "evidence": "Current EcoVadis scorecard and scope, corrective-action evidence, origin map, component criticality, capacity, lead times and qualification scope.",
             "example": "Two distributors buy from the same processing plant.",
             "risk": "Disruption there defeats nominal diversification.",
             "options": "Compare temporary buffer stock with an independent qualified route, checking sub-tier suppliers.",
             "metric": "Weeks of coverage versus recovery; demand covered by independent routes.",
-            "next": "Ask Procurement and Quality for origin, capacity and approval records for each route."
+            "next": "At the next supplier review, link each material sustainability finding to a potential supply consequence and verifiable action.",
+            "argument": "By integrating supplier sustainability risks into criticality and continuity assessment, I help anticipate supply disruption and prioritise evidence-based preventive actions."
           },
           "resource": "material-sovereignty",
           "ref": "risk",
-          "keywords": "proveedor proveedores ecovadis supplier sourcing"
+          "keywords": "proveedor proveedores ecovadis supplier sourcing ESG diligencia debida due diligence"
         },
         {
           "id": "materials",
@@ -77,7 +79,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Existe una brecha de 8 semanas; cambiar de distribuidor no elimina una fuente metalúrgica común.",
             "options": "Comparar reserva temporal, segunda fuente independiente de la misma especificación y eventual rediseño autorizado; incluir tiempo de cualificación y capacidad.",
             "metric": "Cobertura, plazo hasta suministro conforme y demanda cubierta por fuentes independientes.",
-            "next": "Solicitar origen real a Compras y ruta de cualificación a Ingeniería y Calidad; no sustituir material sin aprobación."
+            "next": "Solicitar origen real a Compras y ruta de cualificación a Ingeniería y Calidad; no sustituir material sin aprobación.",
+            "argument": "Una alternativa cualificada y disponible puede reducir dependencia sin comprometer función."
           },
           "en": {
             "title": "Critical materials",
@@ -93,7 +96,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "There is an 8-week gap; switching distributors does not remove a shared metallurgical source.",
             "options": "Compare a temporary buffer, an independent second source to the same specification and potential authorised redesign; include qualification time and capacity.",
             "metric": "Coverage, time to conforming supply and demand covered by independent sources.",
-            "next": "Request actual origin from Procurement and qualification route from Engineering and Quality; do not substitute material without approval."
+            "next": "Request actual origin from Procurement and qualification route from Engineering and Quality; do not substitute material without approval.",
+            "argument": "A qualified, available alternative can reduce dependency without compromising function."
           },
           "resource": "material-sovereignty",
           "ref": "risk",
@@ -109,40 +113,42 @@ window.SN_RESILIENCE_KNOWLEDGE = {
         {
           "id": "design",
           "es": {
-            "title": "Ecodiseño y reparabilidad",
-            "question": "¿Cómo justificar una opción de diseño reparable?",
+            "title": "Ecodiseño: decisiones de producto y ciclo de vida",
+            "question": "¿Cómo contribuye el ecodiseño a la resiliencia del producto?",
             "checks": [
-              "Comparar alternativas con función equivalente",
-              "Evaluar tiempos de intervención y repuestos",
-              "Identificar requisitos y ensayos pendientes"
+              "Define función, vida útil y requisitos para comparar alternativas equivalentes.",
+              "Revisa materiales y origen, masa y eficiencia, durabilidad, modularidad, mantenimiento, actualización y fin de vida.",
+              "Identifica qué decisión reduce dependencia o mejora recuperación y cómo verificarlo."
             ],
-            "contribution": "La reparabilidad puede mejorar recuperación y longevidad si conserva requisitos técnicos y seguridad.",
-            "evidence": "Datos de fallos, instrucciones aprobadas, criterios de acceso, ensayos y configuración.",
-            "example": "Un conjunto obliga a sustituir toda una unidad cuando falla un elemento accesible.",
-            "risk": "El repuesto completo puede tener mayor plazo y consumo de recursos.",
-            "options": "Comparar diseño actual, acceso modular y reparación autorizada a igual función; incluir seguridad, interfaces y mantenimiento.",
-            "metric": "Tiempo hasta liberación conforme, repuestos necesarios y vida recuperada.",
-            "next": "Solicitar revisión de mantenibilidad con autoridad técnica antes de cambiar diseño."
+            "contribution": "El ecodiseño incorpora el desempeño ambiental a todo el ciclo de vida. Puede reducir dependencias de materiales críticos, consumo en uso, vulnerabilidad al fallo, dificultad de reparación u obsolescencia, manteniendo los requisitos técnicos.",
+            "evidence": "Requisitos, configuración, origen y cualificación, inventario de ciclo de vida, datos de durabilidad y mantenimiento, ensayos y supuestos de fin de vida.",
+            "example": "Ejemplo ficticio: compara un panel metálico reparable, un composite ligero de fuente única y una arquitectura modular. Menor masa puede reducir consumo, pero una fuente única o reparación compleja puede introducir vulnerabilidades.",
+            "risk": "Optimizar un solo indicador ambiental puede trasladar impactos o aumentar dependencia y dificultad de recuperación.",
+            "options": "Materiales: origen, alternativas cualificadas y sustancias. Arquitectura: masa, eficiencia, acceso y modularidad. Vida útil: durabilidad, reparación, actualización y obsolescencia. Fin de vida: desmontaje y valorización viable. Compara siempre a igual función.",
+            "metric": "Masa y consumo a igual misión, dependencia de fuentes críticas, tiempo de reparación conforme, vida útil, requisitos verificados e impactos de ciclo de vida con límites explícitos.",
+            "next": "En la revisión de diseño, incorpora al objetivo ambiental su efecto esperado sobre dependencia, disponibilidad o recuperación; solicita evidencia y valida compromisos con la autoridad técnica.",
+            "argument": "Al integrar criterios de ciclo de vida, materiales, eficiencia, durabilidad y mantenibilidad en el diseño, puedo reducir dependencias y preservar opciones de recuperación y disponibilidad, siempre que se verifiquen los requisitos técnicos."
           },
           "en": {
-            "title": "Eco-design and repairability",
-            "question": "How can I justify a repairable design option?",
+            "title": "Eco-design: product and lifecycle decisions",
+            "question": "How does eco-design contribute to product resilience?",
             "checks": [
-              "Compare functionally equivalent options",
-              "Assess intervention time and spares",
-              "Identify requirements and pending tests"
+              "Define function, service life and requirements for equivalent alternatives.",
+              "Review materials and origin, mass and efficiency, durability, modularity, maintenance, upgrades and end of life.",
+              "Identify which decision reduces dependence or improves recovery, and how to verify it."
             ],
-            "contribution": "Repairability may improve recovery and longevity if technical and safety requirements are retained.",
-            "evidence": "Failure data, approved instructions, access criteria, tests and configuration.",
-            "example": "An assembly requires replacement of the entire unit when an accessible element fails.",
-            "risk": "A complete spare may have higher lead time and resource consumption.",
-            "options": "Compare current design, modular access and authorised repair at equivalent function; include safety, interfaces and maintenance.",
-            "metric": "Time to conforming release, spares required and service life restored.",
-            "next": "Request a maintainability review with the technical authority before changing design."
+            "contribution": "Eco-design integrates environmental performance across the lifecycle. It can reduce critical-material dependence, use-phase demand, failure vulnerability, repair difficulty or obsolescence while maintaining technical requirements.",
+            "evidence": "Requirements, configuration, origin and qualification, lifecycle inventory, durability and maintenance data, tests and end-of-life assumptions.",
+            "example": "Fictional example: compare a repairable metal panel, a lightweight single-source composite and modular architecture. Lower mass may reduce demand, but a single source or complex repair may introduce vulnerability.",
+            "risk": "Optimising a single environmental indicator can shift impacts or increase dependence and recovery difficulty.",
+            "options": "Materials: origins, qualified alternatives and substances. Architecture: mass, efficiency, access and modularity. Service life: durability, repair, upgrades and obsolescence. End of life: disassembly and viable recovery. Compare at equivalent function.",
+            "metric": "Mass and demand for equivalent missions, critical-source dependency, conforming repair time, service life, verified requirements and bounded lifecycle impacts.",
+            "next": "At design review, pair the environmental objective with the expected effect on dependence, availability or recovery; request evidence and validate trade-offs with the technical authority.",
+            "argument": "By integrating lifecycle, material, efficiency, durability and maintainability criteria into design, I can reduce dependencies and preserve recovery and availability options, subject to verified technical requirements."
           },
           "resource": "eco-design-lifecycle-decision-assessment",
           "ref": "air",
-          "keywords": "ecodiseño modularidad diseño repair modular"
+          "keywords": "ecodiseño modularidad diseño repair modular ciclo de vida lifecycle eficiencia durabilidad end of life"
         },
         {
           "id": "obsolescence",
@@ -160,7 +166,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La última compra puede agotarse antes de finalizar el servicio.",
             "options": "Comparar compra final, recualificación y actualización de interfaz, con demanda incierta y soporte futuro.",
             "metric": "Horizonte de cobertura frente a fin de soporte y plazo de aprobación.",
-            "next": "Revisar configuración y calendario con responsables de obsolescencia y soporte."
+            "next": "Revisar configuración y calendario con responsables de obsolescencia y soporte.",
+            "argument": "Preservar opciones de actualización puede limitar la pérdida de capacidad a largo plazo."
           },
           "en": {
             "title": "Obsolescence and interfaces",
@@ -176,7 +183,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "A last-time buy may run out before service ends.",
             "options": "Compare last-time buy, requalification and interface updates under uncertain demand and future support.",
             "metric": "Coverage horizon versus end of support and approval lead time.",
-            "next": "Review configuration and schedule with obsolescence and support owners."
+            "next": "Review configuration and schedule with obsolescence and support owners.",
+            "argument": "Preserving upgrade options can limit long-term capability loss."
           },
           "resource": "eco-design-circularity-aerospace-materials",
           "ref": "air",
@@ -205,7 +213,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una reparación fallida puede retrasar la sustitución.",
             "options": "Comparar reparar primero, sustituir y rutas paralelas con mismo objetivo de disponibilidad; incluir contingencia y coste.",
             "metric": "Tiempo esperado de liberación, cumplimiento de plazo y sensibilidad del coste.",
-            "next": "Pedir datos de éxito, capacidad y plazos al responsable de mantenimiento; comparar rutas aprobadas."
+            "next": "Pedir datos de éxito, capacidad y plazos al responsable de mantenimiento; comparar rutas aprobadas.",
+            "argument": "La reparación solo mejora resiliencia si mantiene o recupera función con un balance favorable y autorizado."
           },
           "en": {
             "title": "Repair or replace",
@@ -221,7 +230,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Failed repair may delay replacement.",
             "options": "Compare repair first, replacement and parallel routes against the same availability objective; include fallback and cost.",
             "metric": "Expected release time, deadline attainment and cost sensitivity.",
-            "next": "Ask maintenance owners for success, capacity and lead-time data; compare approved routes."
+            "next": "Ask maintenance owners for success, capacity and lead-time data; compare approved routes.",
+            "argument": "Repair improves resilience only if it maintains or restores function with a favourable, authorised balance."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "air",
@@ -243,7 +253,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La espera de documentación, piezas o liberación domina el plazo.",
             "options": "Separar diagnóstico, espera, intervención y liberación; comparar documentación, recursos y capacidad antes de añadir personal.",
             "metric": "Tiempo por etapa, antigüedad de cola y unidades conformes liberadas.",
-            "next": "Revisar el cuello de botella con taller y responsable del flujo sin saltar controles."
+            "next": "Revisar el cuello de botella con taller y responsable del flujo sin saltar controles.",
+            "argument": "Reducir esperas críticas puede mejorar disponibilidad sin sacrificar controles."
           },
           "en": {
             "title": "Maintenance bottlenecks",
@@ -259,7 +270,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Waiting for documentation, parts or release dominates lead time.",
             "options": "Separate diagnosis, waiting, work and release; compare documentation, resources and capacity before adding staff.",
             "metric": "Time by stage, queue age and conforming units released.",
-            "next": "Review the bottleneck with workshop and flow owners without bypassing controls."
+            "next": "Review the bottleneck with workshop and flow owners without bypassing controls.",
+            "argument": "Reducing critical waiting can improve availability without sacrificing controls."
           },
           "resource": "tass-readiness-resilience-simulator",
           "ref": "air",
@@ -288,7 +300,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Las cargas no esenciales pueden agotar la reserva antes de restaurar la red.",
             "options": "Separar demanda esencial, autonomía y orden de restauración; comparar respaldo y reducción autorizada de demanda.",
             "metric": "Horas de servicio crítico mantenido y energía utilizable frente a demanda.",
-            "next": "Solicitar inventario de cargas y ensayos de respaldo a Facilities."
+            "next": "Solicitar inventario de cargas y ensayos de respaldo a Facilities.",
+            "argument": "El respaldo adecuado permite mantener funciones esenciales durante restricciones de energía."
           },
           "en": {
             "title": "Energy continuity",
@@ -304,7 +317,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Nonessential loads may exhaust reserves before grid restoration.",
             "options": "Separate essential demand, autonomy and restoration order; compare backup and authorised demand reduction.",
             "metric": "Hours of critical service maintained and usable energy versus demand.",
-            "next": "Ask Facilities for load inventory and backup test records."
+            "next": "Ask Facilities for load inventory and backup test records.",
+            "argument": "Adequate backup enables essential functions during energy constraints."
           },
           "resource": "mission-energy",
           "ref": "continuity",
@@ -326,7 +340,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La función puede parar al superar límites del equipo o de las personas.",
             "options": "Comparar sombra, refrigeración, programación alternativa y redundancia considerando consumo y mantenimiento.",
             "metric": "Horas fuera de límites, tiempo de restauración y capacidad mantenida.",
-            "next": "Solicitar datos de exposición y límites a Facilities y HSE antes de adoptar medidas."
+            "next": "Solicitar datos de exposición y límites a Facilities y HSE antes de adoptar medidas.",
+            "argument": "Reducir exposición física puede preservar servicios esenciales frente a eventos extremos."
           },
           "en": {
             "title": "Facilities and climate",
@@ -342,7 +357,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Service may stop if equipment or worker limits are exceeded.",
             "options": "Compare shading, cooling, alternative scheduling and redundancy considering consumption and maintenance.",
             "metric": "Hours outside limits, restoration time and capacity maintained.",
-            "next": "Request exposure data and limits from Facilities and HSE before adopting measures."
+            "next": "Request exposure data and limits from Facilities and HSE before adopting measures.",
+            "argument": "Reducing physical exposure can preserve essential services during extremes."
           },
           "resource": "mission-energy",
           "ref": "climate",
@@ -371,7 +387,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La capacidad alternativa puede carecer de cualificación o tener cola propia.",
             "options": "Comparar reparación, capacidad interna alternativa y proveedor autorizado; considerar transporte y liberación.",
             "metric": "Capacidad conforme semanal y recuperación frente a demanda.",
-            "next": "Alinear con Producción y Calidad antes de desplazar trabajo."
+            "next": "Alinear con Producción y Calidad antes de desplazar trabajo.",
+            "argument": "Capacidad alternativa disponible puede reducir interrupciones de producción."
           },
           "en": {
             "title": "Capacity and equipment dependency",
@@ -387,7 +404,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Alternative capacity may be unqualified or have its own queue.",
             "options": "Compare repair, alternative internal capacity and authorised provider; include transport and release.",
             "metric": "Weekly conforming capacity and recovery versus demand.",
-            "next": "Align with Manufacturing and Quality before moving work."
+            "next": "Align with Manufacturing and Quality before moving work.",
+            "argument": "Available alternative capacity can reduce production disruption."
           },
           "resource": "tass-readiness-resilience-simulator",
           "ref": "continuity",
@@ -409,7 +427,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una mejora ambiental puede crear una dependencia industrial.",
             "options": "Comparar procesos a igual calidad, incluyendo consumibles, equipo, contingencia y control de cambios.",
             "metric": "Consumo por unidad conforme, dependencia única y tiempo de recuperación.",
-            "next": "Incluir continuidad y sustitución en la revisión de cambio."
+            "next": "Incluir continuidad y sustitución en la revisión de cambio.",
+            "argument": "Una mejora industrial contribuye si mantiene capacidad y reduce dependencia sin perder conformidad."
           },
           "en": {
             "title": "Process and material changes",
@@ -425,7 +444,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "An environmental improvement may create industrial dependency.",
             "options": "Compare processes at equal quality including consumables, equipment, fallback and change control.",
             "metric": "Consumption per conforming unit, single-source dependency and recovery time.",
-            "next": "Include continuity and substitution in change review."
+            "next": "Include continuity and substitution in change review.",
+            "argument": "An industrial improvement contributes if it maintains capacity and reduces dependency without losing conformity."
           },
           "resource": "eco-design-circularity-aerospace-materials",
           "ref": "risk",
@@ -454,7 +474,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La contención local puede ocultar una causa sistémica.",
             "options": "Agrupar por modo de fallo y configuración; comparar contención, causa y cambio aprobado; verificar recurrencia.",
             "metric": "Recurrencia por exposición, retrabajo y unidades conformes.",
-            "next": "Acordar criterios de eficacia con Calidad y dueño del proceso."
+            "next": "Acordar criterios de eficacia con Calidad y dueño del proceso.",
+            "argument": "Eliminar causas recurrentes puede evitar interrupciones y retrabajos; cerrar registros no basta."
           },
           "en": {
             "title": "Recurring nonconformities",
@@ -470,7 +491,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Local containment may conceal a systemic cause.",
             "options": "Group by failure mode and configuration; compare containment, cause and approved change; verify recurrence.",
             "metric": "Recurrence per exposure, rework and conforming units.",
-            "next": "Agree effectiveness criteria with Quality and the process owner."
+            "next": "Agree effectiveness criteria with Quality and the process owner.",
+            "argument": "Removing recurring causes may prevent disruption and rework; closing records alone is insufficient."
           },
           "resource": "tass-readiness-resilience-simulator",
           "ref": "risk",
@@ -492,7 +514,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Disponibilidad comercial no equivale a disponibilidad técnica utilizable.",
             "options": "Separar documentación, ensayos, aprobación y capacidad; comparar con requisito y contingencia aprobada.",
             "metric": "Tiempo hasta alternativa conforme y requisitos pendientes.",
-            "next": "Solicitar revisión de autoridad competente y conservar configuración autorizada."
+            "next": "Solicitar revisión de autoridad competente y conservar configuración autorizada.",
+            "argument": "Alternativas conformes preservan opciones de recuperación; saltarse cualificación añade riesgo."
           },
           "en": {
             "title": "Qualification and change",
@@ -508,7 +531,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Commercial availability is not usable technical availability.",
             "options": "Separate documentation, tests, approval and capacity; compare against requirements and approved fallback.",
             "metric": "Time to conforming alternative and outstanding requirements.",
-            "next": "Request competent authority review and retain authorised configuration."
+            "next": "Request competent authority review and retain authorised configuration.",
+            "argument": "Conforming alternatives preserve recovery options; bypassing qualification adds risk."
           },
           "resource": "supply-chain-compliance-decision-review",
           "ref": "air",
@@ -537,7 +561,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "El retraso se propaga si no hay holgura suficiente.",
             "options": "Comparar reordenación autorizada, capacidad alternativa y reducción de espera; revisar ruta crítica.",
             "metric": "Holgura, recuperación y cumplimiento condicionado del hito.",
-            "next": "Escalar dependencia y opciones al propietario de planificación."
+            "next": "Escalar dependencia y opciones al propietario de planificación.",
+            "argument": "Anticipar dependencias permite preservar opciones de cumplimiento, no garantiza el hito."
           },
           "en": {
             "title": "Milestones and critical dependencies",
@@ -553,7 +578,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Delay propagates if float is insufficient.",
             "options": "Compare authorised resequencing, alternative capacity and waiting reduction; review critical path.",
             "metric": "Float, recovery and conditional milestone attainment.",
-            "next": "Escalate the dependency and options to the planning owner."
+            "next": "Escalate the dependency and options to the planning owner.",
+            "argument": "Anticipating dependencies preserves delivery options, not a guaranteed milestone."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -575,7 +601,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La comparación es engañosa si no iguala servicio y horizonte.",
             "options": "Comparar referencia, respaldo y reducción de dependencia bajo misma demanda; incluir coste recurrente y fallos.",
             "metric": "Coste incremental, horas recuperadas y sensibilidad a supuestos.",
-            "next": "Preparar comparación para responsable del servicio y Finance sin garantizar retorno."
+            "next": "Preparar comparación para responsable del servicio y Finance sin garantizar retorno.",
+            "argument": "Una inversión aporta resiliencia si mejora la capacidad de mantener o recuperar una función frente al escenario."
           },
           "en": {
             "title": "Schedule and cost trade-offs",
@@ -591,7 +618,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Comparison is misleading without equivalent service and horizon.",
             "options": "Compare baseline, backup and dependency reduction at the same demand; include recurring costs and failures.",
             "metric": "Incremental cost, recovered hours and sensitivity to assumptions.",
-            "next": "Prepare comparison for service owner and Finance without guaranteeing return."
+            "next": "Prepare comparison for service owner and Finance without guaranteeing return.",
+            "argument": "An investment adds resilience if it improves ability to maintain or recover a function in the scenario."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -620,7 +648,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Seis semanas de cobertura dejan tres de exposición si la demanda no cambia.",
             "options": "Comparar reserva, demanda autorizada y suministro alternativo; excluir unidades bloqueadas o caducadas.",
             "metric": "Cobertura = stock útil / consumo semanal; contrastar con reposición y variabilidad.",
-            "next": "Pedir inventario validado y demanda prevista a Logística antes de ajustar reservas."
+            "next": "Pedir inventario validado y demanda prevista a Logística antes de ajustar reservas.",
+            "argument": "Cobertura ajustada a recuperación puede preservar continuidad; más inventario no siempre ayuda."
           },
           "en": {
             "title": "Stock and coverage",
@@ -636,7 +665,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Six weeks of coverage leaves three of exposure if demand is unchanged.",
             "options": "Compare buffer, authorised demand and alternative supply; exclude blocked or expired units.",
             "metric": "Coverage = usable stock / weekly consumption; compare with replenishment and variability.",
-            "next": "Request validated inventory and demand forecast from Logistics before changing buffers."
+            "next": "Request validated inventory and demand forecast from Logistics before changing buffers.",
+            "argument": "Coverage aligned with recovery can preserve continuity; more inventory is not always beneficial."
           },
           "resource": "material-sovereignty",
           "ref": "continuity",
@@ -658,7 +688,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "El número de contratos no refleja independencia ni compatibilidad.",
             "options": "Comparar reservas utilizables, rutas independientes y proveedores autorizados bajo igual demanda y restricciones.",
             "metric": "Días de cobertura, demanda no atendida y plazo de reposición conforme.",
-            "next": "Pedir a responsables de combustible y Calidad evidencia de capacidad y aprobación."
+            "next": "Pedir a responsables de combustible y Calidad evidencia de capacidad y aprobación.",
+            "argument": "Diversificar fuentes autorizadas y disponer de reservas adecuadas puede reducir vulnerabilidad del suministro."
           },
           "en": {
             "title": "Fuel supply",
@@ -674,7 +705,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Contract count does not reflect independence or compatibility.",
             "options": "Compare usable reserves, independent routes and authorised suppliers under equal demand and constraints.",
             "metric": "Days of coverage, unmet demand and conforming replenishment time.",
-            "next": "Ask fuel owners and Quality for capacity and approval evidence."
+            "next": "Ask fuel owners and Quality for capacity and approval evidence.",
+            "argument": "Diversifying authorised sources and maintaining adequate reserves can reduce supply vulnerability."
           },
           "resource": "fuel-sovereignty",
           "ref": "continuity",
@@ -703,7 +735,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "El coste evitado es incierto y puede omitirse el mantenimiento.",
             "options": "Comparar inversión, mantenimiento, pérdida esperada y alternativas más simples; variar frecuencia y duración.",
             "metric": "Coste total por horizonte, pérdida esperada y equilibrio condicionado.",
-            "next": "Presentar rangos y supuestos a Finance y responsable de capacidad."
+            "next": "Presentar rangos y supuestos a Finance y responsable de capacidad.",
+            "argument": "La inversión puede preservar capacidad crítica cuando el beneficio está fundamentado y el coste es aceptable."
           },
           "en": {
             "title": "Investment assessment",
@@ -719,7 +752,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Avoided cost is uncertain and maintenance may be omitted.",
             "options": "Compare investment, maintenance, expected loss and simpler alternatives; vary frequency and duration.",
             "metric": "Total cost over horizon, expected loss and conditional break-even.",
-            "next": "Present ranges and assumptions to Finance and capability owner."
+            "next": "Present ranges and assumptions to Finance and capability owner.",
+            "argument": "Investment can preserve critical capacity when benefits are supported and cost is acceptable."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -741,7 +775,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Recortar solo por importe puede concentrar riesgo crítico.",
             "options": "Comparar aplazamiento, reversibilidad, contingencias y oportunidad; separar obligaciones de mejoras opcionales.",
             "metric": "Exposición residual, plazo hasta alternativa y coste incremental.",
-            "next": "Revisar prioridades con Finance y responsables de capacidades."
+            "next": "Revisar prioridades con Finance y responsables de capacidades.",
+            "argument": "Priorizar riesgos materiales puede evitar pérdidas de capacidad, no justificar cualquier gasto."
           },
           "en": {
             "title": "Budget prioritisation",
@@ -757,7 +792,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Cutting by amount alone may concentrate critical risk.",
             "options": "Compare deferral, reversibility, fallback and opportunity; distinguish obligations from optional improvements.",
             "metric": "Residual exposure, time to alternative and incremental cost.",
-            "next": "Review priorities with Finance and capability owners."
+            "next": "Review priorities with Finance and capability owners.",
+            "argument": "Prioritising material risks can prevent capacity loss, not justify every expenditure."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -786,7 +822,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La obligación nominal puede carecer de respaldo operativo.",
             "options": "Comparar notificación, continuidad, recuperación y evidencia de capacidad; distinguir compromisos de opciones.",
             "metric": "Plazo de aviso, recuperación acordada y capacidad documentada.",
-            "next": "Solicitar revisión de Contracts/Legal antes de cambiar obligaciones."
+            "next": "Solicitar revisión de Contracts/Legal antes de cambiar obligaciones.",
+            "argument": "Obligaciones claras pueden favorecer respuesta coordinada; una cláusula no demuestra capacidad real."
           },
           "en": {
             "title": "Continuity obligations",
@@ -802,7 +839,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "A nominal obligation may lack operational backing.",
             "options": "Compare notification, continuity, recovery and capacity evidence; distinguish commitments from options.",
             "metric": "Notification time, agreed recovery and documented capacity.",
-            "next": "Request Contracts/Legal review before changing obligations."
+            "next": "Request Contracts/Legal review before changing obligations.",
+            "argument": "Clear obligations may support coordinated response; a clause does not prove real capability."
           },
           "resource": "",
           "ref": "risk",
@@ -824,7 +862,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La fecha regulatoria puede preceder a una alternativa cualificada.",
             "options": "Separar aplicabilidad jurídica y plazo técnico; confirmar usos y exenciones; comparar eliminación y sustitución autorizadas.",
             "metric": "Usos afectados, fechas verificadas y plazo hasta alternativa aprobada.",
-            "next": "Consultar texto vigente y responsables de cumplimiento e Ingeniería."
+            "next": "Consultar texto vigente y responsables de cumplimiento e Ingeniería.",
+            "argument": "Anticipar requisitos puede evitar interrupciones si existen opciones conformes y oportunas."
           },
           "en": {
             "title": "Regulatory restrictions",
@@ -840,7 +879,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "A regulatory date may precede a qualified alternative.",
             "options": "Separate legal applicability and technical lead time; confirm uses and exemptions; compare authorised elimination and substitution.",
             "metric": "Affected uses, verified dates and time to approved alternative.",
-            "next": "Consult current rules and Compliance/Engineering owners."
+            "next": "Consult current rules and Compliance/Engineering owners.",
+            "argument": "Anticipating requirements can prevent disruption if compliant options are timely."
           },
           "resource": "reach-compliance-challenge",
           "ref": "risk",
@@ -869,7 +909,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una copia de datos no garantiza restaurar la función a tiempo.",
             "options": "Identificar dependencias y objetivos aprobados; comparar restauración y alternativa autorizada sin evadir controles.",
             "metric": "Tiempo de recuperación observado, pérdida admisible y tareas restablecidas.",
-            "next": "Revisar pruebas con IT y Security, sin ensayar sistemas sin autorización."
+            "next": "Revisar pruebas con IT y Security, sin ensayar sistemas sin autorización.",
+            "argument": "Recuperación validada de servicios críticos puede preservar continuidad; no sustituye controles de ciberseguridad."
           },
           "en": {
             "title": "Digital service availability",
@@ -885,7 +926,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "A data copy does not guarantee timely service recovery.",
             "options": "Identify dependencies and approved objectives; compare restoration and authorised fallback without bypassing controls.",
             "metric": "Observed recovery time, acceptable loss and restored tasks.",
-            "next": "Review tests with IT and Security; do not test systems without authorisation."
+            "next": "Review tests with IT and Security; do not test systems without authorisation.",
+            "argument": "Validated recovery of critical services can preserve continuity; it does not replace cybersecurity controls."
           },
           "resource": "",
           "ref": "continuity",
@@ -907,7 +949,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una versión desactualizada puede inducir prioridades equivocadas.",
             "options": "Comparar definición, periodo, origen y transformaciones; reconciliar discrepancias antes de decidir.",
             "metric": "Diferencia entre fuentes, antigüedad y registros trazables.",
-            "next": "Consultar al dueño del dato y no emitir conclusiones sin respaldo."
+            "next": "Consultar al dueño del dato y no emitir conclusiones sin respaldo.",
+            "argument": "Datos trazables y disponibles pueden mejorar decisiones bajo incertidumbre; no garantizan su acierto."
           },
           "en": {
             "title": "Data quality and availability",
@@ -923,7 +966,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "An outdated version may lead to wrong priorities.",
             "options": "Compare definition, period, origin and transformations; reconcile discrepancies before deciding.",
             "metric": "Source differences, age and traceable records.",
-            "next": "Consult the data owner and withhold unsupported conclusions."
+            "next": "Consult the data owner and withhold unsupported conclusions.",
+            "argument": "Traceable, available data may improve decisions under uncertainty; they do not guarantee correctness."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -952,7 +996,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Su ausencia puede interrumpir el trabajo aunque haya personal disponible.",
             "options": "Comparar formación cruzada, cobertura de turnos y transferencia supervisada según autorizaciones.",
             "metric": "Personas autorizadas por turno y tiempo hasta cobertura válida.",
-            "next": "Acordar cobertura con People y responsable funcional."
+            "next": "Acordar cobertura con People y responsable funcional.",
+            "argument": "Cobertura de competencias puede mantener procesos durante ausencias o cambios."
           },
           "en": {
             "title": "Critical skills and backup",
@@ -968,7 +1013,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Absence may interrupt work even when staff are available.",
             "options": "Compare cross-training, shift coverage and supervised transfer under authorisation rules.",
             "metric": "Authorised people per shift and time to valid coverage.",
-            "next": "Agree coverage with People and the functional owner."
+            "next": "Agree coverage with People and the functional owner.",
+            "argument": "Skill coverage can sustain processes during absences or changes."
           },
           "resource": "",
           "ref": "continuity",
@@ -990,7 +1036,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "El nuevo equipo puede repetir errores o no localizar información.",
             "options": "Inventariar fuentes vigentes y decisiones; comparar documentación, acompañamiento y verificación mediante tarea.",
             "metric": "Tiempo de localización y tareas con traspaso verificado.",
-            "next": "Organizar traspaso con responsable del proceso sin duplicar repositorios."
+            "next": "Organizar traspaso con responsable del proceso sin duplicar repositorios.",
+            "argument": "La transferencia reduce dependencia de conocimiento tácito cuando el sustituto puede ejecutar la función."
           },
           "en": {
             "title": "Knowledge transfer",
@@ -1006,7 +1053,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "The new team may repeat errors or fail to locate information.",
             "options": "Inventory current sources and decisions; compare documentation, mentoring and task-based verification.",
             "metric": "Retrieval time and tasks with verified handover.",
-            "next": "Organise handover with process owner without duplicating repositories."
+            "next": "Organise handover with process owner without duplicating repositories.",
+            "argument": "Transfer reduces reliance on tacit knowledge when a backup can perform the function."
           },
           "resource": "",
           "ref": "continuity",
@@ -1035,7 +1083,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Mantener producción no justifica superar límites seguros.",
             "options": "Comparar parada segura, reprogramación y alternativa autorizada; priorizar protección de personas.",
             "metric": "Actividad en condiciones seguras y desviaciones de límites.",
-            "next": "Seguir instrucciones vigentes y escalar a HSE antes de reanudar."
+            "next": "Seguir instrucciones vigentes y escalar a HSE antes de reanudar.",
+            "argument": "Una respuesta segura preserva capacidad sin trasladar el riesgo a las personas."
           },
           "en": {
             "title": "Safe continuity of operations",
@@ -1051,7 +1100,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Maintaining production does not justify exceeding safe limits.",
             "options": "Compare safe stop, rescheduling and authorised alternatives; prioritise people.",
             "metric": "Activity within safe conditions and limit deviations.",
-            "next": "Follow current instructions and escalate to HSE before restarting."
+            "next": "Follow current instructions and escalate to HSE before restarting.",
+            "argument": "A safe response preserves capability without transferring risk to people."
           },
           "resource": "",
           "ref": "continuity",
@@ -1073,7 +1123,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una interfaz de comunicación ambigua retrasa la respuesta.",
             "options": "Revisar responsabilidades y canales aprobados; contrastar resultados del ejercicio con objetivos.",
             "metric": "Tiempo de aviso confirmado, tareas coordinadas y acciones cerradas.",
-            "next": "Solicitar revisión de lecciones a responsables de emergencia."
+            "next": "Solicitar revisión de lecciones a responsables de emergencia.",
+            "argument": "Preparación y recuperación ensayadas pueden limitar interrupciones; se mantienen los protocolos oficiales."
           },
           "en": {
             "title": "Emergency preparedness",
@@ -1089,7 +1140,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "An unclear communication interface delays response.",
             "options": "Review approved responsibilities and channels; compare exercise results with objectives.",
             "metric": "Time to confirmed notification, coordinated tasks and closed actions.",
-            "next": "Request emergency owners to review exercise lessons."
+            "next": "Request emergency owners to review exercise lessons.",
+            "argument": "Practised preparedness and recovery may limit disruption; official protocols remain in force."
           },
           "resource": "",
           "ref": "continuity",
@@ -1118,7 +1170,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La escasez puede interrumpir el servicio además del impacto ambiental.",
             "options": "Mapear demanda y dependencia; comparar reducción, reutilización autorizada y contingencia respetando permisos.",
             "metric": "Consumo por unidad conforme, cobertura y servicio mantenido bajo escenario.",
-            "next": "Revisar opciones con Medio Ambiente y propietario del proceso."
+            "next": "Revisar opciones con Medio Ambiente y propietario del proceso.",
+            "argument": "Reducir una dependencia ambiental puede proteger continuidad; un beneficio ambiental aislado no prueba resiliencia."
           },
           "en": {
             "title": "Environmental and resource dependencies",
@@ -1134,7 +1187,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Scarcity may interrupt service in addition to environmental impacts.",
             "options": "Map demand and dependency; compare reduction, authorised reuse and fallback within permits.",
             "metric": "Consumption per conforming unit, coverage and service maintained under scenario.",
-            "next": "Review options with Environment and process owner."
+            "next": "Review options with Environment and process owner.",
+            "argument": "Reducing an environmental dependency can protect continuity; an isolated environmental benefit does not prove resilience."
           },
           "resource": "sustainability-control-room",
           "ref": "climate",
@@ -1156,7 +1210,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Menos material virgen no implica automáticamente menor exposición.",
             "options": "Identificar mecanismo: menor demanda crítica, alternativa independiente o recuperación más rápida; comparar referencia equivalente.",
             "metric": "Indicador de dependencia o recuperación, incertidumbre y nivel de evidencia.",
-            "next": "Comunicar como hipótesis hasta contar con evidencia y revisión autorizada."
+            "next": "Comunicar como hipótesis hasta contar con evidencia y revisión autorizada.",
+            "argument": "Una narrativa basada en evidencia apoya decisiones; comunicar no reduce por sí solo vulnerabilidades."
           },
           "en": {
             "title": "Narrative and evidence",
@@ -1172,7 +1227,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Less virgin material does not automatically reduce disruption exposure.",
             "options": "Identify mechanism: lower critical demand, independent alternative or faster recovery; compare equivalent baseline.",
             "metric": "Dependency or recovery indicator, uncertainty and evidence level.",
-            "next": "Communicate as hypothesis until evidence and authorised review exist."
+            "next": "Communicate as hypothesis until evidence and authorised review exist.",
+            "argument": "An evidence-based narrative supports decisions; communication alone does not reduce vulnerabilities."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -1201,7 +1257,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La causa puede ser la interfaz y no el esfuerzo de revisión.",
             "options": "Separar trabajo y espera por etapa; comparar simplificación, capacidad y reducción de retrabajo sin suprimir controles.",
             "metric": "Ciclo, espera, devolución y recuperación tras ausencia.",
-            "next": "Proponer una prueba controlada al dueño del proceso."
+            "next": "Proponer una prueba controlada al dueño del proceso.",
+            "argument": "Reducir puntos únicos de fallo puede mejorar recuperación si se valida la mejora."
           },
           "en": {
             "title": "Dependencies and bottlenecks",
@@ -1217,7 +1274,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "The interface rather than review effort may be the cause.",
             "options": "Separate work and waiting by stage; compare simplification, capacity and rework reduction without dropping controls.",
             "metric": "Cycle time, waiting, returns and recovery after absence.",
-            "next": "Propose a controlled test to the process owner."
+            "next": "Propose a controlled test to the process owner.",
+            "argument": "Reducing single points of failure can improve recovery if the improvement is validated."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "continuity",
@@ -1239,7 +1297,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Retrabajo y devoluciones generan dependencia de personas concretas.",
             "options": "Definir criterios de entrada, responsable y escalación; comparar traspaso normalizado con actual.",
             "metric": "Aceptación a la primera, tiempo de aclaración y retrasos.",
-            "next": "Acordar criterio de aceptación con ambos equipos."
+            "next": "Acordar criterio de aceptación con ambos equipos.",
+            "argument": "Interfaces claras y respaldo pueden prevenir interrupciones por dependencia organizativa."
           },
           "en": {
             "title": "Cross-functional coordination",
@@ -1255,7 +1314,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Rework and returns create dependence on particular people.",
             "options": "Define entry criteria, owner and escalation; compare standardised handover with current practice.",
             "metric": "First-pass acceptance, clarification time and delays.",
-            "next": "Agree acceptance criteria with both teams."
+            "next": "Agree acceptance criteria with both teams.",
+            "argument": "Clear interfaces and backup can prevent disruption from organisational dependency."
           },
           "resource": "",
           "ref": "continuity",
@@ -1284,7 +1344,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Prometer sin datos de recuperación genera compromiso no respaldado.",
             "options": "Comparar capacidad actual, alternativas y límites; separar objetivo, resultado observado y compromiso contractual.",
             "metric": "Disponibilidad observada, recuperación e incertidumbre.",
-            "next": "Preparar explicación condicionada y obtener revisión autorizada."
+            "next": "Preparar explicación condicionada y obtener revisión autorizada.",
+            "argument": "Una propuesta fundamentada puede clarificar opciones de continuidad, sin prometer resultados no demostrados."
           },
           "en": {
             "title": "Customer commitments",
@@ -1300,7 +1361,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Promising without recovery data creates unsupported commitments.",
             "options": "Compare current capability, options and limits; distinguish target, observation and contractual commitment.",
             "metric": "Observed availability, recovery and uncertainty.",
-            "next": "Prepare a conditional explanation and obtain authorised review."
+            "next": "Prepare a conditional explanation and obtain authorised review.",
+            "argument": "A supported proposition may clarify continuity options without promising unproven outcomes."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -1322,7 +1384,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Atender solo por orden de llegada puede prolongar pérdida crítica.",
             "options": "Comparar criticidad, dependencias, capacidad de respuesta y opciones dentro de acuerdos vigentes.",
             "metric": "Restauración conforme, servicio afectado y escalaciones justificadas.",
-            "next": "Alinear prioridades con Customer Support y propietario del servicio."
+            "next": "Alinear prioridades con Customer Support y propietario del servicio.",
+            "argument": "Una respuesta coordinada puede limitar pérdida de servicio si los recursos están disponibles."
           },
           "en": {
             "title": "Service continuity",
@@ -1338,7 +1401,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Arrival order alone may prolong critical loss.",
             "options": "Compare criticality, dependencies, response capacity and options within current agreements.",
             "metric": "Conforming restoration, affected service and justified escalations.",
-            "next": "Align priorities with Customer Support and service owner."
+            "next": "Align priorities with Customer Support and service owner.",
+            "argument": "Coordinated response can limit service loss if resources are available."
           },
           "resource": "tass-readiness-resilience-simulator",
           "ref": "continuity",
@@ -1367,7 +1431,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una puntuación agregada puede ocultar una dependencia crítica.",
             "options": "Relacionar función, amenaza, exposición, controles y recuperación; comparar escenarios coherentes.",
             "metric": "Consecuencia sobre servicio, recuperación y controles comprobados.",
-            "next": "Revisar riesgo residual con propietario; una escala no constituye aprobación."
+            "next": "Revisar riesgo residual con propietario; una escala no constituye aprobación.",
+            "argument": "Priorizar dependencias críticas permite orientar recursos hacia capacidades que requieren protección."
           },
           "en": {
             "title": "Vulnerability mapping",
@@ -1383,7 +1448,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "An aggregate score may conceal a critical dependency.",
             "options": "Link function, threat, exposure, controls and recovery; compare consistent scenarios.",
             "metric": "Service consequence, recovery and verified controls.",
-            "next": "Review residual risk with owner; a scale is not approval."
+            "next": "Review residual risk with owner; a scale is not approval.",
+            "argument": "Prioritising critical dependencies directs resources toward capabilities needing protection."
           },
           "resource": "airbus-strategic-resilience-intelligence",
           "ref": "risk",
@@ -1405,7 +1471,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "El documento no demuestra recuperación real.",
             "options": "Definir función, objetivo y criterios; acordar un ejercicio seguro y autorizado y contrastar resultados.",
             "metric": "Recuperación observada, tareas restauradas y acciones pendientes.",
-            "next": "Solicitar al dueño del plan revisar y repetir los puntos fallidos."
+            "next": "Solicitar al dueño del plan revisar y repetir los puntos fallidos.",
+            "argument": "Una contingencia probada puede reducir incertidumbre sobre la recuperación; un plan documental no basta."
           },
           "en": {
             "title": "Continuity exercises",
@@ -1421,7 +1488,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "The document does not establish actual recovery.",
             "options": "Define function, objective and criteria; agree a safe authorised exercise and compare results.",
             "metric": "Observed recovery, restored tasks and outstanding actions.",
-            "next": "Ask plan owner to review and retest failed points."
+            "next": "Ask plan owner to review and retest failed points.",
+            "argument": "A tested contingency may reduce recovery uncertainty; a document alone is insufficient."
           },
           "resource": "",
           "ref": "continuity",
@@ -1450,7 +1518,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Una analogía natural no acredita rendimiento ni conformidad.",
             "options": "Traducir función biológica a hipótesis de ingeniería; comparar referencia y definir ensayos de rendimiento y durabilidad.",
             "metric": "Prestación medida, durabilidad y recursos frente a referencia.",
-            "next": "Proponer prueba conceptual a Innovación e Ingeniería, no sustitución aprobada."
+            "next": "Proponer prueba conceptual a Innovación e Ingeniería, no sustitución aprobada.",
+            "argument": "Una alternativa tecnológica puede preservar opciones si resulta viable, disponible y validada."
           },
           "en": {
             "title": "Alternative technology assessment",
@@ -1466,7 +1535,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "A natural analogy does not establish performance or conformity.",
             "options": "Translate biological function into an engineering hypothesis; compare baseline and define performance and durability tests.",
             "metric": "Measured performance, durability and resources versus baseline.",
-            "next": "Propose a conceptual test to Innovation and Engineering, not approved substitution."
+            "next": "Propose a conceptual test to Innovation and Engineering, not approved substitution.",
+            "argument": "An alternative technology can preserve options if viable, available and validated."
           },
           "resource": "bio-inspired-innovation-lab",
           "ref": "risk",
@@ -1488,7 +1558,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "La exposición futura puede superar condiciones evaluadas; una proyección no es requisito aprobado.",
             "options": "Comparar exposición prevista con límites de uso y ensayo; identificar función vulnerable y opciones sin modificar requisitos unilateralmente.",
             "metric": "Margen frente a límite verificado, brechas de ensayo y eficacia bajo escenario.",
-            "next": "Solicitar revisión de requisitos y evidencia a autoridad de diseño o soporte."
+            "next": "Solicitar revisión de requisitos y evidencia a autoridad de diseño o soporte.",
+            "argument": "Adaptar requisitos puede preservar capacidad futura cuando se demuestra la adecuación técnica."
           },
           "en": {
             "title": "Product adaptation",
@@ -1504,7 +1575,8 @@ window.SN_RESILIENCE_KNOWLEDGE = {
             "risk": "Future exposure may exceed assessed conditions; a projection is not an approved requirement.",
             "options": "Compare projected exposure with operating and test limits; identify vulnerable function and options without unilaterally changing requirements.",
             "metric": "Margin versus verified limit, test gaps and effectiveness under scenario.",
-            "next": "Request requirements and evidence review from design or support authority."
+            "next": "Request requirements and evidence review from design or support authority.",
+            "argument": "Adapting requirements can preserve future capability when technical suitability is demonstrated."
           },
           "resource": "product-climate-resilience",
           "ref": "climate",

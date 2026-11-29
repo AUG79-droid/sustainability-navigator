@@ -1,0 +1,40 @@
+(function(root,factory){const api=factory();if(typeof module==="object"&&module.exports)module.exports=api;else root.SNProfessionalGuide=api;})(typeof globalThis!=="undefined"?globalThis:this,function(){
+"use strict";
+const units={"supplier":{"responsible-supply-chain-compliance-foundations":["Módulos 1–3: ver la cadena más allá del Tier 1, construir evidencia y priorizar riesgos.","Modules 1–3: see beyond Tier 1, build evidence and prioritise risk."],"supply-chain-compliance-decision-review":["Evaluación de decisiones de cadena de suministro (práctica opcional).","Supply-chain decision review (optional practice)."]},"design":{"eco-design-circularity-aerospace-materials":["Módulos 1–6; empieza por 1: ciclo de vida, 3: requisitos, 4: materiales y 5: mantenimiento y desmontaje.","Modules 1–6; start with 1: lifecycle, 3: requirements, 4: materials and 5: maintenance and disassembly."],"eco-design-lifecycle-decision-assessment":["Evaluación de decisiones de ciclo de vida (práctica opcional).","Lifecycle decision assessment (optional practice)."]},"materials":{"eco-design-circularity-aerospace-materials":["Módulo 4: Decisiones sobre materiales aeronáuticos.","Module 4: Aerospace material decisions."]},"obsolescence":{"eco-design-circularity-aerospace-materials":["Módulo 5: Diseño para mantenimiento, reparación, actualización y desmontaje.","Module 5: Design for maintenance, repair, upgrade and disassembly."]}};
+const priority={supplier:["responsible-supply-chain-compliance-foundations","supply-chain-compliance-decision-review","material-sovereignty"],design:["eco-design-circularity-aerospace-materials","eco-design-lifecycle-decision-assessment","material-sovereignty"],materials:["material-sovereignty","eco-design-circularity-aerospace-materials"],repair:["tass-readiness-resilience-simulator","airbus-strategic-resilience-intelligence"],fuel:["fuel-sovereignty"],process:[],nc:[],investment:[],riskmap:[],stock:["material-sovereignty"],data:[]};
+const terms={supplier:["proveedores","suppliers"],materials:["materiales críticos","critical materials"],design:["ecodiseño","eco-design"],climatedesign:["adaptación climática","climate adaptation"]};
+const extra={supplier:[["EcoVadis · Metodología","https://support.ecovadis.com/hc/es-es/articles/115002531507--Cu%C3%A1l-es-la-metodolog%C3%ADa-EcoVadis","EcoVadis · Methodology","https://support.ecovadis.com/hc/en-us/articles/115002531507-What-is-the-EcoVadis-methodology"],["OCDE · Diligencia debida","https://www.oecd.org/en/topics/due-diligence-for-responsible-business-conduct.html","OECD · Due diligence","https://www.oecd.org/en/topics/due-diligence-for-responsible-business-conduct.html"]],design:[["Comisión Europea · Economía circular","https://environment.ec.europa.eu/strategy/circular-economy_en","European Commission · Circular economy","https://environment.ec.europa.eu/strategy/circular-economy_en"]]};
+function getCard(data,wb,catalogue,role,activity,lang,base){
+ const i=data.groups.find(g=>g.id===role)?.items.find(i=>i.id===activity);if(!i)return null;
+ const l=lang==="en"?1:0,a=i[lang];let resources=wb.recommendations(i,catalogue,lang,base);
+ if(Object.hasOwn(priority,i.id))resources=priority[i.id].flatMap(id=>resources.filter(x=>x.resource===id));
+ resources=resources.map(x=>({...x,unit:units[i.id]?.[x.resource]?.[l]||null}));
+ const r=data.refs[i.ref],sources=[...(extra[i.id]||[]).map(v=>({title:v[l*2],url:v[l*2+1]})),{title:r.title,url:r.url}];
+ return {...a,resources,sources,query:terms[i.id]?.[l]||a.title};
+}
+function render(root,opts){
+ if(!root)return;const {data,wb,catalogue,lang,base}=opts,t=(a,b)=>lang==="es"?a:b,role=root.querySelector("#rg-area"),activity=root.querySelector("#rg-task"),out=root.querySelector("#rg-output"),oldRole=role.value,oldTask=activity.value;
+ const el=(tag,value,cls)=>{const n=document.createElement(tag);if(value)n.textContent=value;if(cls)n.className=cls;return n;};
+ const opt=(value,label)=>{const n=el("option",label);n.value=value;return n;};
+ const link=(title,url)=>{const n=el("a",title);n.href=url;n.target="_blank";n.rel="noopener noreferrer";return n;};
+ root.querySelector("#rg-area-label").textContent=t("1. ¿En qué área trabajas?","1. Which area do you work in?");
+ root.querySelector("#rg-task-label").textContent=t("2. ¿Qué necesitas hacer?","2. What do you need to do?");
+ role.replaceChildren(opt("",t("Selecciona tu área","Select your area")),...data.groups.map(g=>opt(g.id,g[lang])));if(data.groups.some(g=>g.id===oldRole))role.value=oldRole;
+ function paint(){
+ const card=getCard(data,wb,catalogue,role.value,activity.value,lang,base);out.replaceChildren();out.hidden=!card;if(!card)return;
+ const top=el("div",null,"rg-argument");top.append(el("h3",t("Tu argumento de resiliencia","Your resilience argument")),el("p",card.argument));
+ const copy=el("button",t("Copiar argumento","Copy argument"),"text-button");copy.type="button";copy.onclick=async()=>{try{await navigator.clipboard.writeText(card.argument);copy.textContent=t("Copiado","Copied");}catch{const field=el("textarea");field.value=card.argument;field.setAttribute("aria-label",t("Argumento para copiar","Argument to copy"));top.append(field);field.select();}};top.append(copy);out.append(top);
+ const grid=el("div",null,"rg-grid");function section(title,body){const s=el("section",null,"rg-card");s.append(el("h3",title));if(Array.isArray(body)){const l=el("ol");for(const x of body)l.append(el("li",x));s.append(l);}else s.append(el("p",body));grid.append(s);return s;}
+ section(t("Qué hacer en tu trabajo","What to do in your work"),[...card.checks,card.next]);section(t("Qué evidencias utilizar","What evidence to use"),card.evidence);
+ const rs=section(t("Material que necesitas","Material you need"),t("Consulta solo lo que te ayude. No hay formación obligatoria.","Consult only what helps. No training is mandatory."));
+ if(!card.resources.length)rs.append(el("p",t("No hay un recurso específico identificado para esta tarea.","No specific resource has been identified for this task.")));
+ for(const item of card.resources){const p=el("div",null,"rg-resource");p.append(link(item.title,item.url),el("p",item.description));if(item.unit)p.append(el("p",item.unit,"rg-unit"));rs.append(p);}
+ const ref=section(t("Fuentes y conocimiento del Navigator","Sources and Navigator knowledge"),t("Referencias públicas; verifica su aplicabilidad y usa los procedimientos corporativos autorizados.","Public references; check applicability and use authorised corporate procedures."));
+ for(const s of card.sources){const p=el("div");p.append(link(s.title,s.url));ref.append(p);}
+ const search=new URL(base);search.searchParams.set("lang",lang);search.searchParams.set("q",card.query);search.hash="catalog-title";ref.append(link(t("Consultar fichas y fuentes del Navigator","View Navigator knowledge and sources"),search.href));out.append(grid);
+ const detail=el("details",null,"rg-card");detail.append(el("summary",t("Ver ejemplo y criterios de comparación (opcional)","See example and comparison criteria (optional)")));for(const [a,z] of [[t("Ejemplo ficticio","Fictional example"),card.example],[t("Riesgo","Risk"),card.risk],[t("Alternativas","Options"),card.options],[t("Indicadores","Metrics"),card.metric]])detail.append(el("h4",a),el("p",z));out.append(detail,el("p",t("Orientación preparada, no una evaluación del caso real. Adapta el argumento a tus evidencias; no constituye aprobación técnica.","Curated guidance, not an assessment of your actual case. Adapt the argument to your evidence; this is not technical approval."),"rg-note"));
+ }
+ function tasks(keep){const g=data.groups.find(g=>g.id===role.value);activity.replaceChildren(opt("",t("Selecciona una actividad","Select an activity")),...(g?.items||[]).map(i=>opt(i.id,i[lang].title)));activity.disabled=!g;if(keep&&g?.items.some(i=>i.id===oldTask))activity.value=oldTask;paint();}
+ role.onchange=()=>tasks(false);activity.onchange=paint;tasks(true);
+}
+return {getCard,render};});

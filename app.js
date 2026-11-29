@@ -11,7 +11,7 @@
 
   const ui = {
     es: {
-      contributionEyebrow: "Aprendizaje aplicado", contributionIntro: "Resuelve una consulta profesional o explora cómo contribuye tu trabajo a la resiliencia. Obtén criterios prácticos y fichas reutilizables.", contributionOpen: "Consultar y explorar resiliencia →", climateOpen: "Explorar adaptación climática →",
+      contributionEyebrow: "Guía rápida por actividad profesional", contributionIntro: "Elige tu área y tu tarea. Obtén un argumento de resiliencia, acciones concretas y material relevante, sin cursos ni evaluaciones obligatorios.", contributionOpen: "Explorar fichas y retos de My Contribution →", climateOpen: "Explorar adaptación climática →",
       prototype: "Hub de aprendizaje", eyebrow: "Explorar · Aprender · Practicar · Evaluar",
       heroLead: "Busca conocimiento o elige una experiencia de aprendizaje para avanzar en sostenibilidad aeronáutica.",
       searchLabel: "Buscar en el Navigator", searchButton: "Buscar", tryLabel: "Prueba:",
@@ -49,7 +49,7 @@
       knowledgeIntro: "Busca conceptos, preguntas frecuentes y referencias conectadas con los mismos seis pilares del catálogo de aprendizaje."
     },
     en: {
-      contributionEyebrow: "Applied learning", contributionIntro: "Solve a work question or explore how your work contributes to resilience. Get practical criteria and reusable cards.", contributionOpen: "Search and explore resilience →", climateOpen: "Explore climate adaptation →",
+      contributionEyebrow: "Quick guide by professional activity", contributionIntro: "Choose your area and task. Get a resilience argument, concrete actions and relevant material, without mandatory courses or assessments.", contributionOpen: "Explore My Contribution cards and challenges →", climateOpen: "Explore climate adaptation →",
       prototype: "Learning Hub", eyebrow: "Explore · Learn · Practice · Assess",
       heroLead: "Search knowledge or choose a learning experience to advance your understanding of sustainability in aviation.",
       searchLabel: "Search the Navigator", searchButton: "Search", tryLabel: "Try:",
@@ -146,7 +146,7 @@
 
   function translateStaticUi() {
     document.documentElement.lang = state.lang;
-    const contributionLink = document.getElementById("contribution-link"); if (contributionLink) contributionLink.href = "my-contribution/?lang=" + state.lang;
+    const contributionLink = document.getElementById("contribution-link"); if (contributionLink) contributionLink.href = "my-contribution/?mode=explore&lang=" + state.lang;
     const climateLink = document.getElementById("climate-link"); if(climateLink) climateLink.href = "product-climate-resilience/?hubLang=" + state.lang;
     const pilotTitle = document.getElementById("pilot-banner-title"), pilotDescription = document.getElementById("pilot-banner-description"), pilotReport = document.getElementById("pilot-report-link");
     if (pilotTitle && pilotDescription && pilotReport) {
@@ -490,6 +490,7 @@
 
   function render(options = {}) {
     translateStaticUi();
+    if(window.SNProfessionalGuide) window.SNProfessionalGuide.render(document.getElementById("professional-guide"),{data:window.SN_RESILIENCE_KNOWLEDGE,wb:window.SN_WORKBENCH,catalogue:window.SN_CATALOGUE.resources,lang:state.lang,base:new URL("./",location.href)});
     syncInputs();
     updateMetrics();
     buildPillars();

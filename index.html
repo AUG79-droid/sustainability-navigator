@@ -6,7 +6,7 @@
   <meta name="description" content="Buscador bilingüe de conceptos y preguntas frecuentes sobre sostenibilidad aeronáutica.">
   <meta name="theme-color" content="#071b33">
   <title>Sustainability Navigator · Sustainable Aviation Learning Lab</title>
-  <link rel="stylesheet" href="styles.css?v=native-evidence-v2">
+  <link rel="stylesheet" href="styles.css?v=professional-guide-1">
   <link rel="stylesheet" href="mission-passport.css?v=passport-20261117-3">
 </head>
 <body>
@@ -74,6 +74,13 @@
       </aside>
     </section>
 
+    <section id="professional-guide" class="learning-paths-section" aria-labelledby="contribution-title">
+      <div class="learning-paths-heading"><div><p class="eyebrow" data-i18n="contributionEyebrow">Aprendizaje aplicado</p><h2 id="contribution-title">My Contribution to Resilience</h2></div><p data-i18n="contributionIntro">Resuelve una consulta profesional o explora cómo contribuye tu trabajo a la resiliencia. Obtén criterios prácticos y fichas reutilizables.</p></div>
+      <div class="rg-controls"><label><span id="rg-area-label"></span><select id="rg-area"></select></label><label><span id="rg-task-label"></span><select id="rg-task" disabled></select></label></div><article id="rg-output" aria-live="polite" hidden></article>
+      <a id="contribution-link" class="text-button" href="my-contribution/?lang=es&mode=explore" data-i18n="contributionOpen">Consultar y explorar resiliencia →</a>
+      <a id="climate-link" class="text-button" href="product-climate-resilience/?hubLang=es" data-i18n="climateOpen">Explorar adaptación climática →</a>
+    </section>
+
     <section id="learning" class="learning-intentions-section" aria-labelledby="learning-intentions-title">
       <div class="learning-intentions-heading">
         <div>
@@ -85,11 +92,7 @@
       <div id="learning-intentions" class="learning-intentions-grid"></div>
     </section>
 
-    <section class="learning-paths-section" aria-labelledby="contribution-title">
-      <div class="learning-paths-heading"><div><p class="eyebrow" data-i18n="contributionEyebrow">Aprendizaje aplicado</p><h2 id="contribution-title">My Contribution to Resilience</h2></div><p data-i18n="contributionIntro">Resuelve una consulta profesional o explora cómo contribuye tu trabajo a la resiliencia. Obtén criterios prácticos y fichas reutilizables.</p></div>
-      <a id="contribution-link" class="text-button" href="my-contribution/?lang=es" data-i18n="contributionOpen">Consultar y explorar resiliencia →</a>
-      <a id="climate-link" class="text-button" href="product-climate-resilience/?hubLang=es" data-i18n="climateOpen">Explorar adaptación climática →</a>
-    </section>
+
 
     <section id="learning-paths" class="learning-paths-section" aria-labelledby="learning-paths-title">
       <div class="learning-paths-heading">
@@ -222,6 +225,9 @@
   <script src="completion-ui.js"></script>
   <script src="progress-ui.js"></script>
   <script src="mission-passport.js?v=passport-20261117-3"></script>
-  <script src="app.js?v=resilience-v3-fix-20261128"></script>
+  <script src="my-contribution/knowledge.js?v=6"></script>
+<script src="my-contribution/workbench.js?v=5.1"></script>
+<script src="professional-guide.js?v=1"></script>
+<script src="app.js?v=professional-guide-1"></script>
 </body>
 </html>
