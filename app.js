@@ -492,7 +492,7 @@
     translateStaticUi();
     const guideStatus=document.getElementById("rg-status");
     try {
-      if (!window.SNProfessionalGuide || !window.SNProfessionalActivities || !window.SN_RESILIENCE_KNOWLEDGE || !window.SN_WORKBENCH) throw new Error("Professional guide assets unavailable");
+      if (!window.SNProfessionalGuide || !window.SNProfessionalActivities || !window.SNProfessionalPractice || !window.SN_RESILIENCE_KNOWLEDGE || !window.SN_WORKBENCH) throw new Error("Professional guide assets unavailable");
       window.SNProfessionalGuide.render(document.getElementById("professional-guide"),{data:window.SN_RESILIENCE_KNOWLEDGE,wb:window.SN_WORKBENCH,catalogue:window.SN_CATALOGUE.resources,sourceMap:data.sources,lang:state.lang,base:new URL("./",location.href)});
       guideStatus.hidden=true;
     } catch(error) {

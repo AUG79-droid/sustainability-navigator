@@ -1,19 +1,21 @@
-(function(root,factory){const api=factory(typeof module==="object"&&module.exports?require("./professional-activities.js"):root.SNProfessionalActivities);if(typeof module==="object"&&module.exports)module.exports=api;else root.SNProfessionalGuide=api;})(typeof globalThis!=="undefined"?globalThis:this,function(activities){
+(function(root,factory){const api=factory(typeof module==="object"&&module.exports?require("./professional-activities.js"):root.SNProfessionalActivities,typeof module==="object"&&module.exports?require("./professional-practice.js"):root.SNProfessionalPractice);if(typeof module==="object"&&module.exports)module.exports=api;else root.SNProfessionalGuide=api;})(typeof globalThis!=="undefined"?globalThis:this,function(activities,practice){
 "use strict";
-const units={"supplier":{"responsible-supply-chain-compliance-foundations":["Módulos 1–3: ver la cadena más allá del Tier 1, construir evidencia y priorizar riesgos.","Modules 1–3: see beyond Tier 1, build evidence and prioritise risk."],"supply-chain-compliance-decision-review":["Evaluación de decisiones de cadena de suministro (práctica opcional).","Supply-chain decision review (optional practice)."]},"design":{"eco-design-circularity-aerospace-materials":["Módulos 1–6; empieza por 1: ciclo de vida, 3: requisitos, 4: materiales y 5: mantenimiento y desmontaje.","Modules 1–6; start with 1: lifecycle, 3: requirements, 4: materials and 5: maintenance and disassembly."],"eco-design-lifecycle-decision-assessment":["Evaluación de decisiones de ciclo de vida (práctica opcional).","Lifecycle decision assessment (optional practice)."]},"materials":{"eco-design-circularity-aerospace-materials":["Módulo 4: Decisiones sobre materiales aeronáuticos.","Module 4: Aerospace material decisions."]},"obsolescence":{"eco-design-circularity-aerospace-materials":["Módulo 5: Diseño para mantenimiento, reparación, actualización y desmontaje.","Module 5: Design for maintenance, repair, upgrade and disassembly."]}};
-const priority={supplier:["responsible-supply-chain-compliance-foundations","supply-chain-compliance-decision-review","material-sovereignty"],design:["eco-design-circularity-aerospace-materials","eco-design-lifecycle-decision-assessment","material-sovereignty"],materials:["material-sovereignty","eco-design-circularity-aerospace-materials"],repair:["tass-readiness-resilience-simulator","airbus-strategic-resilience-intelligence"],fuel:["fuel-sovereignty"],process:[],nc:[],investment:[],riskmap:[],stock:["material-sovereignty"],data:[]};
 const terms={supplier:["proveedores","suppliers"],materials:["materiales críticos","critical materials"],design:["ecodiseño","eco-design"],climatedesign:["adaptación climática","climate adaptation"]};
 const extra={supplier:[["EcoVadis · Metodología","https://support.ecovadis.com/hc/es-es/articles/115002531507--Cu%C3%A1l-es-la-metodolog%C3%ADa-EcoVadis","EcoVadis · Methodology","https://support.ecovadis.com/hc/en-us/articles/115002531507-What-is-the-EcoVadis-methodology"],["OCDE · Diligencia debida","https://www.oecd.org/en/topics/due-diligence-for-responsible-business-conduct.html","OECD · Due diligence","https://www.oecd.org/en/topics/due-diligence-for-responsible-business-conduct.html"]],design:[["Comisión Europea · Economía circular","https://environment.ec.europa.eu/strategy/circular-economy_en","European Commission · Circular economy","https://environment.ec.europa.eu/strategy/circular-economy_en"]]};
 function getTasks(data,role){const g=data.groups.find(g=>g.id===role);return g?[...g.items,...activities.filter(i=>i.group===role)]:[];}
 function getCard(data,wb,catalogue,role,activity,lang,base,sourceMap={}){
- const extended=activities.find(i=>i.group===role&&i.id===activity);
- if(extended){const a=extended[lang],c=catalogue.find(c=>c.id===extended.resource),r=sourceMap[extended.ref];const resources=c?.launches?.[lang]?[{resource:c.id,title:c.title[lang],url:new URL(c.launches[lang],base).href,description:c.description[lang],unit:lang==="es"?"Recurso de apoyo temático; consulta el contenido pertinente.":"Thematic supporting resource; consult relevant content."}]:[];return {...a,resources,sources:r?[{title:r.name,url:r.url}]:[],extended:true};}
- const i=data.groups.find(g=>g.id===role)?.items.find(i=>i.id===activity);if(!i)return null;
- const l=lang==="en"?1:0,a=i[lang];let resources=wb.recommendations(i,catalogue,lang,base);
- if(Object.hasOwn(priority,i.id))resources=priority[i.id].flatMap(id=>resources.filter(x=>x.resource===id));
- resources=resources.map(x=>({...x,unit:units[i.id]?.[x.resource]?.[l]||null}));
- const r=data.refs[i.ref],sources=[...(extra[i.id]||[]).map(v=>({title:v[l*2],url:v[l*2+1]})),{title:r.title,url:r.url}];
- return {...a,resources,sources,query:terms[i.id]?.[l]||a.title};
+ const i=getTasks(data,role).find(i=>i.id===activity);if(!i)return null;
+ const p=practice[activity];if(!p)throw Error("Missing workplace guidance for "+activity);
+ const a=i[lang],l=lang==="en"?1:0;
+ const resources=p.apps.flatMap(entry=>{
+  const resource=catalogue.find(x=>x.id===entry.id);
+  if(!resource||!["application","simulator","game"].includes(resource.kind)||!resource.launches?.[lang])return [];
+  return [{resource:resource.id,title:resource.title[lang],url:new URL(resource.launches[lang],base).href,description:entry[lang],kind:resource.kind}];
+ });
+ const extended=activity.startsWith("activity-");
+ const r=extended?sourceMap[i.ref]:data.refs[i.ref];
+ const sources=[...(extra[activity]||[]).map(v=>({title:v[l*2],url:v[l*2+1]})),...(r?[{title:r.title||r.name,url:r.url}]:[])];
+ return {...a,work:p[lang],resources,sources,query:extended?a.query:terms[activity]?.[l]||a.title,extended};
 }
 function render(root,opts){
  if(!root)return;const {data,wb,catalogue,sourceMap,lang,base}=opts,t=(a,b)=>lang==="es"?a:b,role=root.querySelector("#rg-area"),activity=root.querySelector("#rg-task"),out=root.querySelector("#rg-output"),oldRole=role.value,oldTask=activity.value;
@@ -29,15 +31,22 @@ function render(root,opts){
  const top=el("div",null,"rg-argument");top.append(el("h3",t("Tu argumento de resiliencia","Your resilience argument")),el("p",card.argument));
  const copy=el("button",t("Copiar argumento","Copy argument"),"text-button");copy.type="button";copy.onclick=async()=>{try{await navigator.clipboard.writeText(card.argument);copy.textContent=t("Copiado","Copied");}catch{const field=el("textarea");field.value=card.argument;field.setAttribute("aria-label",t("Argumento para copiar","Argument to copy"));top.append(field);field.select();}};top.append(copy);out.append(top);
  const grid=el("div",null,"rg-grid");function section(title,body){const s=el("section",null,"rg-card");s.append(el("h3",title));if(Array.isArray(body)){const l=el("ol");for(const x of body)l.append(el("li",x));s.append(l);}else s.append(el("p",body));grid.append(s);return s;}
- section(t("Qué hacer en tu trabajo","What to do in your work"),[...card.checks,...(card.next?[card.next]:[])]);section(t("Qué evidencias utilizar","What evidence to use"),card.evidence);
- const rs=section(t("Material que necesitas","Material you need"),t("Selecciona los contenidos que necesites para tu actividad.","Select the content relevant to your activity."));
- if(!card.resources.length)rs.append(el("p",t("No hay un recurso específico identificado para esta tarea.","No specific resource has been identified for this task.")));
- for(const item of card.resources){const p=el("div",null,"rg-resource");p.append(link(item.title,item.url),el("p",item.description));if(item.unit)p.append(el("p",item.unit,"rg-unit"));rs.append(p);}
+ const apps=el("section",null,"rg-card rg-apps");
+ apps.append(el("h3",t("Ponlo en práctica con nuestras aplicaciones","Put it into practice with our applications")));
+ apps.append(el("p",t("Elige la experiencia que corresponda a tu situación. Cada recomendación explica qué practicar y cómo aprovecharlo en tu trabajo.","Choose the experience matching your situation. Each recommendation explains what to practise and how it relates to your work.")));
+ if(!card.resources.length)apps.append(el("p",t("Todavía no disponemos de una aplicación interactiva específica para esta actividad. Utiliza la guía práctica y las referencias que aparecen debajo.","There is not yet a specific interactive application for this activity. Use the workplace guidance and references below."),"rg-gap"));
+ const appGrid=el("div",null,"rg-app-grid");
+ for(const item of card.resources){const p=el("article",null,"rg-resource");p.dataset.resource=item.resource;p.dataset.kind=item.kind;p.append(el("h4",item.title),el("p",item.description));const launch=link(t("Abrir aplicación","Open application")+" ↗",item.url);launch.className="application-launch";launch.setAttribute("aria-label",t("Abrir aplicación: ","Open application: ")+item.title);p.append(launch);appGrid.append(p);}
+ apps.append(appGrid);out.append(apps);
+ const workplace=section(t("Qué hacer en tu trabajo","What to do in your work"),card.work);
+ workplace.classList.add("rg-work");
+ section(t("Qué evidencias utilizar","What evidence to use"),card.evidence);
+ section(t("Cómo comprobar la contribución","How to check the contribution"),card.metric);
  const ref=section(t("Fuentes y conocimiento del Navigator","Sources and Navigator knowledge"),t("Referencias públicas; verifica su aplicabilidad y usa los procedimientos corporativos autorizados.","Public references; check applicability and use authorised corporate procedures."));
  for(const s of card.sources){const p=el("div");p.append(link(s.title,s.url));ref.append(p);}
  const search=new URL(base);search.searchParams.set("lang",lang);search.searchParams.set("q",card.query);search.hash="catalog-title";ref.append(link(t("Consultar fichas y fuentes del Navigator","View Navigator knowledge and sources"),search.href));out.append(grid);
- if(card.extended){const indicator=el("section",null,"rg-card");indicator.append(el("h3",t("Cómo comprobar la contribución","How to check the contribution")),el("p",card.metric));out.append(indicator,el("p",t("Orientación preparada; adapta el argumento a tus evidencias y procedimientos autorizados.","Curated guidance; adapt the argument to your evidence and authorised procedures."),"rg-note"));return;}
- const detail=el("details",null,"rg-card");detail.append(el("summary",t("Ver ejemplo y criterios de comparación (opcional)","See example and comparison criteria (optional)")));for(const [a,z] of [[t("Ejemplo ficticio","Fictional example"),card.example],[t("Riesgo","Risk"),card.risk],[t("Alternativas","Options"),card.options],[t("Indicadores","Metrics"),card.metric]])detail.append(el("h4",a),el("p",z));out.append(detail,el("p",t("Orientación preparada, no una evaluación del caso real. Adapta el argumento a tus evidencias; no constituye aprobación técnica.","Curated guidance, not an assessment of your actual case. Adapt the argument to your evidence; this is not technical approval."),"rg-note"));
+ if(card.extended){out.append(el("p",t("Orientación preparada; adapta el argumento a tus evidencias y procedimientos autorizados.","Curated guidance; adapt the argument to your evidence and authorised procedures."),"rg-note"));return;}
+ const detail=el("details",null,"rg-card");detail.append(el("summary",t("Ver ejemplo y criterios de comparación (opcional)","See example and comparison criteria (optional)")));for(const [a,z] of [[t("Ejemplo ficticio","Fictional example"),card.example],[t("Riesgo","Risk"),card.risk],[t("Alternativas","Options"),card.options],[t("Siguiente paso","Next step"),card.next]])detail.append(el("h4",a),el("p",z));out.append(detail,el("p",t("Orientación preparada, no una evaluación del caso real. Adapta el argumento a tus evidencias; no constituye aprobación técnica.","Curated guidance, not an assessment of your actual case. Adapt the argument to your evidence; this is not technical approval."),"rg-note"));
  }
  function tasks(keep){const g=data.groups.find(g=>g.id===role.value);activity.replaceChildren(opt("",t("Selecciona una actividad","Select an activity")),...getTasks(data,role.value).map(i=>opt(i.id,i[lang].title)));activity.disabled=!g;if(keep&&getTasks(data,role.value).some(i=>i.id===oldTask))activity.value=oldTask;paint();}
  role.onchange=()=>tasks(false);activity.onchange=paint;tasks(true);role.disabled=false;
