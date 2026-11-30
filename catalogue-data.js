@@ -177,10 +177,10 @@
 
       resource("airbus-strategic-resilience-intelligence", "application", "decision-analysis-prototype",
         text("ASRI · Inteligencia de Resiliencia Estratégica", "ASRI · Strategic Resilience Intelligence"),
-        text("Herramienta bilingüe para explorar decisiones de mantenimiento: comparar reparación, sustitución y estrategias combinadas, analizar disponibilidad, costes y riesgos, y revisar supuestos y evidencias antes de formular conclusiones.", "Bilingual decision-analysis prototype for exploring maintenance choices: compare repair, replacement and combined strategies, analyse availability, costs and risks, and review assumptions and evidence before drawing conclusions."),
-        text("Decisiones de mantenimiento y resiliencia operativa", "Maintenance decisions and operational resilience"),
+        text("Prototipo bilingüe de análisis de decisiones con casos didácticos de resiliencia de suministro, mantenimiento, adaptación climática de operaciones y producto, combustible e incendios. Compara alternativas, riesgos, costes y evidencias ficticias antes de comunicar conclusiones.", "Bilingual decision-analysis prototype with learning cases on supply resilience, maintenance, operational and product climate adaptation, fuel and wildfire response. Compare alternatives, risks, costs and fictional evidence before communicating conclusions."),
+        text("Resiliencia estratégica y adaptación climática", "Strategic resilience and climate adaptation"),
         ["in-service", "operations", "engineering", "managers", "sustainability", "maintenance"],
-        { es: pages("airbus-strategic-resilience-intelligence"), en: pages("airbus-strategic-resilience-intelligence") }, null, "advanced",
+        { es: pages("airbus-strategic-resilience-intelligence") + "?lang=es", en: pages("airbus-strategic-resilience-intelligence") + "?lang=en" }, null, "advanced",
         ["P1", "P2", "P5", "P6"], [repository("airbus-strategic-resilience-intelligence", ["es", "en"])],
         { noPriorExpertiseRequired: true }),
 
